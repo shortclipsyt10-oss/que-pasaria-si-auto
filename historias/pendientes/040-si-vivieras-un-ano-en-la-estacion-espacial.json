@@ -1,0 +1,172 @@
+{
+ "id": "040-si-vivieras-un-ano-en-la-estacion-espacial",
+ "titulo": "¿Qué pasaría si vivieras un año en la Estación Espacial? 🚀",
+ "descripcion": "Dieciséis amaneceres al día, crecer sin comer más y beber agua reciclada… de la que mejor no preguntar.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#astronautas",
+  "#NASA",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "estación espacial",
+  "astronauta",
+  "espacio",
+  "NASA"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿UN AÑO EN EL ESPACIO?",
+  "emojis": [
+   "🚀",
+   "🧑‍🚀"
+  ]
+ },
+ "nota_veracidad": "La Estación Espacial Internacional da una vuelta a la Tierra cada unos 90 minutos a unos 28.000 km/h, así que ve unos 16 amaneceres al día (NASA). En microgravedad la columna se estira y los astronautas 'crecen' hasta unos 5 cm, que recuperan al volver. Sin ejercicio pierden alrededor de un 1-1,5 % de densidad ósea al mes en algunas zonas, por eso entrenan unas dos horas diarias. En 2023 el sistema de soporte vital de la ISS alcanzó un 98 % de recuperación de agua, incluida la orina y el sudor (NASA). Misiones de casi un año se han hecho varias veces.",
+ "fuentes": [
+  "NASA, 'International Space Station Facts and Figures'",
+  "NASA (2023), 'NASA Achieves Water Recovery Milestone on International Space Station'",
+  "NASA Human Research Program, efectos de la microgravedad en huesos y columna"
+ ],
+ "claves": [
+  "amaneceres",
+  "crecerías",
+  "huesos",
+  "agua",
+  "pis",
+  "volver"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te fueras a vivir un año entero a la Estación Espacial?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🚀",
+    "🧑‍🚀"
+   ]
+  },
+  {
+   "texto": "Irías a veintiocho mil kilómetros por hora, dando una vuelta a la Tierra cada hora y media.",
+   "tipo": "numero",
+   "valor": "28.000",
+   "unidad": "km/h",
+   "emojis": [
+    "🛰️"
+   ],
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Verías unos dieciséis amaneceres al día. Buena suerte con el horario.",
+   "tipo": "numero",
+   "valor": "16",
+   "unidad": "amaneceres al día",
+   "emojis": [
+    "🌅"
+   ],
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Dormirías atado a la pared en un saco, flotando como un murciélago bien educado.",
+   "tipo": "emoji",
+   "emojis": [
+    "😴",
+    "🦇"
+   ],
+   "rotulo": "Cama en la pared",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Sin gravedad, tu columna se estira y crecerías hasta unos cinco centímetros.",
+   "tipo": "sello",
+   "emojis": [
+    "📏"
+   ],
+   "sello": "¡+5 CM!",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La mala noticia: tus huesos y músculos se debilitan si no trabajan.",
+   "tipo": "versus",
+   "emojis": [
+    "🦴",
+    "💪"
+   ],
+   "rotulos": [
+    "Huesos",
+    "Músculos"
+   ],
+   "rotulo": "Se debilitan",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Por eso harías dos horas de ejercicio al día, atado a una cinta de correr.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏃",
+    "⏱️"
+   ],
+   "rotulo": "2 horas al día",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "¿Y el agua? Se recicla del sudor… y del pis. Se recupera el noventa y ocho por ciento.",
+   "tipo": "numero",
+   "valor": "98",
+   "unidad": "% del agua reciclada",
+   "emojis": [
+    "💧"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Tranquilo: después de filtrarla, está más limpia que la del grifo de muchas casas.",
+   "tipo": "sello",
+   "emojis": [
+    "🚰"
+   ],
+   "sello": "¡SALUD!",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Al volver, perderías esos centímetros y te costaría unos días andar con soltura.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🚶"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Aguantarías un año ahí arriba? Dímelo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

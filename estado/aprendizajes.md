@@ -1,23 +1,23 @@
-# Aprendizajes (28/11/2026)
+# Aprendizajes (29/11/2026)
 
 ## Datos disponibles
-- Con más de 24 h hay 6 videos (001-006). 007 (16,5 h) y 008 (14,8 h) aún no cuentan, pero 007 se mira como señal.
-- Siguen siendo pocos datos (todos entre ~1.400 y ~2.200 visitas): pistas, no conclusiones.
-- **Anomalía: 006 "¿Qué pasaría si el Sol se apagara?" tiene 4 visitas en 41,5 h.** No es un fallo del tema: casi seguro sigue sin estar público o YouTube no lo distribuye. Conviene revisarlo en YouTube Studio. Se excluye del análisis.
+- Con más de 24 h hay 7 videos (001-007). 008 (16,5 h) y 009 (15 h) aún no cuentan, pero se miran como señal.
+- Siguen siendo pocos datos (1.470-2.240 visitas): pistas, no conclusiones.
+- **006 Sol se apagó ya no es anomalía**: ha pasado de 4 a 1.473 visitas. Era un retraso de distribución, no el tema.
+- **Nueva anomalía: 009 "¿Qué pasaría si los humanos desapareciéramos?" tiene 0 visitas en 15 h**, igual que le pasó a 006. Probablemente se desbloquee solo; si mañana sigue a 0, revisarlo en YouTube Studio.
 
 ## Qué funciona
-- **003 dormir (cuerpo, "tú")** sigue siendo el mejor: 2.208 visitas y **2,2 % de likes**, el doble que 001/002.
-- **004 agujero ("saltaras", "tú")**: 2,0 % de likes y los únicos 2 comentarios, aunque menos visitas totales (1.421).
-- **005 Tierra deja de girar**: 1.824 visitas, 1,7 % de likes y 1 comentario: lo planetario funciona si es un cambio dramático y fácil de imaginar.
-- **Señal fuerte de 007 mosquitos (animales, "desaparecieran todos")**: 1.682 visitas en solo 16,5 h (102/h, el triple de velocidad que cualquier otro). Un animal cotidiano que todos conocen + "¿y si desapareciera?" parece muy potente.
-- Patrón: el espectador como protagonista ("tú", su cuerpo) da más likes; algo cotidiano y cercano (dormir, mosquitos) da más visitas.
+- **007 mosquitos (animal cotidiano + "desaparecieran todos")**: el mejor en total, 2.242 visitas en 40 h (55/h, casi el doble que el resto).
+- **008 agujero negro ("cayeras", "tú" + espacio)**: 1.166 visitas en 16,5 h (71/h), el arranque más rápido del canal. El espacio funciona cuando TÚ eres el protagonista de la caída.
+- **003 dormir (cuerpo, "tú")**: sigue con la mejor tasa de likes (2,1 %).
+- **004 agujero en la Tierra ("saltaras")**: 2,0 % de likes y los únicos 2 comentarios.
 
 ## Qué funciona peor
-- 001 todos saltan y 002 Luna (tercera persona, espacio "lejano"): ~1 % de likes, el ritmo de visitas cae a ~30/h.
-- Comentarios casi a cero. Desde 025 los finales preguntan al espectador; se verá cuando se publiquen.
+- Espacio en tercera persona y "lejano": 002 Luna (22/h, 1,1 % likes) y 006 Sol (22/h).
+- Comentarios casi a cero en todos: los finales con pregunta empiezan a publicarse desde 025.
 
-## Qué hago distinto hoy (031-036)
-- 4 en la línea ganadora: abejas desaparecen (031, mismo molde que mosquitos), estornudar con los ojos abiertos (032, cuerpo + mito), dos meses en la cama (033, cuerpo + NASA), saltar como una pulga (034, animal + "tú").
-- 2 pruebas: física cotidiana sin "tú" (035, lluvia sin freno) y **historia**, categoría nueva (036, despertar en la Antigua Roma).
-- Probar el gancho "mito vs. realidad" (032, 031 con la falsa frase de Einstein) para provocar comentarios.
-- Mañana: ver 007/008 con 24 h y si 006 se ha desbloqueado.
+## Qué hago distinto hoy (037-042)
+- 4 en la línea ganadora: desaparecen las hormigas (037, molde mosquitos/abejas), caer en Júpiter (038, molde agujero negro), despertar sin huesos (039, cuerpo + "tú" absurdo), un año en la Estación Espacial (040, espacio + "tú").
+- 2 pruebas: Tierra plana de verdad (041, física-mito que invita a opinar y compartir) y usar el 100 % del cerebro (042, desmontar un mito muy conocido).
+- Finales con pregunta concreta o "compártelo" (041) para medir comentarios/compartidos.
+- Mañana: ver 008 y 009 con 24 h y si 009 sale de 0.

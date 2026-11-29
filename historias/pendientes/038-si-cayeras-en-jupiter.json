@@ -1,0 +1,156 @@
+{
+ "id": "038-si-cayeras-en-jupiter",
+ "titulo": "¿Qué pasaría si cayeras en Júpiter? 🪐",
+ "descripcion": "Te subes a una cápsula indestructible y te lanzas al planeta más grande. Spoiler: nunca tocarías el suelo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#jupiter",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "júpiter",
+  "espacio",
+  "planetas",
+  "astronomía"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿CAER EN JÚPITER?",
+  "emojis": [
+   "🪐",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Júpiter mide unos 11 diámetros terrestres y su velocidad de escape es de unos 60 km/s, que es aproximadamente la velocidad de llegada de un objeto que cae desde lejos (NASA). Su gravedad en las nubes es unas 2,5 veces la terrestre. Sus nubes altas son de amoníaco. No tiene superficie sólida: el gas se hace cada vez más denso y, a gran profundidad, el hidrógeno pasa a estado metálico líquido. La sonda Galileo entró en 1995 y transmitió unos 58 minutos. La 'cápsula indestructible' es un recurso imaginario; la estructura del núcleo sigue en estudio (Juno sugiere un núcleo diluido, Wahl et al., 2017).",
+ "fuentes": [
+  "NASA, Jupiter Fact Sheet (NSSDCA)",
+  "NASA, Galileo Probe mission (1995)",
+  "Wahl, S. M. et al. (2017), Geophysical Research Letters, núcleo diluido de Júpiter con datos de Juno"
+ ],
+ "claves": [
+  "Júpiter",
+  "once",
+  "amoníaco",
+  "suelo",
+  "Galileo",
+  "metal"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te lanzaras hacia Júpiter dentro de una cápsula indestructible?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🪐",
+    "🚀"
+   ]
+  },
+  {
+   "texto": "Júpiter es enorme: caben once Tierras puestas en fila de lado a lado.",
+   "tipo": "numero",
+   "valor": "11",
+   "unidad": "Tierras de ancho",
+   "emojis": [
+    "🪐"
+   ],
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Su gravedad te atraparía y llegarías a más de doscientos mil kilómetros por hora.",
+   "tipo": "numero",
+   "valor": "216.000",
+   "unidad": "km/h",
+   "emojis": [
+    "☄️"
+   ],
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Al entrar en la atmósfera, tu cápsula brillaría como una estrella fugaz.",
+   "tipo": "sello",
+   "emojis": [
+    "🌠"
+   ],
+   "sello": "¡FIUUU!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Atravesarías nubes de amoníaco, lo mismo que huele en algunos limpiadores del baño.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "🧴"
+   ],
+   "rotulo": "Nubes de amoníaco",
+   "fondo": "cielo",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Dentro, pesarías dos veces y media más. Levantar un brazo sería como hacer pesas.",
+   "tipo": "numero",
+   "valor": "2,5",
+   "unidad": "veces tu peso",
+   "emojis": [
+    "🏋️"
+   ],
+   "fondo": "cielo",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Y aquí viene lo raro: Júpiter no tiene suelo. El gas se vuelve cada vez más espeso.",
+   "tipo": "sello",
+   "emojis": [
+    "🪐"
+   ],
+   "sello": "¡SIN SUELO!",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "En mil novecientos noventa y cinco, la sonda Galileo hizo este viaje. Aguantó unos cincuenta y ocho minutos.",
+   "tipo": "fecha",
+   "anio": "1995",
+   "emojis": [
+    "🛰️"
+   ],
+   "rotulo": "Sonda Galileo",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Más abajo, la presión convierte el hidrógeno en un metal líquido que conduce la electricidad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪",
+    "⚡"
+   ],
+   "rotulo": "Hidrógeno metálico",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Y en el centro? Probablemente un núcleo difuso, pero sigue siendo un misterio.",
+   "tipo": "duda",
+   "emojis": [
+    "❓"
+   ],
+   "sello": "¿NÚCLEO?",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿A qué planeta te lanzarías tú? Cuéntalo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

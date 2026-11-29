@@ -1,0 +1,168 @@
+{
+ "id": "042-si-usaras-el-100-de-tu-cerebro",
+ "titulo": "¿Qué pasaría si usaras el 100 % de tu cerebro? 🧠",
+ "descripcion": "Dicen que solo usamos el diez por ciento del cerebro. Spoiler: ya lo usas casi todo, y eso es una gran noticia.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cerebro",
+  "#mitos",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cerebro",
+  "mito del 10 %",
+  "cuerpo humano",
+  "neurociencia"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿EL 100 % DEL CEREBRO?",
+  "emojis": [
+   "🧠",
+   "⚡"
+  ]
+ },
+ "nota_veracidad": "El 'solo usamos el 10 % del cerebro' es un mito: las técnicas de imagen muestran actividad en prácticamente todas las regiones a lo largo del día, aunque no todas a la vez (Beyerstein, 1999). El cerebro supone alrededor del 2 % del peso corporal y consume en torno al 20 % de la energía en reposo (Raichle y Gusnard, 2002), unos 20 vatios. Tiene unos 86.000 millones de neuronas (Azevedo et al., 2009). Que todas las neuronas se activen a la vez no da superpoderes: se parece a lo que ocurre en una crisis epiléptica; aquí se cuenta sin dramatismo.",
+ "fuentes": [
+  "Beyerstein, B. L. (1999), en 'Mind Myths', 'Whence cometh the myth that we only use 10% of our brains?'",
+  "Raichle, M. E. y Gusnard, D. A. (2002), PNAS, 'Appraising the brain's energy budget'",
+  "Azevedo, F. A. C. et al. (2009), Journal of Comparative Neurology, número de neuronas del cerebro humano"
+ ],
+ "claves": [
+  "diez",
+  "mito",
+  "neuronas",
+  "energía",
+  "vatios",
+  "todo"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras usar el cien por cien de tu cerebro?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🧠",
+    "⚡"
+   ]
+  },
+  {
+   "texto": "En las películas, desbloquearías superpoderes: mover cosas con la mente…",
+   "tipo": "emoji",
+   "emojis": [
+    "🦸",
+    "🎬"
+   ],
+   "rotulo": "Versión película",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero hay un problema: la idea de que solo usamos el diez por ciento es un mito.",
+   "tipo": "sello",
+   "emojis": [
+    "🧠"
+   ],
+   "sello": "¡MITO!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los escáneres muestran que a lo largo del día usas casi todas las zonas.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "% de las zonas",
+   "emojis": [
+    "🧠"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "No todas a la vez: cada zona trabaja cuando le toca, como en una orquesta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎻",
+    "🥁",
+    "🎺"
+   ],
+   "rotulo": "Una orquesta",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Tienes unos ochenta y seis mil millones de neuronas charlando sin parar.",
+   "tipo": "numero",
+   "valor": "86.000.000.000",
+   "unidad": "neuronas",
+   "emojis": [
+    "⚡"
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Si todas se encendieran a la vez, no serías un genio: sería como enchufar todos los aparatos de casa juntos.",
+   "tipo": "sello",
+   "emojis": [
+    "🔌",
+    "💥"
+   ],
+   "sello": "¡APAGÓN!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Tu cerebro pesa el dos por ciento de tu cuerpo, pero gasta una quinta parte de tu energía.",
+   "tipo": "versus",
+   "emojis": [
+    "🧠",
+    "🍕"
+   ],
+   "rotulos": [
+    "2 % del peso",
+    "20 % de la energía"
+   ],
+   "rotulo": "Glotón",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Funciona con unos veinte vatios, lo que una bombilla pequeña.",
+   "tipo": "numero",
+   "valor": "20",
+   "unidad": "vatios",
+   "emojis": [
+    "💡"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Así que la buena noticia es que ya usas tu cerebro entero. Ahora mismo, viendo esto.",
+   "tipo": "emoji",
+   "emojis": [
+    "📱",
+    "😎"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Qué otro mito quieres que desmontemos? Dímelo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

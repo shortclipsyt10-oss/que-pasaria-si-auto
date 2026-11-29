@@ -1,0 +1,168 @@
+{
+ "id": "037-si-desaparecieran-las-hormigas",
+ "titulo": "¿Qué pasaría si desaparecieran todas las hormigas? 🐜",
+ "descripcion": "Hay millones de hormigas por cada persona. Si mañana se esfumaran, tu picnic estaría a salvo… pero el bosque no tanto.",
+ "hashtags": [
+  "#quepasariasi",
+  "#hormigas",
+  "#animales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hormigas",
+  "animales",
+  "ecología",
+  "naturaleza"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿UN MUNDO SIN HORMIGAS?",
+  "emojis": [
+   "🐜",
+   "🌳"
+  ]
+ },
+ "nota_veracidad": "Schultheiss et al. (2022, PNAS) estiman unos 20.000 billones (2×10^16) de hormigas, con una biomasa de unos 12 millones de toneladas de carbono, más que las aves y los mamíferos salvajes juntos (Bar-On et al., 2018). Unas 11.000 especies de plantas usan hormigas para dispersar sus semillas (mirmecocoria; Lengyel et al., 2010). Las hormigas airean el suelo y reciclan restos orgánicos. Qué pasaría exactamente si desaparecieran es especulación: se sabe que su papel es enorme, pero el 'efecto dominó' completo no se puede calcular.",
+ "fuentes": [
+  "Schultheiss, P. et al. (2022), PNAS, 'The abundance, biomass, and distribution of ants on Earth'",
+  "Lengyel, S. et al. (2010), Perspectives in Plant Ecology, Evolution and Systematics, mirmecocoria",
+  "Bar-On, Y. M. et al. (2018), PNAS, 'The biomass distribution on Earth'"
+ ],
+ "claves": [
+  "hormigas",
+  "billones",
+  "semillas",
+  "suelo",
+  "pesan",
+  "dominó"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todas las hormigas del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐜",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Hay unos veinte mil billones de hormigas. Tocamos a unos dos millones y medio por persona.",
+   "tipo": "numero",
+   "valor": "20.000.000.000.000.000",
+   "unidad": "hormigas",
+   "emojis": [
+    "🐜"
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "El primer día, buenas noticias: ni una hormiga en tu tarta de cumpleaños.",
+   "tipo": "sello",
+   "emojis": [
+    "🎂"
+   ],
+   "sello": "¡PICNIC LIBRE!",
+   "fondo": "campo",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero las hormigas son las barrenderas del bosque: recogen bichos y restos de comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐜",
+    "🍂"
+   ],
+   "rotulo": "Limpieza gratis",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Sin ellas, los restos se quedarían tirados mucho más tiempo.",
+   "tipo": "sello",
+   "emojis": [
+    "🗑️"
+   ],
+   "sello": "¡QUÉ LÍO!",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Además remueven la tierra, la airean y la abonan, como lombrices con seis patas.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌱",
+     "Airean el suelo"
+    ],
+    [
+     "💩",
+     "Lo abonan"
+    ],
+    [
+     "♻️",
+     "Reciclan restos"
+    ]
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Y unas once mil especies de plantas dependen de ellas para sembrar sus semillas.",
+   "tipo": "numero",
+   "valor": "11.000",
+   "unidad": "especies de plantas",
+   "emojis": [
+    "🌸"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Lo más sorprendente: todas las hormigas juntas pesan más que todas las aves y mamíferos salvajes.",
+   "tipo": "versus",
+   "emojis": [
+    "🐜",
+    "🐘"
+   ],
+   "rotulos": [
+    "Hormigas",
+    "Aves y mamíferos"
+   ],
+   "rotulo": "¿Quién pesa más?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Muchos ecólogos creen que algunos bosques irían cambiando poco a poco, pero nadie sabe hasta dónde.",
+   "tipo": "duda",
+   "emojis": [
+    "🌳"
+   ],
+   "sello": "¿EFECTO DOMINÓ?",
+   "fondo": "bosque",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La Tierra seguiría girando, solo que un poco más sucia y menos verde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍂",
+    "🌱"
+   ],
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "¿Echarías de menos a las hormigas? Dímelo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

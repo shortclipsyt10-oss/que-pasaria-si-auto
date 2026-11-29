@@ -1,0 +1,182 @@
+{
+ "id": "039-si-te-despertaras-sin-huesos",
+ "titulo": "¿Qué pasaría si te despertaras sin huesos? 🦴",
+ "descripcion": "Abres los ojos y tu esqueleto ha desaparecido. Te conviertes en algo parecido a un pulpo… pero sin su talento.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#huesos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "huesos",
+  "esqueleto",
+  "cuerpo humano",
+  "pulpo"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SIN ESQUELETO?",
+  "emojis": [
+   "🦴",
+   "🐙"
+  ]
+ },
+ "nota_veracidad": "Un adulto tiene 206 huesos; manos y pies suman 106 (54 y 52). Los recién nacidos tienen unos 270-300 elementos óseos que luego se fusionan. La médula ósea roja produce del orden de 2 millones de glóbulos rojos por segundo, y los huesos guardan alrededor del 99 % del calcio del cuerpo (NIH). El escenario es imaginario y se cuenta en clave de humor; los pulpos tienen una musculatura especial (hidrostato muscular) que los humanos no tenemos.",
+ "fuentes": [
+  "NIH Office of Dietary Supplements, 'Calcium – Fact Sheet'",
+  "Sender, R. y Milo, R. (2021), Nature Medicine, 'The distribution of cellular turnover in the human body'",
+  "Kier, W. M. y Smith, K. K. (1985), Zoological Journal of the Linnean Society, hidrostatos musculares"
+ ],
+ "claves": [
+  "huesos",
+  "doscientos",
+  "pulpo",
+  "calcio",
+  "sangre",
+  "manos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras sin ni un solo hueso?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦴",
+    "😱"
+   ]
+  },
+  {
+   "texto": "Tu cuerpo tiene doscientos seis huesos, y más de la mitad están en tus manos y tus pies.",
+   "tipo": "numero",
+   "valor": "206",
+   "unidad": "huesos",
+   "emojis": [
+    "🦴"
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Intentas levantarte de la cama y… plof. Te desparramas como un flan.",
+   "tipo": "sello",
+   "emojis": [
+    "🍮"
+   ],
+   "sello": "¡PLOF!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Quizá pienses: los pulpos viven sin huesos. Sí, pero tienen músculos especiales que hacen de esqueleto.",
+   "tipo": "versus",
+   "emojis": [
+    "🐙",
+    "🧍"
+   ],
+   "rotulos": [
+    "Músculos especiales",
+    "Músculos normales"
+   ],
+   "rotulo": "Sin huesos",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Tus músculos tiran de los huesos como cuerdas de una marioneta. Sin palos, no hay movimiento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪀",
+    "💪"
+   ],
+   "rotulo": "Marioneta sin palos",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y no solo eso: tu cráneo protege el cerebro y tus costillas, el corazón.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🧠",
+     "Cráneo: casco"
+    ],
+    [
+     "❤️",
+     "Costillas: jaula"
+    ],
+    [
+     "🦵",
+     "Piernas: columnas"
+    ]
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Además, dentro de los huesos se fabrican unos dos millones de glóbulos rojos cada segundo.",
+   "tipo": "numero",
+   "valor": "2.000.000",
+   "unidad": "glóbulos rojos por segundo",
+   "emojis": [
+    "🩸"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y guardan casi todo el calcio de tu cuerpo, como una hucha de leche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "🐷"
+   ],
+   "rotulo": "99 % del calcio",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Curiosidad: un bebé nace con unos trescientos huesos, que luego se van soldando.",
+   "tipo": "numero",
+   "valor": "300",
+   "unidad": "huesos al nacer",
+   "emojis": [
+    "👶"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Así que, por suerte, esto es solo imaginario. Dale las gracias a tu esqueleto hoy.",
+   "tipo": "sello",
+   "emojis": [
+    "💀",
+    "🙏"
+   ],
+   "sello": "¡GRACIAS!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Qué hueso echarías más de menos? Cuéntalo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

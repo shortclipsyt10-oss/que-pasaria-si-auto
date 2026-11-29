@@ -1,0 +1,160 @@
+{
+ "id": "041-si-la-tierra-fuera-plana",
+ "titulo": "¿Qué pasaría si la Tierra fuera plana de verdad? 🍕",
+ "descripcion": "Imagina que la Tierra fuera un disco gigante. La física tiene muy claro lo que pasaría… y es bastante raro.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierraplana",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tierra plana",
+  "gravedad",
+  "física",
+  "mitos"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿Y SI FUERA PLANA?",
+  "emojis": [
+   "🍕",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Es un experimento mental: la Tierra es esférica (ligeramente achatada). En un disco con la masa de la Tierra, la gravedad apuntaría hacia el centro del disco, así que lejos del centro el suelo parecería inclinado y el agua y el aire tenderían a acumularse en el centro; las cifras concretas dependen del grosor del disco y no se dan. Un cuerpo de esa masa no sería estable: la gravedad lo deformaría hasta una esfera (equilibrio hidrostático, que la UAI usa en la definición de planeta; los cuerpos rocosos se redondean a partir de unos cientos de kilómetros). Aristóteles ya usó la sombra redonda de la Tierra en los eclipses lunares como prueba.",
+ "fuentes": [
+  "NASA Space Place, 'Why are planets round?'",
+  "Unión Astronómica Internacional (2006), Resolución B5: definición de planeta",
+  "Aristóteles, 'Sobre el cielo' (De Caelo), libro II"
+ ],
+ "claves": [
+  "disco",
+  "gravedad",
+  "centro",
+  "cuesta",
+  "bola",
+  "eclipse"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra fuera plana de verdad, como una pizza gigante?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍕",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "En el centro del disco, todo parecería normal.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕"
+   ],
+   "rotulo": "Centro: todo normal",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero la gravedad tiraría hacia el centro del disco, no hacia abajo.",
+   "tipo": "sello",
+   "emojis": [
+    "🧲"
+   ],
+   "sello": "¡AL CENTRO!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cuanto más te alejaras, más inclinado sentirías el suelo: ir al borde sería una cuesta eterna.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛰️",
+    "🥵"
+   ],
+   "rotulo": "Cuesta infinita",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El agua de ríos y mares correría hacia el medio y formaría un océano gigante en el centro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Mar central",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Y el aire también. En los bordes probablemente respirarías como en la cima del Everest.",
+   "tipo": "versus",
+   "emojis": [
+    "😮‍💨",
+    "🏔️"
+   ],
+   "rotulos": [
+    "Centro",
+    "Borde"
+   ],
+   "rotulo": "Aire",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Pero el disco no duraría: con tanta masa, su propia gravedad lo aplastaría.",
+   "tipo": "sello",
+   "emojis": [
+    "💥"
+   ],
+   "sello": "¡CRAC!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Poco a poco se iría redondeando hasta volverse… una bola.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚽",
+    "🌍"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Todo lo que supera unos cientos de kilómetros acaba redondo por su propio peso.",
+   "tipo": "numero",
+   "valor": "400",
+   "unidad": "km aprox.",
+   "emojis": [
+    "🪨"
+   ],
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y la prueba más antigua: en los eclipses, la sombra de la Tierra sobre la Luna siempre es redonda.",
+   "tipo": "fecha",
+   "anio": "350 a.C.",
+   "emojis": [
+    "🌘"
+   ],
+   "rotulo": "Aristóteles ya lo vio",
+   "fondo": "luna"
+  },
+  {
+   "texto": "¿Conoces a alguien que necesite este video? Compártelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
