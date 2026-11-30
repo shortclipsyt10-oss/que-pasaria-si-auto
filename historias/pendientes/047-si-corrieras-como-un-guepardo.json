@@ -1,0 +1,173 @@
+{
+ "id": "047-si-corrieras-como-un-guepardo",
+ "titulo": "¿Qué pasaría si corrieras tan rápido como un guepardo? 🐆",
+ "descripcion": "Más del doble de rápido que el humano más veloz. Ganarías todas las carreras… durante unos segundos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#guepardo",
+  "#animales",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "guepardo",
+  "animales",
+  "velocidad",
+  "cuerpo humano"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿VELOCIDAD GUEPARDO?",
+  "emojis": [
+   "🐆",
+   "💨"
+  ]
+ },
+ "nota_veracidad": "Sharp (1997, Journal of Zoology) midió un guepardo a unos 29 m/s (104 km/h) en una carrera corta; con collares GPS en libertad, Wilson et al. (2013, Nature) registraron hasta 25,9 m/s (93 km/h). El récord humano de velocidad punta ronda los 44,7 km/h (mundial de Berlín 2009). Los guepardos solo mantienen el sprint unos cientos de metros (Wilson et al., 2013) y descansan mucho entre cacerías. Que un humano tenga ese cuerpo es un experimento mental divertido, no algo posible.",
+ "fuentes": [
+  "Sharp, N. C. C. (1997), Journal of Zoology, 'Timed running speed of a cheetah'",
+  "Wilson, A. M. et al. (2013), Nature, 'Locomotion dynamics of hunting in wild cheetahs'",
+  "World Athletics (2009), análisis biomecánico de los 100 m del Mundial de Berlín"
+ ],
+ "claves": [
+  "guepardo",
+  "kilómetros",
+  "velocidad",
+  "metros",
+  "segundos",
+  "siesta"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si de repente pudieras correr tan rápido como un guepardo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐆",
+    "💨"
+   ]
+  },
+  {
+   "texto": "El guepardo, el animal terrestre más rápido, llega a unos cien kilómetros por hora.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "km/h",
+   "emojis": [
+    "🐆"
+   ],
+   "fondo": "desierto"
+  },
+  {
+   "texto": "El humano más veloz de la historia no pasa de unos cuarenta y cinco.",
+   "tipo": "versus",
+   "emojis": [
+    "🐆",
+    "🏃"
+   ],
+   "rotulos": [
+    "Guepardo",
+    "Humano"
+   ],
+   "rotulo": "Más del doble",
+   "fondo": "campo",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Primer día: llegas al cole en dos minutos adelantando coches.",
+   "tipo": "sello",
+   "emojis": [
+    "🚗"
+   ],
+   "sello": "¡ADELANTADO!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Cada zancada, unos siete metros.",
+   "tipo": "numero",
+   "valor": "7",
+   "unidad": "metros por zancada",
+   "emojis": [
+    "🦵"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Pero hay truco: el sprint solo dura unos cientos de metros. Después, agotado.",
+   "tipo": "sello",
+   "emojis": [
+    "🥵"
+   ],
+   "sello": "¡SIN ENERGÍA!",
+   "fondo": "desierto",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Ganarías los cien metros… y perderías la maratón.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🥇",
+     "Cien metros: oro"
+    ],
+    [
+     "🏃",
+     "Maratón: último"
+    ],
+    [
+     "😴",
+     "Siesta obligatoria"
+    ]
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "atleta"
+   ]
+  },
+  {
+   "texto": "Y pasarías horas descansando a la sombra, como ellos entre cacerías.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "😴"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Lo más sorprendente: su gran truco no es correr, sino frenar y girar en seco mejor que nadie.",
+   "tipo": "emoji",
+   "emojis": [
+    "↩️",
+    "🐆"
+   ],
+   "rotulo": "Frena como un coche",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Probablemente tus zapatillas no durarían ni una semana.",
+   "tipo": "sello",
+   "emojis": [
+    "👟"
+   ],
+   "sello": "¡ROTAS!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "¿Velocidad de guepardo o resistencia de caballo? Dímelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

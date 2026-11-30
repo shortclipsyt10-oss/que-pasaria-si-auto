@@ -1,0 +1,175 @@
+{
+ "id": "043-si-desaparecieran-las-aranas",
+ "titulo": "¿Qué pasaría si desaparecieran todas las arañas? 🕷️",
+ "descripcion": "Mucha gente lo celebraría. Pero las arañas son las cazadoras de bichos más grandes del planeta, y se nota cuando faltan.",
+ "hashtags": [
+  "#quepasariasi",
+  "#aranas",
+  "#animales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "arañas",
+  "animales",
+  "insectos",
+  "naturaleza"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿UN MUNDO SIN ARAÑAS?",
+  "emojis": [
+   "🕷️",
+   "🕸️"
+  ]
+ },
+ "nota_veracidad": "Nyffeler y Birkhofer (2017, The Science of Nature) estiman que las arañas del mundo matan entre 400 y 800 millones de toneladas de presas al año, sobre todo insectos; los humanos consumimos unos 400 millones de toneladas de carne y pescado al año. El World Spider Catalog recoge unas 52.000 especies. La seda de araña es, por peso, comparable o superior en resistencia al acero (Gosline et al., 1999). Qué pasaría exactamente sin arañas es especulación: más insectos es lo esperable, pero el alcance real no se puede calcular.",
+ "fuentes": [
+  "Nyffeler, M. y Birkhofer, K. (2017), The Science of Nature, 'An estimated 400–800 million tons of prey are annually killed by the global spider community'",
+  "World Spider Catalog (2024), Natural History Museum Bern",
+  "Gosline, J. M. et al. (1999), Journal of Experimental Biology, propiedades de la seda de araña"
+ ],
+ "claves": [
+  "arañas",
+  "toneladas",
+  "insectos",
+  "seda",
+  "acero",
+  "mosquitos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todas las arañas del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🕷️",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Hay unas cincuenta y dos mil especies de arañas, en casi todo el planeta.",
+   "tipo": "numero",
+   "valor": "52.000",
+   "unidad": "especies",
+   "emojis": [
+    "🕷️"
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "El primer día, mucha gente lo celebraría: ni una telaraña en el baño.",
+   "tipo": "sello",
+   "emojis": [
+    "🕸️"
+   ],
+   "sello": "¡ADIÓS, TELARAÑAS!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero las arañas cazan sin parar: hasta ochocientos millones de toneladas de bichos al año.",
+   "tipo": "numero",
+   "valor": "800.000.000",
+   "unidad": "toneladas de bichos al año",
+   "emojis": [
+    "🦗"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Más o menos lo que comemos los humanos en carne y pescado.",
+   "tipo": "versus",
+   "emojis": [
+    "🕷️",
+    "🍖"
+   ],
+   "rotulos": [
+    "Arañas",
+    "Humanos"
+   ],
+   "rotulo": "¿Quién come más?",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Sin ellas, moscas, mosquitos y pulgones tendrían vía libre.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🪰",
+     "Más moscas"
+    ],
+    [
+     "🦟",
+     "Más mosquitos"
+    ],
+    [
+     "🐛",
+     "Más plagas"
+    ]
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los agricultores perderían a su ejército gratis contra las plagas.",
+   "tipo": "sello",
+   "emojis": [
+    "🌽"
+   ],
+   "sello": "¡SIN DEFENSA!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y los científicos, su seda: por peso, tan resistente como el acero.",
+   "tipo": "versus",
+   "emojis": [
+    "🕸️",
+    "🔩"
+   ],
+   "rotulos": [
+    "Seda",
+    "Acero"
+   ],
+   "rotulo": "¿Cuál aguanta más?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Pájaros y lagartijas buscarían otro menú. Hasta dónde llegaría el efecto, nadie lo sabe.",
+   "tipo": "duda",
+   "emojis": [
+    "🐦",
+    "🦎"
+   ],
+   "sello": "¿EFECTO DOMINÓ?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "La próxima vez que veas una araña en casa, piensa que trabaja gratis para ti.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕷️",
+    "🧹"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Tú la dejarías o la sacarías al jardín? Dímelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,23 +1,23 @@
-# Aprendizajes (29/11/2026)
+# Aprendizajes (30/11/2026)
 
 ## Datos disponibles
-- Con más de 24 h hay 7 videos (001-007). 008 (16,5 h) y 009 (15 h) aún no cuentan, pero se miran como señal.
-- Siguen siendo pocos datos (1.470-2.240 visitas): pistas, no conclusiones.
-- **006 Sol se apagó ya no es anomalía**: ha pasado de 4 a 1.473 visitas. Era un retraso de distribución, no el tema.
-- **Nueva anomalía: 009 "¿Qué pasaría si los humanos desapareciéramos?" tiene 0 visitas en 15 h**, igual que le pasó a 006. Probablemente se desbloquee solo; si mañana sigue a 0, revisarlo en YouTube Studio.
+- Con más de 24 h: 8 videos (001-008). 009 (17 h) y 010 (15 h) aún no cuentan, pero se miran como señal.
+- Siguen siendo pocos datos (1.200-2.500 visitas por video): pistas, no conclusiones.
+- **009 "humanos desapareciéramos" ya salió de 0**: 1.594 visitas en 17 h (95/h), el arranque más rápido del canal. Se confirma que los "0 visitas" iniciales son retraso de distribución.
+- **Nueva anomalía: 010 moneda desde un rascacielos, 0 visitas en 15 h.** Mismo patrón que 006 y 009; probablemente se desbloquee solo.
 
 ## Qué funciona
-- **007 mosquitos (animal cotidiano + "desaparecieran todos")**: el mejor en total, 2.242 visitas en 40 h (55/h, casi el doble que el resto).
-- **008 agujero negro ("cayeras", "tú" + espacio)**: 1.166 visitas en 16,5 h (71/h), el arranque más rápido del canal. El espacio funciona cuando TÚ eres el protagonista de la caída.
-- **003 dormir (cuerpo, "tú")**: sigue con la mejor tasa de likes (2,1 %).
-- **004 agujero en la Tierra ("saltaras")**: 2,0 % de likes y los únicos 2 comentarios.
+- **"¿Qué pasaría si desaparecieran…?"** es el molde ganador: 009 (95/h) y 007 mosquitos (2.497 visitas, el mejor en total). Algo cotidiano que todos conocen y que de repente falta.
+- **Cuerpo + "tú"**: 003 dormir sigue con la mejor tasa de likes (2,1 %, 48 likes).
+- 004 agujero en la Tierra ("saltaras"): 1,9 % de likes y los únicos 2 comentarios.
 
 ## Qué funciona peor
-- Espacio en tercera persona y "lejano": 002 Luna (22/h, 1,1 % likes) y 006 Sol (22/h).
-- Comentarios casi a cero en todos: los finales con pregunta empiezan a publicarse desde 025.
+- 008 agujero negro arrancó muy rápido (71/h) pero se ha frenado (29/h en 41 h, 0,8 % likes): el espacio extremo engancha al principio pero no retiene.
+- Espacio en tercera persona sigue abajo: 002 Luna (17/h) y 006 Sol (17/h).
+- Comentarios casi a cero en todos (máx. 2). Los finales con pregunta empiezan a publicarse desde 025; aún sin datos.
 
-## Qué hago distinto hoy (037-042)
-- 4 en la línea ganadora: desaparecen las hormigas (037, molde mosquitos/abejas), caer en Júpiter (038, molde agujero negro), despertar sin huesos (039, cuerpo + "tú" absurdo), un año en la Estación Espacial (040, espacio + "tú").
-- 2 pruebas: Tierra plana de verdad (041, física-mito que invita a opinar y compartir) y usar el 100 % del cerebro (042, desmontar un mito muy conocido).
-- Finales con pregunta concreta o "compártelo" (041) para medir comentarios/compartidos.
-- Mañana: ver 008 y 009 con 24 h y si 009 sale de 0.
+## Qué hago distinto hoy (043-048)
+- 4 en la línea ganadora: desaparecen las arañas (043) y desaparece internet un día (044), ambos molde "desaparecieran" con algo cotidiano; saltar desde el borde del espacio (045, "tú" + caída, pero con aterrizaje y hecho real); dormir con medio cerebro como un delfín (048, sueño + cuerpo + animal, primo de 003).
+- 2 pruebas: un terrón de estrella de neutrones en la mano (046, espacio pero en tu casa y con objeto concreto) y correr como un guepardo (047, superpoder animal en "tú").
+- Finales con pregunta fácil de contestar (sí/no o elegir entre dos) para medir comentarios.
+- Mañana: ver 009 y 010 con 24 h y si 010 sale de 0.

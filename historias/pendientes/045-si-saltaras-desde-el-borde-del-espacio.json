@@ -1,0 +1,159 @@
+{
+ "id": "045-si-saltaras-desde-el-borde-del-espacio",
+ "titulo": "¿Qué pasaría si saltaras desde el borde del espacio? 🪂",
+ "descripcion": "Treinta y nueve kilómetros de caída, más rápido que el sonido y sin avión. Alguien ya lo hizo, y así fue.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#paracaidismo",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "salto estratosférico",
+  "espacio",
+  "velocidad del sonido",
+  "física"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿SALTAR DESDE EL ESPACIO?",
+  "emojis": [
+   "🪂",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "El 14 de octubre de 2012, en la misión Red Bull Stratos, se saltó desde unos 38.969 m y se alcanzaron 1.357,6 km/h (Mach 1,25) en caída libre; la caída libre duró unos 4 minutos y 19 segundos (registro de la FAI). En 2014 se batió la altura con un salto desde 41.419 m. A esa altitud la presión del aire es menos del 1 % de la del nivel del mar y por encima de unos 19 km (límite de Armstrong) hace falta traje presurizado. El 'borde del espacio' se usa en sentido divulgativo: la línea de Kármán está a 100 km.",
+ "fuentes": [
+  "FAI (2012), récords homologados del salto Red Bull Stratos",
+  "NASA, atmósfera estándar y límite de Armstrong",
+  "FAI (2014), récord de altura de salto en caída libre (41.419 m)"
+ ],
+ "claves": [
+  "kilómetros",
+  "sonido",
+  "traje",
+  "aire",
+  "paracaídas",
+  "minutos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si saltaras desde el borde del espacio, a casi cuarenta kilómetros de altura?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🪂",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Subes en un globo gigante. Abajo, la curva de la Tierra; arriba, el cielo negro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈"
+   ],
+   "rotulo": "39 km de altura",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Ahí casi no hay aire: sin traje presurizado, imposible.",
+   "tipo": "sello",
+   "emojis": [
+    "🧑‍🚀"
+   ],
+   "sello": "¡TRAJE SÍ O SÍ!",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Saltas. Como apenas hay aire que te frene, aceleras muchísimo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨"
+   ],
+   "rotulo": "¡Al vacío!",
+   "fondo": "cielo",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En menos de un minuto superas la velocidad del sonido. Sin avión.",
+   "tipo": "numero",
+   "valor": "1.357",
+   "unidad": "km/h",
+   "emojis": [
+    "⚡"
+   ],
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Más rápido que un avión de pasajeros, que va a unos novecientos.",
+   "tipo": "versus",
+   "emojis": [
+    "🧑‍🚀",
+    "✈️"
+   ],
+   "rotulos": [
+    "Tú",
+    "Avión"
+   ],
+   "rotulo": "¿Quién gana?",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Luego el aire se espesa y te frena, como un colchón invisible.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️"
+   ],
+   "rotulo": "Frenada natural",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Tras unos cuatro minutos de caída libre, abres el paracaídas.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "minutos de caída libre",
+   "emojis": [
+    "⏱️"
+   ],
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Lo más sorprendente: en dos mil doce alguien lo hizo de verdad.",
+   "tipo": "fecha",
+   "anio": "2012",
+   "emojis": [
+    "🏆"
+   ],
+   "rotulo": "Salto real",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Aterrizas con las piernas temblando y la mejor historia para contar.",
+   "tipo": "sello",
+   "emojis": [
+    "🪂"
+   ],
+   "sello": "¡ATERRIZAJE!",
+   "fondo": "campo",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Tú saltarías? Dímelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

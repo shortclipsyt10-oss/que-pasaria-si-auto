@@ -1,0 +1,156 @@
+{
+ "id": "046-si-tuvieras-un-trozo-de-estrella-de-neutrones",
+ "titulo": "¿Y si tuvieras un terrón de estrella de neutrones en la mano? ⭐",
+ "descripcion": "Es del tamaño de un terrón de azúcar, pero pesa como una montaña. Spoiler: no te lo podrías quedar mucho tiempo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#estrellas",
+  "#fisica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "estrella de neutrones",
+  "espacio",
+  "física",
+  "densidad"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿PESA COMO UNA MONTAÑA?",
+  "emojis": [
+   "⭐",
+   "🧊"
+  ]
+ },
+ "nota_veracidad": "Toda la humanidad (unos 8.000 millones de personas, ~5×10^11 kg) comprimida a esa densidad ocuparía aproximadamente medio terrón. Según la NASA, un terrón de azúcar de material de estrella de neutrones pesaría en la Tierra alrededor de mil millones de toneladas, como una montaña. Una estrella de neutrones típica mide unos 20 km de diámetro y tiene alrededor de 1,4 veces la masa del Sol. Lo que pasaría con un trozo traído a la Tierra es especulativo: fuera de la gravedad de la estrella, la materia no seguiría tan comprimida y se expandiría violentamente; el vídeo lo cuenta como experimento mental y lo indica.",
+ "fuentes": [
+  "NASA Goddard (2024), 'Neutron Stars' (NICER / Imagine the Universe)",
+  "NASA (2017), 'Neutron star merger' – explicaciones divulgativas sobre densidad",
+  "Lattimer, J. M. y Prakash, M. (2004), Science, 'The physics of neutron stars'"
+ ],
+ "claves": [
+  "neutrones",
+  "toneladas",
+  "montaña",
+  "kilómetros",
+  "Sol",
+  "suelo"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tuvieras en la mano un terrón de azúcar hecho de estrella de neutrones?",
+   "tipo": "pregunta",
+   "emojis": [
+    "⭐",
+    "🧊"
+   ]
+  },
+  {
+   "texto": "Es lo que queda cuando una estrella gigante explota. Mide unos veinte kilómetros, como una ciudad.",
+   "tipo": "emoji",
+   "emojis": [
+    "💫"
+   ],
+   "rotulo": "Del tamaño de una ciudad",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero dentro aprieta más masa que todo nuestro Sol.",
+   "tipo": "versus",
+   "emojis": [
+    "⭐",
+    "☀️"
+   ],
+   "rotulos": [
+    "Estrella de neutrones",
+    "Sol"
+   ],
+   "rotulo": "¿Cuál pesa más?",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Tu terrón es diminuto, pero según la NASA pesaría unos mil millones de toneladas.",
+   "tipo": "numero",
+   "valor": "1.000.000.000",
+   "unidad": "toneladas",
+   "emojis": [
+    "🧊"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Eso es lo mismo que pesa una montaña entera.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛰️"
+   ],
+   "rotulo": "Una montaña en la mano",
+   "fondo": "campo"
+  },
+  {
+   "texto": "En cuanto lo sueltas, atraviesa la mesa y el suelo como si fueran mantequilla.",
+   "tipo": "sello",
+   "emojis": [
+    "🧈"
+   ],
+   "sello": "¡ZAS!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y seguiría bajando, hundiéndose hacia el centro de la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕳️"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Aunque fuera de su estrella probablemente no aguantaría tan apretado y se expandiría de golpe.",
+   "tipo": "duda",
+   "emojis": [
+    "💥"
+   ],
+   "sello": "¿EXPLOTARÍA?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo más sorprendente: si apretaras a todos los humanos así, cabríamos en un terrón de azúcar.",
+   "tipo": "sello",
+   "emojis": [
+    "👨‍👩‍👧‍👦"
+   ],
+   "sello": "¡TODOS DENTRO!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Moraleja: hay recuerdos del espacio que es mejor dejar donde están.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "👋"
+   ],
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Qué te traerías tú del espacio? Dímelo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

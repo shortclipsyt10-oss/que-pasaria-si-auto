@@ -1,0 +1,169 @@
+{
+ "id": "048-si-durmieras-como-un-delfin",
+ "titulo": "¿Y si durmieras con medio cerebro, como un delfín? 🐬",
+ "descripcion": "Los delfines duermen con una mitad del cerebro y vigilan con la otra. ¿Y si tú pudieras hacer lo mismo?",
+ "hashtags": [
+  "#quepasariasi",
+  "#dormir",
+  "#delfines",
+  "#cerebro",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "dormir",
+  "delfines",
+  "cerebro",
+  "sueño"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿DORMIR A MEDIAS?",
+  "emojis": [
+   "🐬",
+   "😴"
+  ]
+ },
+ "nota_veracidad": "Los delfines y otros cetáceos tienen sueño unihemisférico: una mitad del cerebro duerme mientras la otra sigue despierta, a menudo con un ojo abierto (Mukhametov et al., 1977; Rattenborg et al., 2000). Algunos patos y las fragatas también lo hacen; las fragatas duermen volando unos 42 minutos al día (Rattenborg et al., 2016). En humanos se ha visto un eco de esto: la primera noche en un sitio nuevo, el hemisferio izquierdo duerme menos profundo y vigila (Tamaki et al., 2016). Un humano durmiendo así es un experimento mental.",
+ "fuentes": [
+  "Rattenborg, N. C. et al. (2000), Neuroscience & Biobehavioral Reviews, sueño unihemisférico",
+  "Rattenborg, N. C. et al. (2016), Nature Communications, sueño en vuelo de las fragatas",
+  "Tamaki, M. et al. (2016), Current Biology, 'Night watch in one brain hemisphere during sleep'"
+ ],
+ "claves": [
+  "mitad",
+  "cerebro",
+  "ojo",
+  "delfines",
+  "noche",
+  "nuevo"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras dormir con medio cerebro, como hacen los delfines?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐬",
+    "😴"
+   ]
+  },
+  {
+   "texto": "Los delfines deben subir a respirar, así que una mitad del cerebro duerme y la otra vigila.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐬",
+    "🧠"
+   ],
+   "rotulo": "Medio cerebro de guardia",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Y lo hacen con un ojo abierto.",
+   "tipo": "sello",
+   "emojis": [
+    "👁️"
+   ],
+   "sello": "¡UN OJO ABIERTO!",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Imagínalo en ti: la mitad izquierda duerme, la derecha mira la tele.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "😴"
+   ],
+   "rotulo": "Modo delfín",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Podrías vigilar toda la noche sin perder sueño.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🚪",
+     "Vigilar la puerta"
+    ],
+    [
+     "⏰",
+     "Oír el despertador"
+    ],
+    [
+     "🍪",
+     "Pillar al que roba galletas"
+    ]
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Las fragatas van más allá: duermen volando, unos cuarenta y dos minutos al día.",
+   "tipo": "numero",
+   "valor": "42",
+   "unidad": "minutos de sueño al día",
+   "emojis": [
+    "🐦"
+   ],
+   "fondo": "cielo"
+  },
+  {
+   "texto": "El problema: cada mitad necesita su turno, así que pasarías más horas en la cama.",
+   "tipo": "sello",
+   "emojis": [
+    "🛏️"
+   ],
+   "sello": "¡TURNO DOBLE!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "¿Y si cada mitad se levantara con un humor distinto? Eso ya es especulación.",
+   "tipo": "duda",
+   "emojis": [
+    "😊",
+    "😠"
+   ],
+   "sello": "¿DOS HUMORES?",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Lo más sorprendente: tú ya lo haces un poco. La primera noche en un sitio nuevo, una mitad de tu cerebro vigila.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏨",
+    "🧠"
+   ],
+   "rotulo": "Guardia nocturna",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Por eso esa noche casi nunca se duerme bien.",
+   "tipo": "emoji",
+   "emojis": [
+    "😪"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "¿Te pasa a ti? Cuéntamelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

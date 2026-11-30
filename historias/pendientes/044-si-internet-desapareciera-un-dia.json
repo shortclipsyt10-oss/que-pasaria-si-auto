@@ -1,0 +1,174 @@
+{
+ "id": "044-si-internet-desapareciera-un-dia",
+ "titulo": "¿Qué pasaría si internet desapareciera un día entero? 🌐",
+ "descripcion": "Ni mensajes, ni vídeos, ni mapas en el móvil. Veinticuatro horas sin internet cambiarían el mundo más de lo que crees.",
+ "hashtags": [
+  "#quepasariasi",
+  "#internet",
+  "#tecnologia",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "internet",
+  "tecnología",
+  "móvil",
+  "curiosidades"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿UN DÍA SIN INTERNET?",
+  "emojis": [
+   "🌐",
+   "📵"
+  ]
+ },
+ "nota_veracidad": "Según la UIT (2024), unos 5.500 millones de personas usan internet, alrededor del 68 % de la población mundial. Más del 95 % del tráfico intercontinental viaja por unos 500 cables submarinos (TeleGeography, 2024). WhatsApp gestiona unos 100.000 millones de mensajes al día (Meta, 2020). Un apagón total de internet es un escenario hipotético; las consecuencias concretas (pagos, transporte, conversaciones) son una simplificación divertida, no un cálculo.",
+ "fuentes": [
+  "UIT (2024), 'Facts and Figures 2024'",
+  "TeleGeography (2024), Submarine Cable Map",
+  "Meta (2020), cifras de mensajes diarios de WhatsApp"
+ ],
+ "claves": [
+  "internet",
+  "millones",
+  "cables",
+  "mensajes",
+  "mapas",
+  "hablar"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana internet desapareciera durante un día entero?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌐",
+    "📵"
+   ]
+  },
+  {
+   "texto": "Lo usan unos cinco mil quinientos millones de personas.",
+   "tipo": "numero",
+   "valor": "5.500.000.000",
+   "unidad": "personas conectadas",
+   "emojis": [
+    "📱"
+   ],
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Te despiertas, abres el móvil… y nada. Ni mensajes, ni vídeos, ni memes.",
+   "tipo": "sello",
+   "emojis": [
+    "📱"
+   ],
+   "sello": "¡SIN CONEXIÓN!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Solo por WhatsApp se envían unos cien mil millones de mensajes al día. Hoy, cero.",
+   "tipo": "numero",
+   "valor": "100.000.000.000",
+   "unidad": "mensajes al día",
+   "emojis": [
+    "💬"
+   ],
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Casi todo viaja por cables gigantes bajo el mar. Hoy, apagados.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐙",
+    "🔌"
+   ],
+   "rotulo": "Cables submarinos",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Pagar con tarjeta, pedir un taxi o mirar el mapa se volvería complicadísimo.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💳",
+     "Pagos"
+    ],
+    [
+     "🚕",
+     "Transporte"
+    ],
+    [
+     "🗺️",
+     "Mapas"
+    ]
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Volverían los mapas de papel, preguntar por la calle y llamar al timbre del vecino.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🚪"
+   ],
+   "rotulo": "Modo antiguo",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y probablemente la gente saldría al parque a hablar cara a cara.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗣️",
+    "🌳"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo más sorprendente: miles de millones de personas sin pantalla, mirando el cielo a la vez.",
+   "tipo": "duda",
+   "emojis": [
+    "🌅"
+   ],
+   "sello": "¿PARANOIA O PAZ?",
+   "fondo": "cielo",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Al día siguiente, todos subiríamos fotos de lo bien que lo pasamos sin internet.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤳",
+    "😂"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Tú aguantarías un día sin internet? Dímelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}
