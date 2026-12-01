@@ -1,0 +1,178 @@
+{
+ "id": "050-si-volaras-con-globos-de-helio",
+ "titulo": "¿Y si intentaras volar con globos de helio? 🎈",
+ "descripcion": "Un globo de fiesta levanta lo que pesa un caramelo. ¿Cuántos necesitarías para despegar tú?",
+ "hashtags": [
+  "#quepasariasi",
+  "#globos",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "globos",
+  "helio",
+  "física",
+  "volar"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿VOLAR CON GLOBOS?",
+  "emojis": [
+   "🎈",
+   "🧍"
+  ]
+ },
+ "nota_veracidad": "El helio levanta alrededor de 1 gramo por litro en el aire a nivel del mar. Un globo de fiesta típico de unos 28 cm tiene unos 11-14 litros, así que levanta unos 10-14 g restando el peso del látex queda en torno a 10 g. Para 70 kg harían falta del orden de 7.000 globos; es una estimación redondeada. A más altura el aire es menos denso y empuja menos, y los globos se expanden hasta reventar; a qué altura exacta revientan depende del globo, por eso se dice 'probablemente'. No es algo para intentar: es un experimento mental.",
+ "fuentes": [
+  "NASA Glenn Research Center, 'Buoyancy' / principio de Arquímedes",
+  "Munroe, R. (2014), What If?, capítulos sobre globos y flotación",
+  "NOAA, densidad del aire con la altitud (atmósfera estándar)"
+ ],
+ "claves": [
+  "globos",
+  "helio",
+  "siete mil",
+  "gramos",
+  "reventar"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si intentaras volar atándote globos de helio?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🎈",
+    "🧍"
+   ]
+  },
+  {
+   "texto": "Empiezas con un globo de fiesta. Levanta unos diez gramos: lo que pesa un caramelo.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "gramos por globo",
+   "emojis": [
+    "🍬"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Atas cien globos. Tus pies siguen pegados al suelo.",
+   "tipo": "sello",
+   "emojis": [
+    "🎈"
+   ],
+   "sello": "¡NI SE MUEVE!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Para levantar setenta kilos harían falta unos siete mil globos.",
+   "tipo": "numero",
+   "valor": "7.000",
+   "unidad": "globos de fiesta",
+   "emojis": [
+    "🎈"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Tus amigos tardarían horas en inflarlos, y la tienda se quedaría sin helio.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "🎈"
+   ],
+   "rotulo": "Horas inflando",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cuando por fin despegas, subes despacito, como una burbuja.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🧍"
+   ],
+   "rotulo": "¡Despegue!",
+   "fondo": "cielo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero arriba el aire es más fino y empuja menos, y los globos se hinchan.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌬️",
+     "Aire más fino"
+    ],
+    [
+     "🎈",
+     "Globos más grandes"
+    ],
+    [
+     "🥶",
+     "Mucho frío"
+    ]
+   ],
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Probablemente, varios kilómetros más arriba, empezarían a reventar uno a uno.",
+   "tipo": "sello",
+   "emojis": [
+    "💥"
+   ],
+   "sello": "¡POP!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y bajarías poco a poco, como un ascensor muy lento y muy ruidoso.",
+   "tipo": "emoji",
+   "emojis": [
+    "⬇️",
+    "🎈"
+   ],
+   "rotulo": "Bajada en pops",
+   "fondo": "cielo",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Moraleja: para volar, mejor un globo aerostático de verdad. Con piloto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪂",
+    "😅"
+   ],
+   "rotulo": "Mejor con piloto",
+   "fondo": "campo",
+   "personajes": [
+    "chico",
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Cuántos globos apostabas tú? Dímelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "051-si-olieras-como-un-perro",
+ "titulo": "¿Y si tuvieras el olfato de un perro? 🐶",
+ "descripcion": "Un perro puede oler cosas que para ti no existen. ¿Cómo sería un día con su nariz?",
+ "hashtags": [
+  "#quepasariasi",
+  "#perros",
+  "#olfato",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "perros",
+  "olfato",
+  "nariz",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿NARIZ DE PERRO?",
+  "emojis": [
+   "🐶",
+   "👃"
+  ]
+ },
+ "nota_veracidad": "Los perros tienen hasta unos 300 millones de receptores olfativos frente a unos 6 millones en humanos, y la parte de su cerebro dedicada al olor es proporcionalmente unas 40 veces mayor (cifras divulgadas por Horowitz y por la PBS/NOVA, 'Dogs' Dazzling Sense of Smell'). Pueden detectar algunas sustancias en concentraciones de partes por billón. Los perros detectores se usan en aeropuertos y para encontrar personas, y también se estudia su capacidad para oler cambios en el cuerpo humano. Que un humano tuviera esa nariz, y cómo lo viviría, es especulación.",
+ "fuentes": [
+  "Horowitz, A. (2016), Being a Dog: Following the Dog into a World of Smell",
+  "PBS NOVA (2012), 'Dogs' Dazzling Sense of Smell'",
+  "Craven, B. A. et al. (2010), Journal of the Royal Society Interface, aerodinámica de la nariz del perro"
+ ],
+ "claves": [
+  "nariz",
+  "millones",
+  "olor",
+  "ayer",
+  "perro"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras con el olfato de un perro?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐶",
+    "👃"
+   ]
+  },
+  {
+   "texto": "Tú tienes unos seis millones de receptores de olor en la nariz.",
+   "tipo": "numero",
+   "valor": "6.000.000",
+   "unidad": "receptores humanos",
+   "emojis": [
+    "👃"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Un perro, hasta trescientos millones.",
+   "tipo": "numero",
+   "valor": "300.000.000",
+   "unidad": "receptores de perro",
+   "emojis": [
+    "🐶"
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Al abrir los ojos, el desayuno te golpea: sabrías qué hay en la cocina antes de levantarte.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍳",
+    "🥓"
+   ],
+   "rotulo": "Olor a desayuno",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "En la calle, cada farola sería un periódico: quién pasó, cuándo y qué comió.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🧍",
+     "Quién pasó"
+    ],
+    [
+     "⏰",
+     "Hace cuánto"
+    ],
+    [
+     "🍕",
+     "Qué comió"
+    ]
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Porque los perros huelen el pasado: un rastro puede durar horas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐾",
+    "⏳"
+   ],
+   "rotulo": "Oler el ayer",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Y nunca más perderías las llaves. Ni los calcetines.",
+   "tipo": "sello",
+   "emojis": [
+    "🔑",
+    "🧦"
+   ],
+   "sello": "¡ENCONTRADO!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Lo malo: el autobús en hora punta sería una pesadilla.",
+   "tipo": "sello",
+   "emojis": [
+    "🚌"
+   ],
+   "sello": "¡PUAJ!",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Lo más sorprendente: la nariz del perro separa el aire para respirar del aire para oler.",
+   "tipo": "versus",
+   "emojis": [
+    "🌬️",
+    "👃"
+   ],
+   "rotulos": [
+    "Respirar",
+    "Oler"
+   ],
+   "rotulo": "Dos caminos",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Por eso un perro puede oler mientras respira, sin perder la pista ni un segundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "✨"
+   ],
+   "rotulo": "Nariz sin pausa",
+   "fondo": "campo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "¿Qué olerías primero? Cuéntamelo y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

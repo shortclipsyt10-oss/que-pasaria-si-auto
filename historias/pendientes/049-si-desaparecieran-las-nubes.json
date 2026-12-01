@@ -1,0 +1,171 @@
+{
+ "id": "049-si-desaparecieran-las-nubes",
+ "titulo": "¿Qué pasaría si desaparecieran todas las nubes? ☁️",
+ "descripcion": "Las nubes tapan dos tercios del planeta y casi nunca pensamos en ellas. ¿Qué pasaría si mañana el cielo amaneciera vacío?",
+ "hashtags": [
+  "#quepasariasi",
+  "#nubes",
+  "#clima",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "nubes",
+  "clima",
+  "lluvia",
+  "tierra"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿CIELO SIN NUBES?",
+  "emojis": [
+   "☁️",
+   "☀️"
+  ]
+ },
+ "nota_veracidad": "Las nubes cubren en promedio cerca del 67 % de la superficie terrestre (King et al., 2013, con datos del satélite MODIS de la NASA). En conjunto enfrían el planeta: su efecto radiativo neto es de unos -20 W/m² (Loeb et al., 2009, datos CERES de la NASA), y sin ellas la Tierra reflejaría mucha menos luz solar. Sin nubes no hay lluvia ni nieve, así que el ciclo del agua se rompe. La escala del calentamiento y la sequía es una estimación simplificada: un mundo sin nubes es un experimento mental.",
+ "fuentes": [
+  "King, M. D. et al. (2013), IEEE Transactions on Geoscience and Remote Sensing, cobertura de nubes con MODIS",
+  "Loeb, N. G. et al. (2009), Journal of Climate, balance energético CERES",
+  "NASA Earth Observatory, 'Clouds and Radiation'"
+ ],
+ "claves": [
+  "nubes",
+  "lluvia",
+  "sol",
+  "noches",
+  "calor"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todas las nubes del cielo?",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "❓"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primero, un día perfecto: sol en todo el planeta, a la vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "😎"
+   ],
+   "rotulo": "Sol para todos",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero las nubes tapaban casi dos tercios de la Tierra.",
+   "tipo": "numero",
+   "valor": "67",
+   "unidad": "% del planeta cubierto",
+   "emojis": [
+    "☁️"
+   ],
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y funcionaban como una sombrilla gigante que devolvía la luz del Sol al espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛱️",
+    "🌞"
+   ],
+   "rotulo": "Sombrilla planetaria",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Sin ellas, el planeta empezaría a calentarse.",
+   "tipo": "sello",
+   "emojis": [
+    "🌡️"
+   ],
+   "sello": "¡MÁS CALOR!",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Las noches, en cambio, serían más frías: las nubes hacían de manta.",
+   "tipo": "versus",
+   "emojis": [
+    "🥵",
+    "🥶"
+   ],
+   "rotulos": [
+    "Día",
+    "Noche"
+   ],
+   "rotulo": "Extremos",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Y lo más grave: sin nubes, no hay lluvia. Ni una gota.",
+   "tipo": "sello",
+   "emojis": [
+    "🌧️"
+   ],
+   "sello": "¡NADA!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los ríos bajarían, los campos se secarían y los paraguas se jubilarían.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🏞️",
+     "Ríos más bajos"
+    ],
+    [
+     "🌾",
+     "Campos secos"
+    ],
+    [
+     "☂️",
+     "Paraguas en paro"
+    ]
+   ],
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Eso sí, los astrónomos estarían encantados: cielo despejado todas las noches.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔭",
+    "✨"
+   ],
+   "rotulo": "Noche perfecta",
+   "fondo": "noche",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La buena noticia: el agua seguiría evaporándose, así que las nubes volverían a formarse enseguida.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "☁️"
+   ],
+   "rotulo": "Vuelven solas",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "¿Prefieres un mes sin nubes o un mes de lluvia? Cuéntamelo y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

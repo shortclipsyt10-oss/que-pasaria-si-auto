@@ -1,0 +1,178 @@
+{
+ "id": "052-si-desapareciera-el-plastico",
+ "titulo": "¿Qué pasaría si todo el plástico desapareciera de golpe? 🧴",
+ "descripcion": "El plástico está en tu ropa, tu móvil y tu coche. ¿Qué te quedaría si se esfumara en un segundo?",
+ "hashtags": [
+  "#quepasariasi",
+  "#plastico",
+  "#ciencia",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "plástico",
+  "materiales",
+  "casa",
+  "ropa"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿ADIÓS PLÁSTICO?",
+  "emojis": [
+   "🧴",
+   "💨"
+  ]
+ },
+ "nota_veracidad": "Según la OCDE (Global Plastics Outlook, 2022), el mundo produjo unos 460 millones de toneladas de plástico en 2019. El poliéster es la fibra más usada en ropa: algo más de la mitad de toda la producción de fibras textiles (Textile Exchange, Materials Market Report 2023). Móviles, enchufes, cables y coches llevan mucho plástico; en un coche puede suponer alrededor de la mitad del volumen de piezas pero solo cerca del 10 % del peso (cifras de la industria, aproximadas). La desaparición instantánea es un experimento mental.",
+ "fuentes": [
+  "OCDE (2022), Global Plastics Outlook",
+  "Textile Exchange (2023), Materials Market Report",
+  "Geyer, R., Jambeck, J. R. y Law, K. L. (2017), Science Advances, 'Production, use, and fate of all plastics ever made'"
+ ],
+ "claves": [
+  "plástico",
+  "ropa",
+  "móvil",
+  "millones",
+  "toneladas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todo el plástico del mundo desapareciera de golpe?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧴",
+    "💨"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primer segundo: tu móvil se queda sin carcasa, sin botones y medio desnudo.",
+   "tipo": "sello",
+   "emojis": [
+    "📱"
+   ],
+   "sello": "¡SIN CARCASA!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Y tu ropa... más de la mitad de las fibras del mundo son poliéster, que es plástico.",
+   "tipo": "sello",
+   "emojis": [
+    "👕"
+   ],
+   "sello": "¡UPS!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Mejor que lleves algo de algodón o de lana.",
+   "tipo": "versus",
+   "emojis": [
+    "🐑",
+    "🧵"
+   ],
+   "rotulos": [
+    "Lana",
+    "Poliéster"
+   ],
+   "rotulo": "Gana la oveja",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "En casa, adiós a los enchufes, los cables y el cepillo de dientes.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🔌",
+     "Enchufes"
+    ],
+    [
+     "🪥",
+     "Cepillo de dientes"
+    ],
+    [
+     "🧸",
+     "Juguetes"
+    ]
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los coches perderían el salpicadero, los asientos y los parachoques.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "💨"
+   ],
+   "rotulo": "Coche en esqueleto",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Cada año el mundo fabrica unos cuatrocientos sesenta millones de toneladas de plástico.",
+   "tipo": "numero",
+   "valor": "460.000.000",
+   "unidad": "toneladas al año",
+   "emojis": [
+    "🏭"
+   ],
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Todo eso, puf, en un segundo.",
+   "tipo": "sello",
+   "emojis": [
+    "✨"
+   ],
+   "sello": "¡PUF!",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Lo bueno: los océanos se librarían de millones de bolsas y botellas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "🌊"
+   ],
+   "rotulo": "Mar más limpio",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Volveríamos al vidrio, la madera y el metal, como hace cien años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍾",
+    "🪵"
+   ],
+   "rotulo": "Vuelta al vidrio",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Qué echarías más de menos? Dímelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

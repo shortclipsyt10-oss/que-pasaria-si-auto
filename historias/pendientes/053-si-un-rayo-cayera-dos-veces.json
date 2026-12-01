@@ -1,0 +1,169 @@
+{
+ "id": "053-si-un-rayo-cayera-dos-veces",
+ "titulo": "¿Y si un rayo cayera dos veces en el mismo sitio? ⚡",
+ "descripcion": "Dicen que un rayo nunca cae dos veces en el mismo sitio. Hay un edificio que lo desmiente unas veinte veces al año.",
+ "hashtags": [
+  "#quepasariasi",
+  "#rayos",
+  "#mitos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "rayos",
+  "mitos",
+  "tormentas",
+  "clima"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿MITO O VERDAD?",
+  "emojis": [
+   "⚡",
+   "🏙️"
+  ]
+ },
+ "nota_veracidad": "El dicho es un mito: el Servicio Meteorológico Nacional de EE. UU. (NOAA/NWS) indica que el Empire State Building recibe unos 20-25 rayos al año. En la Tierra caen unos 44 rayos por segundo de media, alrededor de 1.400 millones de destellos al año (NASA, sensores LIS/OTD). Un rayo puede calentar el aire a unos 27.000-30.000 °C, unas cinco veces la superficie del Sol (NWS). El pararrayos lo inventó Benjamin Franklin en el siglo XVIII. La escena de 'dos rayos en tu jardín' es ilustrativa.",
+ "fuentes": [
+  "NOAA National Weather Service, 'Lightning Myths' y 'How Hot is Lightning?'",
+  "NASA Global Hydrology Resource Center, datos de rayos LIS/OTD",
+  "Christian, H. J. et al. (2003), Journal of Geophysical Research, distribución global de rayos"
+ ],
+ "claves": [
+  "rayo",
+  "dos veces",
+  "mito",
+  "segundo",
+  "sol"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un rayo cayera dos veces en el mismo sitio?",
+   "tipo": "pregunta",
+   "emojis": [
+    "⚡",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Dicen que eso nunca pasa. Que el rayo no repite.",
+   "tipo": "duda",
+   "emojis": [
+    "👵",
+    "⚡"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pues el Empire State de Nueva York recibe unos veinte rayos cada año.",
+   "tipo": "numero",
+   "valor": "20",
+   "unidad": "rayos al año",
+   "emojis": [
+    "🏙️"
+   ],
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "Así que sí: el rayo repite, y le encanta lo alto y puntiagudo.",
+   "tipo": "sello",
+   "emojis": [
+    "⚡"
+   ],
+   "sello": "¡MITO FALSO!",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "Y no es raro: en la Tierra caen unos cuarenta y cuatro rayos cada segundo.",
+   "tipo": "numero",
+   "valor": "44",
+   "unidad": "rayos por segundo",
+   "emojis": [
+    "⚡"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Cada uno calienta el aire a unos treinta mil grados: cinco veces más que la superficie del Sol.",
+   "tipo": "versus",
+   "emojis": [
+    "⚡",
+    "☀️"
+   ],
+   "rotulos": [
+    "Rayo",
+    "Sol"
+   ],
+   "rotulo": "Gana el rayo",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Ese calor hace que el aire explote hacia fuera. Eso es el trueno.",
+   "tipo": "sello",
+   "emojis": [
+    "🌩️"
+   ],
+   "sello": "¡BOOM!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Por eso los edificios altos llevan pararrayos: una varilla que guía el rayo hasta el suelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏢",
+    "⬇️"
+   ],
+   "rotulo": "Pararrayos",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El truco para ti: si oyes el trueno, métete en casa, que el rayo puede llegar lejos.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🏠",
+     "Entra en casa"
+    ],
+    [
+     "🌳",
+     "Lejos de árboles"
+    ],
+    [
+     "⏱️",
+     "Espera media hora"
+    ]
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Moraleja: el rayo no tiene memoria, pero sí muy buena puntería.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎯",
+    "⚡"
+   ],
+   "rotulo": "Buena puntería",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Qué otro mito desmontamos? Escríbelo en comentarios y síguenos para más.",
+   "tipo": "final"
+  }
+ ]
+}

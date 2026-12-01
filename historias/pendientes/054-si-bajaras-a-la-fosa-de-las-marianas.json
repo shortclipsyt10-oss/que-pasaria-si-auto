@@ -1,0 +1,161 @@
+{
+ "id": "054-si-bajaras-a-la-fosa-de-las-marianas",
+ "titulo": "¿Y si bajaras al punto más profundo del océano? 🌊",
+ "descripcion": "Casi once kilómetros de agua encima. Oscuridad total y peces que nadie ha visto. ¿Qué encontrarías allí abajo?",
+ "hashtags": [
+  "#quepasariasi",
+  "#oceano",
+  "#marianas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "océano",
+  "fosa de las Marianas",
+  "profundidad",
+  "submarino"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿11 KM BAJO EL MAR?",
+  "emojis": [
+   "🌊",
+   "🐟"
+  ]
+ },
+ "nota_veracidad": "El abismo Challenger, en la fosa de las Marianas, tiene unos 10.935 m de profundidad (Greenaway et al., 2021; NOAA). Allí la presión ronda los 1.100 bar, más de mil veces la del nivel del mar; NOAA la describe como 'más de 8 toneladas por pulgada cuadrada'. La luz del Sol prácticamente desaparece a partir de unos 1.000 m (NOAA Ocean Explorer). El pez caracol de las Marianas vive hasta unos 8.000 m (Gerringer et al., 2017) y en 2023 se filmó un pez caracol a 8.336 m (Universidad de Australia Occidental). En 1960 Jacques Piccard y Don Walsh bajaron en el batiscafo Trieste; en 2012 lo hizo James Cameron, y hasta las inmersiones de Victor Vescovo en 2019 solo esas tres personas habían llegado al fondo, frente a los doce astronautas que pisaron la Luna. Una uña de pulgar (~1,5 cm²) soporta allí unas 1,6 toneladas, el peso aproximado de un coche. El viaje en primera persona es ilustrativo.",
+ "fuentes": [
+  "NOAA Ocean Exploration, 'How deep is the ocean?' y 'Challenger Deep'",
+  "Gerringer, M. E. et al. (2017), Zoological Journal of the Linnean Society, Pseudoliparis swirei",
+  "Greenaway, S. et al. (2021), Geophysical Research Letters, profundidad del abismo Challenger"
+ ],
+ "claves": [
+  "fosa",
+  "once",
+  "kilómetros",
+  "presión",
+  "oscuridad",
+  "pez"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si bajaras al punto más profundo del océano?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌊",
+    "⬇️"
+   ]
+  },
+  {
+   "texto": "Destino: la fosa de las Marianas, en el Pacífico. Casi once kilómetros hacia abajo.",
+   "tipo": "numero",
+   "valor": "10.935",
+   "unidad": "metros de profundidad",
+   "emojis": [
+    "🌊"
+   ],
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Cabría el Everest dentro y aún sobraría más de un kilómetro de agua.",
+   "tipo": "versus",
+   "emojis": [
+    "🏔️",
+    "🌊"
+   ],
+   "rotulos": [
+    "Everest",
+    "Fosa"
+   ],
+   "rotulo": "Gana la fosa",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Te subes a un submarino especial y empieza la bajada: varias horas de viaje.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "⏳"
+   ],
+   "rotulo": "Horas bajando",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Al pasar los mil metros, la luz del Sol desaparece. Oscuridad total.",
+   "tipo": "sello",
+   "emojis": [
+    "🔦"
+   ],
+   "sello": "¡A OSCURAS!",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Allí abajo la presión es más de mil veces la de la superficie.",
+   "tipo": "numero",
+   "valor": "1.000",
+   "unidad": "veces más presión",
+   "emojis": [
+    "🗜️"
+   ],
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Como tener un coche aparcado encima de la uña del dedo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "💅"
+   ],
+   "rotulo": "Aprieta un poco",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Y aun así hay vida: el pez caracol nada tan tranquilo a ocho mil metros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "✨"
+   ],
+   "rotulo": "Pez caracol",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "En mil novecientos sesenta, dos exploradores llegaron hasta el fondo por primera vez.",
+   "tipo": "fecha",
+   "anio": "1960",
+   "emojis": [
+    "🚢"
+   ],
+   "rotulo": "Primera bajada",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Lo más sorprendente: hasta dos mil diecinueve, solo tres personas habían llegado allí. A la Luna, doce.",
+   "tipo": "versus",
+   "emojis": [
+    "🌙",
+    "🌊"
+   ],
+   "rotulos": [
+    "Luna",
+    "Fosa"
+   ],
+   "rotulo": "¿Cuál es más rara?",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "¿Bajarías tú? Responde sí o no y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
