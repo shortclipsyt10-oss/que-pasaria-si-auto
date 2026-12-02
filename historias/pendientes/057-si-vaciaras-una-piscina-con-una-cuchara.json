@@ -1,0 +1,182 @@
+{
+ "id": "057-si-vaciaras-una-piscina-con-una-cuchara",
+ "titulo": "¿Y si vaciaras una piscina olímpica con una cuchara? 🥄",
+ "descripcion": "Dos millones y medio de litros y una cucharita. ¿Cuánto tardarías? Y ojo, que el Sol juega en tu contra... o a tu favor.",
+ "hashtags": [
+  "#quepasariasi",
+  "#piscina",
+  "#matematicas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "piscina",
+  "cuchara",
+  "agua",
+  "cálculos"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿CON UNA CUCHARA?",
+  "emojis": [
+   "🥄",
+   "🏊"
+  ]
+ },
+ "nota_veracidad": "Una piscina olímpica mide 50 x 25 m con al menos 2 m de profundidad (World Aquatics), unos 2.500 m³ o 2,5 millones de litros. Una cuchara sopera contiene unos 15 ml, así que son unos 167 millones de cucharadas; a una por segundo sin parar son unos 167 millones de segundos, alrededor de 5,3 años. La evaporación de una piscina exterior en verano caluroso suele estimarse en unos 5-7 mm al día; con unos 6 mm diarios, 2 m de agua tardarían alrededor de un año en evaporarse, sin contar lluvia ni días frescos, así que es una estimación aproximada ('probablemente' en la narración). La escena de la piscina se presenta como un reto imaginario.",
+ "fuentes": [
+  "World Aquatics (FINA), reglamento de instalaciones: piscina olímpica 50 x 25 m",
+  "U.S. Department of Energy, 'Reducing Swimming Pool Energy Costs' (pérdidas por evaporación)",
+  "Cálculo propio: 2.500.000 L / 0,015 L"
+ ],
+ "claves": [
+  "cuchara",
+  "litros",
+  "millones",
+  "años",
+  "evaporación",
+  "Sol"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si intentaras vaciar una piscina olímpica con una cuchara?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🥄",
+    "🏊"
+   ]
+  },
+  {
+   "texto": "Una piscina olímpica guarda unos dos millones y medio de litros de agua.",
+   "tipo": "numero",
+   "valor": "2.500.000",
+   "unidad": "litros",
+   "emojis": [
+    "💧"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "atleta"
+   ]
+  },
+  {
+   "texto": "Tu herramienta: una cuchara sopera. Cabe una cucharada de quince mililitros.",
+   "tipo": "versus",
+   "emojis": [
+    "🥄",
+    "🏊"
+   ],
+   "rotulos": [
+    "Cuchara",
+    "Piscina"
+   ],
+   "rotulo": "Combate justo",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Haces cuentas: necesitas unos ciento sesenta y siete millones de cucharadas.",
+   "tipo": "numero",
+   "valor": "167.000.000",
+   "unidad": "cucharadas",
+   "emojis": [
+    "🥄"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "A una cucharada por segundo, sin comer ni dormir, tardarías más de cinco años.",
+   "tipo": "numero",
+   "valor": "5",
+   "unidad": "años sin parar",
+   "emojis": [
+    "⏳"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Si trabajas ocho horas al día, como un empleo normal, casi dieciséis años.",
+   "tipo": "sello",
+   "emojis": [
+    "💼"
+   ],
+   "sello": "¡16 AÑOS!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero tienes un aliado inesperado: el Sol de verano.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "😎"
+   ],
+   "rotulo": "Un ayudante",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Una piscina al aire libre pierde unos milímetros de agua al día por evaporación.",
+   "tipo": "lista",
+   "items": [
+    [
+     "☀️",
+     "Calor"
+    ],
+    [
+     "🌬️",
+     "Viento"
+    ],
+    [
+     "💧",
+     "Unos 6 mm al día"
+    ]
+   ],
+   "fondo": "playa"
+  },
+  {
+   "texto": "Con mucho calor y sin lluvia, el Sol la vaciaría probablemente en un año. ¡Cinco veces más rápido que tú!",
+   "tipo": "versus",
+   "emojis": [
+    "☀️",
+    "🥄"
+   ],
+   "rotulos": [
+    "Sol",
+    "Tú"
+   ],
+   "rotulo": "Gana el Sol",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Moraleja: a veces, la mejor estrategia es sentarse en una tumbona y esperar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "🥄"
+   ],
+   "rotulo": "Plan perfecto",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "¿Cuánto habrías dicho tú? Escríbelo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

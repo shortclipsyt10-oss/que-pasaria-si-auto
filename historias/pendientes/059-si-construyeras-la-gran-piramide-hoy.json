@@ -1,0 +1,161 @@
+{
+ "id": "059-si-construyeras-la-gran-piramide-hoy",
+ "titulo": "¿Qué pasaría si construyeras la Gran Pirámide hoy? 🏗️",
+ "descripcion": "Más de dos millones de bloques de piedra. ¿Sería fácil con grúas modernas? Te va a sorprender cuánta piedra hay.",
+ "hashtags": [
+  "#quepasariasi",
+  "#egipto",
+  "#historia",
+  "#piramides",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "pirámide",
+  "Egipto",
+  "historia",
+  "construcción"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿PIRÁMIDE HOY?",
+  "emojis": [
+   "🔺",
+   "🏗️"
+  ]
+ },
+ "nota_veracidad": "La Gran Pirámide de Guiza se construyó hacia el 2560 a. C.; medía unos 146 m (hoy unos 138,5 m) y se estima que tiene unos 2,3 millones de bloques de unas 2,5 toneladas de media y un volumen de unos 2,5 millones de m³ (Lehner, 'The Complete Pyramids'). Fue la estructura más alta construida por humanos durante unos 3.800 años, hasta la catedral de Lincoln (siglo XIV). La duración de unos 20 años y los 20.000-30.000 trabajadores son estimaciones de egiptólogos; eso implica colocar un bloque cada pocos minutos (cálculo propio con jornadas de 10 h). El Burj Khalifa (828 m) usó unos 330.000 m³ de hormigón según Emaar, unas siete-ocho veces menos material. Cuánto se tardaría hoy es especulativo; por eso se dice 'probablemente'.",
+ "fuentes": [
+  "Lehner, M. (1997), The Complete Pyramids, Thames & Hudson",
+  "Smithsonian Magazine, artículos sobre la construcción de Guiza",
+  "Emaar Properties, datos técnicos del Burj Khalifa"
+ ],
+ "claves": [
+  "pirámide",
+  "bloques",
+  "millones",
+  "toneladas",
+  "Burj Khalifa",
+  "años"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te encargaran construir hoy la Gran Pirámide de Egipto?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🔺",
+    "🏗️"
+   ]
+  },
+  {
+   "texto": "La original se levantó hace unos cuatro mil quinientos años, sin grúas ni camiones.",
+   "tipo": "fecha",
+   "anio": "2560 a.C.",
+   "emojis": [
+    "🔺"
+   ],
+   "rotulo": "Antiguo Egipto",
+   "fondo": "egipto"
+  },
+  {
+   "texto": "Te piden unos dos millones trescientos mil bloques de piedra.",
+   "tipo": "numero",
+   "valor": "2.300.000",
+   "unidad": "bloques",
+   "emojis": [
+    "🧱"
+   ],
+   "fondo": "egipto",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Cada uno pesa, de media, como dos coches juntos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧱",
+    "🚗"
+   ],
+   "rotulo": "Dos coches",
+   "fondo": "egipto"
+  },
+  {
+   "texto": "Los egipcios tardaron unos veinte años: un bloque colocado cada pocos minutos, día tras día.",
+   "tipo": "sello",
+   "emojis": [
+    "⏱️"
+   ],
+   "sello": "¡SIN PARAR!",
+   "fondo": "egipto",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Tú llegas con grúas, camiones y ordenadores. ¡Esto está chupado!",
+   "tipo": "emoji",
+   "emojis": [
+    "🏗️",
+    "🚚"
+   ],
+   "rotulo": "Modo moderno",
+   "fondo": "desierto",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero entonces comparas: el Burj Khalifa, el edificio más alto del mundo, usó muchísimo menos material.",
+   "tipo": "versus",
+   "emojis": [
+    "🏙️",
+    "🔺"
+   ],
+   "rotulos": [
+    "Burj Khalifa",
+    "Pirámide"
+   ],
+   "rotulo": "Ocho veces más piedra",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "La pirámide es bajita, pero es una montaña maciza de piedra por dentro.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛰️",
+    "🔺"
+   ],
+   "rotulo": "Todo relleno",
+   "fondo": "egipto"
+  },
+  {
+   "texto": "Con máquinas actuales, probablemente seguirías tardando años solo en cortar y mover la piedra.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔",
+    "🏗️"
+   ],
+   "sello": "¿AÑOS?",
+   "fondo": "desierto",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Lo más loco: fue lo más alto hecho por humanos durante unos tres mil ochocientos años.",
+   "tipo": "numero",
+   "valor": "3.800",
+   "unidad": "años de récord",
+   "emojis": [
+    "🏆"
+   ],
+   "fondo": "egipto"
+  },
+  {
+   "texto": "¿Te apuntarías a la obra? Responde sí o no y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

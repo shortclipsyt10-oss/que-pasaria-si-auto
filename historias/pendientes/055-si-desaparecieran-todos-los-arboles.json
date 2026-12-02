@@ -1,0 +1,174 @@
+{
+ "id": "055-si-desaparecieran-todos-los-arboles",
+ "titulo": "¿Qué pasaría si desaparecieran todos los árboles? 🌳",
+ "descripcion": "Tres billones de árboles, ¡puf!, en un segundo. ¿Nos quedaríamos sin aire? La respuesta te va a sorprender.",
+ "hashtags": [
+  "#quepasariasi",
+  "#arboles",
+  "#naturaleza",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "árboles",
+  "bosques",
+  "oxígeno",
+  "naturaleza"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿SIN ÁRBOLES?",
+  "emojis": [
+   "🌳",
+   "❓"
+  ]
+ },
+ "nota_veracidad": "Crowther et al. (2015, Nature) estimaron unos 3,04 billones de árboles en la Tierra, unos 400 por persona. Los bosques cubren cerca del 31 % de la tierra firme (FAO 2020) y albergan a la mayoría de las especies terrestres: el 80 % de los anfibios, el 75 % de las aves y el 68 % de los mamíferos (FAO, El estado de los bosques del mundo 2020). NOAA y NASA indican que el fitoplancton marino produce aproximadamente la mitad del oxígeno; además, la atmósfera guarda tanto oxígeno que no se agotaría en miles de años aunque cesara toda la fotosíntesis terrestre. En la Amazonía, gran parte de la lluvia procede del agua que transpiran los propios árboles (Staal et al., 2018). La desaparición instantánea es imposible; la secuencia es ilustrativa.",
+ "fuentes": [
+  "Crowther, T. W. et al. (2015), Nature, 'Mapping tree density at a global scale'",
+  "FAO (2020), El estado de los bosques del mundo",
+  "NOAA Ocean Service, 'How much oxygen comes from the ocean?'",
+  "Staal, A. et al. (2018), Nature Climate Change, reciclaje de humedad en la Amazonía"
+ ],
+ "claves": [
+  "árboles",
+  "billones",
+  "oxígeno",
+  "plancton",
+  "lluvia",
+  "bosques"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si desaparecieran todos los árboles del planeta?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "❓"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Hay unos tres billones de árboles en la Tierra. Unos cuatrocientos por cada persona.",
+   "tipo": "numero",
+   "valor": "3.000.000.000.000",
+   "unidad": "árboles",
+   "emojis": [
+    "🌳"
+   ],
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Un lunes cualquiera, a las nueve en punto, ¡puf! Todos desaparecen a la vez.",
+   "tipo": "sello",
+   "emojis": [
+    "🌳"
+   ],
+   "sello": "¡PUF!",
+   "fondo": "bosque",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los pájaros se quedan sin rama y las ardillas, flotando un segundo en el aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "🐿️"
+   ],
+   "rotulo": "¿Y mi casa?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Lo primero que piensas: ¡nos vamos a quedar sin oxígeno!",
+   "tipo": "emoji",
+   "emojis": [
+    "😱",
+    "💨"
+   ],
+   "rotulo": "¿Sin aire?",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero no. Más o menos la mitad del oxígeno lo fabrican algas diminutas del mar.",
+   "tipo": "versus",
+   "emojis": [
+    "🌳",
+    "🌊"
+   ],
+   "rotulos": [
+    "Árboles",
+    "Plancton"
+   ],
+   "rotulo": "Empate técnico",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Y el aire guarda tanto oxígeno que duraría miles de años. Respira tranquilo.",
+   "tipo": "sello",
+   "emojis": [
+    "😮‍💨"
+   ],
+   "sello": "¡UF!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "El problema es otro: en los bosques vive la mayoría de los animales de tierra firme.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐸",
+     "Ocho de cada diez anfibios"
+    ],
+    [
+     "🐦",
+     "Tres de cada cuatro aves"
+    ],
+    [
+     "🐻",
+     "Dos de cada tres mamíferos"
+    ]
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Además, en la selva amazónica los árboles fabrican buena parte de su propia lluvia. Sin ellos, llovería mucho menos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🚫"
+   ],
+   "rotulo": "Menos lluvia",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Y adiós a las manzanas, las naranjas, el papel y los columpios del parque.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍎",
+    "📄"
+   ],
+   "rotulo": "Adiós, merienda",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Qué árbol echarías más de menos? Dímelo en comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

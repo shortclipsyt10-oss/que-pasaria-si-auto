@@ -1,0 +1,181 @@
+{
+ "id": "058-si-pusieras-en-fila-tus-vasos-sanguineos",
+ "titulo": "¿Y si pusieras en fila todos los vasos sanguíneos de tu cuerpo? 🫀",
+ "descripcion": "Dentro de ti hay una red de tubos larguísima. ¿Cuántas vueltas daría a la Tierra? El número es una locura.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#corazon",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cuerpo humano",
+  "vasos sanguíneos",
+  "corazón",
+  "sangre"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿2 VUELTAS A LA TIERRA?",
+  "emojis": [
+   "🫀",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "La cifra más citada es que los vasos sanguíneos de un adulto suman unos 100.000 km (unas 60.000 millas, Franklin Institute; American Heart Association), aunque es una estimación aproximada y algunos investigadores creen que podría ser bastante menor, por eso se dice 'según la estimación más citada'. La circunferencia de la Tierra es de unos 40.075 km, así que serían unas dos vueltas y media. La gran mayoría de esa longitud son capilares de unos 5-10 micrómetros, por los que los glóbulos rojos (unos 7-8 micrómetros) pasan prácticamente de uno en uno. El corazón bombea unos 5 litros por minuto en reposo, unos 7.000 litros al día. Poner los vasos en fila es un experimento mental, no algo real.",
+ "fuentes": [
+  "The Franklin Institute, 'Blood Vessels' (Giant Heart)",
+  "American Heart Association, datos sobre el sistema circulatorio",
+  "Guyton & Hall, Tratado de fisiología médica (gasto cardíaco y capilares)"
+ ],
+ "claves": [
+  "vasos",
+  "kilómetros",
+  "vueltas",
+  "capilares",
+  "corazón",
+  "litros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pusieras en fila todos los vasos sanguíneos de tu cuerpo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🫀",
+    "📏"
+   ]
+  },
+  {
+   "texto": "Tu cuerpo es como una ciudad llena de tuberías: arterias, venas y capilares.",
+   "tipo": "lista",
+   "items": [
+    [
+     "❤️",
+     "Arterias"
+    ],
+    [
+     "💙",
+     "Venas"
+    ],
+    [
+     "🔬",
+     "Capilares"
+    ]
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Imagina que un científico los estira con cuidado, uno detrás de otro, en una cinta métrica gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "📏",
+    "🧵"
+   ],
+   "rotulo": "Midiendo...",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Según la estimación más citada, mediría unos cien mil kilómetros.",
+   "tipo": "numero",
+   "valor": "100.000",
+   "unidad": "kilómetros",
+   "emojis": [
+    "📏"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "¡Darían unas dos vueltas y media a la Tierra! Sin salir de tu cuerpo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🔁"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Casi todo ese recorrido son capilares, más finos que un pelo.",
+   "tipo": "versus",
+   "emojis": [
+    "💇",
+    "🔬"
+   ],
+   "rotulos": [
+    "Pelo",
+    "Capilar"
+   ],
+   "rotulo": "Diez veces más fino",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Tan estrechos que los glóbulos rojos pasan en fila, de uno en uno, como en la cola del súper.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔴",
+    "🚶"
+   ],
+   "rotulo": "¡No se cuelen!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y el corazón empuja la sangre por toda esa red sin descansar nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫀",
+    "💪"
+   ],
+   "rotulo": "Turno infinito",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En un día bombea unos siete mil litros. Como llenar unas cuarenta bañeras.",
+   "tipo": "numero",
+   "valor": "7.000",
+   "unidad": "litros al día",
+   "emojis": [
+    "🛁"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Lo más sorprendente: todo eso pasa ahora mismo, mientras ves este video.",
+   "tipo": "sello",
+   "emojis": [
+    "🫀"
+   ],
+   "sello": "¡AHORA!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pon la mano en el pecho, cuenta tus latidos y escríbelos. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

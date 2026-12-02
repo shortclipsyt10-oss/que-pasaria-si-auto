@@ -1,0 +1,166 @@
+{
+ "id": "060-si-tuvieras-el-corazon-de-una-ballena-azul",
+ "titulo": "¿Y si tuvieras el corazón de una ballena azul? 🐋",
+ "descripcion": "Pesa como dos personas y late solo dos veces por minuto cuando bucea. ¿Y es verdad que se oye a kilómetros?",
+ "hashtags": [
+  "#quepasariasi",
+  "#ballenas",
+  "#animales",
+  "#oceano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ballena azul",
+  "corazón",
+  "animales",
+  "océano"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿CORAZÓN DE BALLENA?",
+  "emojis": [
+   "🐋",
+   "🫀"
+  ]
+ },
+ "nota_veracidad": "El corazón de una ballena azul pesa unos 180 kg y mide alrededor de 1,5 m (corazón conservado en el Royal Ontario Museum, 2015). Goldbogen et al. (2019, PNAS) midieron por primera vez su pulso: baja a unos 2 latidos por minuto en inmersión y sube a unos 37 en la superficie. El corazón humano pesa unos 300 g y late unas 60-100 veces por minuto en reposo. La idea de que su latido se oye a 3 km es una exageración muy repetida sin respaldo claro (los registros de Goldbogen se hicieron con un sensor pegado al animal), y la de que un niño podría nadar por su aorta también es un mito: la aorta mide unos 23 cm de diámetro. Lo que te pasaría a ti con ese corazón es pura fantasía y se presenta como tal.",
+ "fuentes": [
+  "Goldbogen, J. A. et al. (2019), PNAS, 'Extreme bradycardia and tachycardia in the world's largest animal'",
+  "Royal Ontario Museum (2015), preservación del corazón de ballena azul",
+  "NOAA Fisheries, ficha de la ballena azul"
+ ],
+ "claves": [
+  "ballena",
+  "corazón",
+  "kilos",
+  "latidos",
+  "mito",
+  "aorta"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras con el corazón de una ballena azul?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐋",
+    "🫀"
+   ]
+  },
+  {
+   "texto": "La ballena azul es el animal más grande que ha existido. Y su corazón va a juego.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "👑"
+   ],
+   "rotulo": "La reina del mar",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Pesa unos ciento ochenta kilos, como dos personas adultas.",
+   "tipo": "numero",
+   "valor": "180",
+   "unidad": "kilos",
+   "emojis": [
+    "🫀"
+   ],
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "El tuyo pesa unos trescientos gramos. Lo que una lata grande de tomate.",
+   "tipo": "versus",
+   "emojis": [
+    "🫀",
+    "🐋"
+   ],
+   "rotulos": [
+    "Tú",
+    "Ballena"
+   ],
+   "rotulo": "Seiscientas veces más",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Primer problema: no cabría en tu pecho. Tendrías que llevarlo en una carretilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛒",
+    "😅"
+   ],
+   "rotulo": "Ruedas, por favor",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Segundo: cuando la ballena bucea, su corazón late solo unas dos veces por minuto.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "latidos por minuto",
+   "emojis": [
+    "🐋"
+   ],
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "El tuyo late unas setenta. Con ritmo de ballena, te pasarías el día bostezando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥱",
+    "💤"
+   ],
+   "rotulo": "Modo siesta",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "¿Y es verdad que su latido se oye a tres kilómetros? Eso es una exageración muy repetida.",
+   "tipo": "duda",
+   "emojis": [
+    "👂",
+    "🐋"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Otro mito: que un niño podría nadar dentro de su arteria principal. Mide como un plato llano.",
+   "tipo": "sello",
+   "emojis": [
+    "🍽️"
+   ],
+   "sello": "¡FALSO!",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Moraleja: tu corazón pequeñito es perfecto para ti. Y la ballena, mejor en el mar.",
+   "tipo": "emoji",
+   "emojis": [
+    "❤️",
+    "🐋"
+   ],
+   "rotulo": "Cada uno el suyo",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Qué parte de la ballena te gustaría tener? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "056-si-subieras-una-escalera-hasta-el-espacio",
+ "titulo": "¿Hasta dónde llegarías subiendo una escalera al cielo? 🪜",
+ "descripcion": "Un escalón, otro, otro más... ¿Podrías llegar al espacio a pie? Spoiler: arriba del todo pasa algo raro.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "escalera",
+  "atmósfera",
+  "espacio",
+  "altura"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿ESCALERA AL ESPACIO?",
+  "emojis": [
+   "🪜",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Con escalones de 17 cm, el Everest (8.849 m) son unos 52.000 escalones y la línea de Kármán (100 km, límite convencional del espacio según la FAI) unos 588.000. La regla de Naismith estima unos 600 m de subida por hora caminando, lo que da unas 15 horas hasta la altura del Everest y unas 167 horas (unos siete días sin parar) hasta los 100 km; es una estimación ideal sin descansos. Según la atmósfera estándar, a unos 5,5 km la presión es la mitad que al nivel del mar, y a ~10 km (altura de crucero de los aviones) la temperatura ronda los -50 °C. Por encima de unos 18-19 km (límite de Armstrong) hace falta traje presurizado. A 100 km la gravedad sigue siendo un 97 % de la de la superficie: los astronautas flotan porque están en caída libre orbital, no porque no haya gravedad (NASA). La escalera es imposible: es un experimento mental.",
+ "fuentes": [
+  "NASA, 'What Causes Weightlessness?' / Earth Atmosphere Model",
+  "U.S. Standard Atmosphere (1976), NOAA/NASA",
+  "Fédération Aéronautique Internationale, línea de Kármán",
+  "Naismith, W. W. (1892), regla de tiempos de ascenso"
+ ],
+ "claves": [
+  "escalones",
+  "Everest",
+  "frío",
+  "traje",
+  "espacio",
+  "gravedad"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si construyeras una escalera hasta el espacio y empezaras a subir?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🪜",
+    "🚀"
+   ]
+  },
+  {
+   "texto": "Sales de casa con zapatillas y una mochila. Primer escalón. Quedan muchos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👟",
+    "🪜"
+   ],
+   "rotulo": "¡Allá voy!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Para llegar a la altura del Everest necesitas unos cincuenta y dos mil escalones.",
+   "tipo": "numero",
+   "valor": "52.000",
+   "unidad": "escalones",
+   "emojis": [
+    "🏔️"
+   ],
+   "fondo": "cielo",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "A buen ritmo, unas quince horas. Y a cinco kilómetros y medio el aire ya tiene la mitad de presión.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "🫁"
+   ],
+   "rotulo": "Cuesta respirar",
+   "fondo": "cielo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "A diez kilómetros saludas a un avión. Fuera hace unos cincuenta grados bajo cero.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🥶"
+   ],
+   "rotulo": "Menos cincuenta",
+   "fondo": "cielo",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "A dieciocho kilómetros ya necesitas un traje espacial de verdad.",
+   "tipo": "sello",
+   "emojis": [
+    "👩‍🚀"
+   ],
+   "sello": "¡TRAJE YA!",
+   "fondo": "cielo",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "El espacio empieza, por convenio, a cien kilómetros: unos quinientos ochenta y ocho mil escalones.",
+   "tipo": "numero",
+   "valor": "588.000",
+   "unidad": "escalones",
+   "emojis": [
+    "🪜"
+   ],
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Subiendo sin dormir, tardarías unos siete días. Una semana de escaleras.",
+   "tipo": "numero",
+   "valor": "7",
+   "unidad": "días sin parar",
+   "emojis": [
+    "📅"
+   ],
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Llegas arriba, sueltas la barandilla para flotar y...",
+   "tipo": "emoji",
+   "emojis": [
+    "✨",
+    "🙌"
+   ],
+   "rotulo": "¿Floto?",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¡Nada! A cien kilómetros la gravedad es casi igual que en el suelo. Los astronautas flotan porque van en órbita a toda velocidad.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍"
+   ],
+   "sello": "¡NO FLOTAS!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Llegarías tú arriba o te rendirías en el escalón diez? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
