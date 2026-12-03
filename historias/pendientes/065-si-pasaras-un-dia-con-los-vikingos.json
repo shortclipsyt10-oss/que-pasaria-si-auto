@@ -1,0 +1,172 @@
+{
+ "id": "065-si-pasaras-un-dia-con-los-vikingos",
+ "titulo": "¿Qué pasaría si pasaras un día con los vikingos? ⚔️",
+ "descripcion": "Sin cascos con cuernos, con peine en el bolsillo y día de baño fijo. Los vikingos eran muy distintos de las películas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#vikingos",
+  "#historia",
+  "#mitos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "vikingos",
+  "historia",
+  "mitos",
+  "Edad Media"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿UN DÍA VIKINGO?",
+  "emojis": [
+   "⚔️",
+   "🛶"
+  ]
+ },
+ "nota_veracidad": "No hay pruebas arqueológicas de cascos vikingos con cuernos: el único casco vikingo casi completo, el de Gjermundbu (Noruega, hallado en 1943), es redondo y sin cuernos; la imagen se popularizó con el vestuario de Carl Emil Doepler para 'El anillo del nibelungo' de Wagner (1876). Los peines son uno de los objetos más comunes en yacimientos vikingos. El cronista John of Wallingford escribió que los daneses se peinaban a diario y se bañaban los sábados; en islandés el sábado se llama 'laugardagur', 'día de baño'. En L'Anse aux Meadows (Terranova) hubo un asentamiento nórdico y Kuitems et al. (2021, Nature) dataron madera cortada allí en el año 1021. La escena del viaje es imaginaria.",
+ "fuentes": [
+  "Kuitems, M. et al. (2021), Nature, 'Evidence for European presence in the Americas in AD 1021'",
+  "Museo de Historia Cultural de Oslo, casco de Gjermundbu",
+  "Ashby, S. (2014), 'A Viking Way of Life: Combs and Communities in Early Medieval Britain'"
+ ],
+ "claves": [
+  "vikingos",
+  "cuernos",
+  "peine",
+  "sábado",
+  "América",
+  "1021"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si viajaras en el tiempo y pasaras un día con los vikingos?",
+   "tipo": "pregunta",
+   "emojis": [
+    "⚔️",
+    "⏳"
+   ]
+  },
+  {
+   "texto": "Llegas a un poblado del norte, hace mil años. Huele a pescado ahumado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛖",
+    "🐟"
+   ],
+   "rotulo": "Escandinavia, año mil",
+   "fondo": "pueblo",
+   "personajes": [
+    "chico",
+    "granjero"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Buscas los famosos cascos con cuernos... y no hay ni uno.",
+   "tipo": "sello",
+   "emojis": [
+    "🐂",
+    "🪖"
+   ],
+   "sello": "¡MITO!",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "El único casco vikingo casi completo es redondo y liso. Los cuernos los puso una ópera en mil ochocientos setenta y seis.",
+   "tipo": "fecha",
+   "anio": "1876",
+   "emojis": [
+    "🎭"
+   ],
+   "rotulo": "Culpa de la ópera"
+  },
+  {
+   "texto": "Segunda sorpresa: todos llevan peine. Es de los objetos que más aparecen en las excavaciones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪮",
+    "💇"
+   ],
+   "rotulo": "Vikingos presumidos",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y el sábado toca baño. En islandés, sábado significa literalmente día de baño.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛁",
+    "🧼"
+   ],
+   "rotulo": "Sábado de bañera",
+   "fondo": "nieve",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Por la tarde te invitan a navegar en un barco largo, a remo y a vela.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛶",
+    "🌊"
+   ],
+   "rotulo": "A la mar",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "chico"
+   ]
+  },
+  {
+   "texto": "Esos barcos llegaron muy lejos: los vikingos pisaron América unos quinientos años antes que Colón.",
+   "tipo": "versus",
+   "emojis": [
+    "🛶",
+    "⛵"
+   ],
+   "rotulos": [
+    "Vikingos",
+    "Colón"
+   ],
+   "rotulo": "Llegaron antes",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Se ha encontrado madera cortada por ellos en Canadá, del año mil veintiuno.",
+   "tipo": "fecha",
+   "anio": "1021",
+   "emojis": [
+    "🪓"
+   ],
+   "rotulo": "Terranova, Canadá"
+  },
+  {
+   "texto": "Moraleja: menos cuernos y más peine.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪮",
+    "⚔️"
+   ],
+   "rotulo": "Vikingo de verdad",
+   "fondo": "pueblo",
+   "personajes": [
+    "soldado",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Sabías que no llevaban cuernos? Contesta sí o no y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

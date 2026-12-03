@@ -1,0 +1,167 @@
+{
+ "id": "061-si-vivieras-en-titan",
+ "titulo": "¿Qué pasaría si vivieras en Titán, la luna de Saturno? 🪐",
+ "descripcion": "Hace casi doscientos grados bajo cero, llueve metano... y podrías volar batiendo los brazos. Así sería mudarte a Titán.",
+ "hashtags": [
+  "#quepasariasi",
+  "#titan",
+  "#saturno",
+  "#espacio",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Titán",
+  "Saturno",
+  "espacio",
+  "NASA"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿VIVIR EN TITÁN?",
+  "emojis": [
+   "🪐",
+   "🪽"
+  ]
+ },
+ "nota_veracidad": "Datos de NASA: temperatura en superficie de unos −179 °C; gravedad de alrededor de 1/7 de la terrestre (0,14 g); presión atmosférica unas 1,5 veces la de la Tierra y aire unas cuatro veces más denso; lagos y mares de metano y etano líquidos; Titán tarda unos 16 días terrestres en dar una vuelta a Saturno y siempre le muestra la misma cara, así que su 'día' dura eso. La NASA y divulgadores han señalado que con alas en los brazos una persona podría volar; es un cálculo teórico simplificado (con traje térmico y oxígeno, porque el aire es casi todo nitrógeno). La misión Dragonfly tiene lanzamiento previsto en 2028 y llegada hacia 2034. Mudarse allí es fantasía.",
+ "fuentes": [
+  "NASA Science, 'Titan' (datos de superficie y atmósfera)",
+  "NASA, misión Dragonfly (lanzamiento previsto 2028)",
+  "Zubrin, R. (1999), 'Entering Space' (vuelo humano en Titán)"
+ ],
+ "claves": [
+  "Titán",
+  "Saturno",
+  "metano",
+  "volar",
+  "grados",
+  "Dragonfly"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te mudaras a Titán, la luna más grande de Saturno?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🪐",
+    "🧳"
+   ]
+  },
+  {
+   "texto": "Al bajar de la nave notas el frío: ciento setenta y nueve grados bajo cero.",
+   "tipo": "numero",
+   "valor": "-179",
+   "unidad": "grados",
+   "emojis": [
+    "🥶"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Tu traje térmico será tu mejor amigo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧥",
+    "❄️"
+   ],
+   "rotulo": "Abrígate. Mucho.",
+   "fondo": "nieve",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El cielo es naranja y allí no llueve agua: llueve metano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🟠"
+   ],
+   "rotulo": "Lluvia de gas",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y hay lagos y mares enteros de ese líquido. Ni se te ocurra bañarte.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🚫"
+   ],
+   "rotulo": "Playa sin agua",
+   "fondo": "playa",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo mejor: la gravedad es siete veces menor y el aire, cuatro veces más denso.",
+   "tipo": "versus",
+   "emojis": [
+    "🌍",
+    "🪐"
+   ],
+   "rotulos": [
+    "Tierra",
+    "Titán"
+   ],
+   "rotulo": "Gravedad mínima",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Con unas alas atadas a los brazos, según los cálculos, podrías volar como un pájaro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪽",
+    "🕊️"
+   ],
+   "rotulo": "¡A volar!",
+   "fondo": "cielo",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí, el día dura unos dieciséis días terrestres. Las siestas serían eternas.",
+   "tipo": "numero",
+   "valor": "16",
+   "unidad": "días por cada día",
+   "emojis": [
+    "🛌"
+   ],
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y llamar a casa sería lento: la luz tarda más de una hora en llegar a la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "📞",
+    "⏳"
+   ],
+   "rotulo": "Hola... hola...",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "De momento irá un dron de la NASA, Dragonfly. Despega en dos mil veintiocho.",
+   "tipo": "fecha",
+   "anio": "2028",
+   "emojis": [
+    "🚁"
+   ],
+   "rotulo": "Misión Dragonfly"
+  },
+  {
+   "texto": "¿Te mudarías a Titán solo por poder volar? Dime sí o no y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

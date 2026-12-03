@@ -1,0 +1,170 @@
+{
+ "id": "063-si-desaparecieran-las-lombrices",
+ "titulo": "¿Qué pasaría si desaparecieran todas las lombrices? 🪱",
+ "descripcion": "Parecen poca cosa, pero sin ellas el suelo y la comida cambiarían. Darwin les dedicó un libro entero.",
+ "hashtags": [
+  "#quepasariasi",
+  "#lombrices",
+  "#naturaleza",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "lombrices",
+  "suelo",
+  "Darwin",
+  "naturaleza"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿ADIÓS LOMBRICES?",
+  "emojis": [
+   "🪱",
+   "🌱"
+  ]
+ },
+ "nota_veracidad": "Darwin publicó en 1881 'The Formation of Vegetable Mould through the Action of Worms' y estimó que las lombrices sacan a la superficie decenas de toneladas de tierra por hectárea al año en algunos suelos. En praderas puede haber cientos de lombrices por metro cuadrado (más de un millón por hectárea). Fonte et al. (2023, Nature Communications) estimaron que contribuyen a alrededor del 6,5 % de la producción mundial de grano, unos 140 millones de toneladas al año. En los bosques del norte de Norteamérica muchas lombrices son especies introducidas y allí pueden alterar el suelo del bosque. La desaparición total es hipotética y sus efectos exactos son una estimación.",
+ "fuentes": [
+  "Darwin, C. (1881), 'The Formation of Vegetable Mould through the Action of Worms'",
+  "Fonte, S. J. et al. (2023), Nature Communications, 'Earthworms contribute significantly to global food production'",
+  "FAO, 'State of knowledge of soil biodiversity' (2020)"
+ ],
+ "claves": [
+  "lombrices",
+  "suelo",
+  "Darwin",
+  "millones",
+  "grano",
+  "bosques"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todas las lombrices del mundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🪱",
+    "❓"
+   ],
+   "rotulo": "¿Adiós, lombrices?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Al principio, nadie se daría cuenta. Viven bajo tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪱",
+    "🤫"
+   ],
+   "rotulo": "Trabajo silencioso",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Pero hay muchísimas: en un prado puede haber más de un millón por hectárea.",
+   "tipo": "numero",
+   "valor": "1.000.000",
+   "unidad": "por hectárea",
+   "emojis": [
+    "🪱"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Se pasan el día comiendo hojas muertas y tierra, y haciendo túneles.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍂",
+     "Comen hojas"
+    ],
+    [
+     "🕳️",
+     "Cavan túneles"
+    ],
+    [
+     "💩",
+     "Abonan el suelo"
+    ]
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Esos túneles dejan pasar el aire y el agua. Sin ellos, el suelo se iría apelmazando.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🧱"
+   ],
+   "rotulo": "Suelo duro",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Darwin estaba tan fascinado que les dedicó su último libro, en mil ochocientos ochenta y uno.",
+   "tipo": "fecha",
+   "anio": "1881",
+   "emojis": [
+    "📖"
+   ],
+   "rotulo": "Darwin y las lombrices"
+  },
+  {
+   "texto": "Un estudio de dos mil veintitrés calculó que ayudan a producir unos ciento cuarenta millones de toneladas de grano al año.",
+   "tipo": "numero",
+   "valor": "140.000.000",
+   "unidad": "toneladas de grano",
+   "emojis": [
+    "🌾"
+   ],
+   "fondo": "campo"
+  },
+  {
+   "texto": "Así que el pan, la pasta y el arroz serían, probablemente, un poco más escasos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍞",
+    "🍝"
+   ],
+   "rotulo": "Menos cosecha",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Giro sorprendente: en algunos bosques de Norteamérica las lombrices son invasoras. Allí, el bosque lo agradecería.",
+   "tipo": "sello",
+   "emojis": [
+    "🌲"
+   ],
+   "sello": "¡SORPRESA!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Moraleja: la próxima vez que veas una lombriz tras la lluvia, dale las gracias.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪱",
+    "🙏"
+   ],
+   "rotulo": "Gracias, lombriz",
+   "fondo": "bosque",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Alguna vez has tocado una lombriz? Contesta sí o no y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

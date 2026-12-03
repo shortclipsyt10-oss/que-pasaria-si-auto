@@ -1,0 +1,170 @@
+{
+ "id": "062-si-saltaras-en-otros-planetas",
+ "titulo": "¿Hasta dónde llegarías saltando en otros planetas? 🚀",
+ "descripcion": "En la Tierra saltas medio metro. En la Luna, en Plutón o en un cometa la cosa cambia muchísimo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#planetas",
+  "#gravedad",
+  "#espacio",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "saltar",
+  "gravedad",
+  "planetas",
+  "física"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿SALTAR EN PLUTÓN?",
+  "emojis": [
+   "🦘",
+   "🪐"
+  ]
+ },
+ "nota_veracidad": "Cálculo simplificado: se supone que saltas con la misma velocidad de despegue que en la Tierra (unos 3,1 m/s para un salto vertical de 50 cm) y se ignora el peso del traje. La altura escala con la inversa de la gravedad (datos NASA): Luna 1,62 m/s² → unos 3 m; Marte 3,71 m/s² → unos 1,3 m; Plutón 0,62 m/s² → unos 8 m; Júpiter 24,8 m/s² → unos 20 cm, aunque Júpiter no tiene superficie sólida, así que es 'si pudieras pararte'. La velocidad de escape del cometa 67P/Churyumov-Gerasimenko es de alrededor de 1 m/s (ESA), así que un salto normal te mandaría al espacio.",
+ "fuentes": [
+  "NASA, Planetary Fact Sheet (gravedad superficial)",
+  "ESA, misión Rosetta: cometa 67P/Churyumov-Gerasimenko",
+  "Cálculo propio: h = v²/2g"
+ ],
+ "claves": [
+  "saltar",
+  "metros",
+  "Luna",
+  "Plutón",
+  "Júpiter",
+  "cometa"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si saltaras con todas tus fuerzas en otros planetas?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦘",
+    "🪐"
+   ]
+  },
+  {
+   "texto": "En la Tierra, un salto normal te levanta unos cincuenta centímetros. Nada impresionante.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "centímetros",
+   "emojis": [
+    "🦵"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Primera parada, la Luna. Con la misma fuerza, subirías unos tres metros. ¡Como un canguro!",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "metros",
+   "emojis": [
+    "🦘"
+   ],
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y tardarías casi cuatro segundos en volver a tocar el suelo. Te daría tiempo a saludar.",
+   "tipo": "emoji",
+   "emojis": [
+    "👋",
+    "⏱️"
+   ],
+   "rotulo": "Saludo en el aire",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "En Marte, la gravedad es algo más fuerte: llegarías a un metro y treinta.",
+   "tipo": "numero",
+   "valor": "1,3",
+   "unidad": "metros",
+   "emojis": [
+    "🔴"
+   ],
+   "fondo": "marte",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En Plutón, diminuto y helado, ¡subirías unos ocho metros! Como un edificio de tres pisos.",
+   "tipo": "numero",
+   "valor": "8",
+   "unidad": "metros",
+   "emojis": [
+    "🏢"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Ahora Júpiter. Si pudieras pararte en él, que no tiene suelo, apenas subirías veinte centímetros.",
+   "tipo": "versus",
+   "emojis": [
+    "🌍",
+    "🟤"
+   ],
+   "rotulos": [
+    "Tierra",
+    "Júpiter"
+   ],
+   "rotulo": "Pesarías el doble y pico",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero el premio gordo es un cometa pequeño como el sesenta y siete P.",
+   "tipo": "emoji",
+   "emojis": [
+    "☄️",
+    "🧐"
+   ],
+   "rotulo": "Cometa 67P",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Su gravedad es tan débil que con un salto normal saldrías disparado al espacio. Y no volverías.",
+   "tipo": "sello",
+   "emojis": [
+    "🚀"
+   ],
+   "sello": "¡ADIÓS!",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Moraleja: en un cometa, salta con cuidado. O mejor, no saltes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🙅",
+    "☄️"
+   ],
+   "rotulo": "Prohibido saltar",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿En qué planeta te gustaría echar una carrera de saltos? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "064-si-tuvieras-la-lengua-de-un-camaleon",
+ "titulo": "¿Y si tuvieras la lengua de un camaleón? 🦎",
+ "descripcion": "Más rápida que un coche de carreras y el doble de larga que tu cuerpo. Coger el mando sin levantarte nunca fue tan fácil.",
+ "hashtags": [
+  "#quepasariasi",
+  "#camaleon",
+  "#animales",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "camaleón",
+  "lengua",
+  "animales",
+  "cuerpo"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿LENGUA DE CAMALEÓN?",
+  "emojis": [
+   "🦎",
+   "👅"
+  ]
+ },
+ "nota_veracidad": "Anderson (2016, Scientific Reports) midió que la lengua del camaleón pequeño Rhampholeon spinosus alcanza una aceleración de unas 264 g y pasa de 0 a unos 97 km/h en alrededor de una centésima de segundo. En muchas especies la lengua puede medir hasta unas dos veces la longitud del cuerpo (sin cola). Un piloto de caza entrenado aguanta unas 9 g durante poco tiempo. La escala humana (una lengua de más de tres metros) es una extrapolación imaginaria y se presenta como tal; los camaleones también mueven los ojos de forma independiente.",
+ "fuentes": [
+  "Anderson, C. V. (2016), Scientific Reports, 'Off like a shot: scaling of ballistic tongue projection reveals extremely high performance in small chameleons'",
+  "Herrel, A. et al. (2009), Journal of Experimental Biology, sobre la proyección de la lengua del camaleón"
+ ],
+ "claves": [
+  "lengua",
+  "camaleón",
+  "metros",
+  "kilómetros",
+  "centésima",
+  "ojos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras con la lengua de un camaleón?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦎",
+    "👅"
+   ]
+  },
+  {
+   "texto": "La lengua de un camaleón puede medir el doble que su cuerpo. La tuya, más de tres metros.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "metros de lengua",
+   "emojis": [
+    "👅"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Por suerte, la guarda enrollada como un muelle. Hablar costaría un poco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌀",
+    "😶"
+   ],
+   "rotulo": "Cuidado al hablar",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y ahora lo increíble: la dispara a casi cien kilómetros por hora.",
+   "tipo": "numero",
+   "valor": "97",
+   "unidad": "km/h",
+   "emojis": [
+    "🏎️"
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Y llega a esa velocidad en una centésima de segundo. Más rápido que un parpadeo.",
+   "tipo": "versus",
+   "emojis": [
+    "👅",
+    "🏎️"
+   ],
+   "rotulos": [
+    "Lengua",
+    "Coche de carreras"
+   ],
+   "rotulo": "Gana la lengua",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Primera ventaja: coger el mando de la tele desde el sofá sin levantarte.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "🛋️"
+   ],
+   "rotulo": "Pereza nivel experto",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Segunda: atrapar las moscas al vuelo. Aunque igual no te apetece comértelas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪰",
+    "🤢"
+   ],
+   "rotulo": "No, gracias",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El problema: su aceleración es de unas doscientas sesenta g. Un piloto de caza aguanta unas nueve.",
+   "tipo": "sello",
+   "emojis": [
+    "✈️"
+   ],
+   "sello": "¡BRUTAL!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y si ya puestos te dieran sus ojos, podrías mirar a dos lados a la vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "↔️"
+   ],
+   "rotulo": "Vigilancia total",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Moraleja: los mejores superpoderes a veces son un poco asquerosos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦸",
+    "🦎"
+   ],
+   "rotulo": "Superpoder raro",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Qué cogerías primero con tu lengua de camaleón? Dímelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

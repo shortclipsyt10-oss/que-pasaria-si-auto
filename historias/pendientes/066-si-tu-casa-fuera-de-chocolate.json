@@ -1,0 +1,175 @@
+{
+ "id": "066-si-tu-casa-fuera-de-chocolate",
+ "titulo": "¿Qué pasaría si tu casa fuera de chocolate? 🍫",
+ "descripcion": "Suena a sueño, hasta que llega el verano. Y una sola pared te daría de comer durante casi diez años.",
+ "hashtags": [
+  "#quepasariasi",
+  "#chocolate",
+  "#comida",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "chocolate",
+  "casa",
+  "comida",
+  "calorías"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿CASA DE CHOCOLATE?",
+  "emojis": [
+   "🍫",
+   "🏠"
+  ]
+ },
+ "nota_veracidad": "La manteca de cacao del chocolate bien templado (forma cristalina V) se funde a unos 34 °C, por debajo de la temperatura corporal (unos 37 °C), y por eso se derrite en la boca. Cálculo propio: una pared de 10 m² y 10 cm de grosor es 1 m³; con una densidad de unos 1,3 g/cm³ son unos 1.300 kg; a unas 550 kcal por 100 g son unos 7 millones de kcal, unos 3.500 días a 2.000 kcal diarias (casi 10 años). Las manchas blancas ('fat bloom') aparecen con los cambios de temperatura. La teobromina del chocolate es tóxica para los perros. Comer solo chocolate no es sano; la casa es pura fantasía.",
+ "fuentes": [
+  "Beckett, S. T. (2008), 'The Science of Chocolate', Royal Society of Chemistry",
+  "USDA FoodData Central, chocolate negro 70-85 % (unas 600 kcal/100 g)",
+  "ASPCA Animal Poison Control, chocolate y teobromina en perros"
+ ],
+ "claves": [
+  "chocolate",
+  "grados",
+  "kilos",
+  "años",
+  "derrite",
+  "perro"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tu casa estuviera hecha entera de chocolate?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍫",
+    "🏠"
+   ]
+  },
+  {
+   "texto": "Al principio, sería el sueño de cualquiera. Paredes, mesa y sofá para mordisquear.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍫",
+    "😋"
+   ],
+   "rotulo": "Hogar, dulce hogar",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Una sola pared tendría más de mil trescientos kilos de chocolate.",
+   "tipo": "numero",
+   "valor": "1.300",
+   "unidad": "kilos",
+   "emojis": [
+    "🧱"
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Con eso tendrías calorías para comer durante casi diez años. Aunque no sería nada sano.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "años de comida",
+   "emojis": [
+    "🍫"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "El problema llega en verano. El chocolate empieza a derretirse a unos treinta y cuatro grados.",
+   "tipo": "numero",
+   "valor": "34",
+   "unidad": "grados",
+   "emojis": [
+    "🌡️"
+   ],
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Un día de calor y tu salón sería una fuente de chocolate. Literal.",
+   "tipo": "sello",
+   "emojis": [
+    "🫠",
+    "🏠"
+   ],
+   "sello": "¡SE DERRITE!",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Y con cada cambio de temperatura, las paredes se llenarían de manchas blancas. Es la grasa, que sale a la superficie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤍",
+    "🍫"
+   ],
+   "rotulo": "Chocolate viejo",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Luego vendrían las visitas: hormigas, avispas y algún vecino con mucha hambre.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐜",
+     "Hormigas"
+    ],
+    [
+     "🐝",
+     "Abejas"
+    ],
+    [
+     "🧑",
+     "Vecinos"
+    ]
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y tu perro no podría lamer las paredes: el chocolate le sienta fatal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "🚫"
+   ],
+   "rotulo": "Perro a dieta",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Moraleja: la casa de chocolate, mejor en invierno y en un país muy, muy frío.",
+   "tipo": "emoji",
+   "emojis": [
+    "❄️",
+    "🏠"
+   ],
+   "rotulo": "Casa en la nieve",
+   "fondo": "nieve",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿De qué comida harías tu casa? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
