@@ -1,0 +1,170 @@
+{
+ "id": "070-si-tuvieras-la-vista-de-un-aguila",
+ "titulo": "¿Qué pasaría si tuvieras la vista de un águila? 🦅",
+ "descripcion": "Podrías ver un conejo a más de tres kilómetros. Pero hay truco: ya no podrías mover los ojos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#aguila",
+  "#animales",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "águila",
+  "vista",
+  "ojos",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿OJOS DE ÁGUILA?",
+  "emojis": [
+   "🦅",
+   "👀"
+  ]
+ },
+ "nota_veracidad": "La agudeza visual de las grandes rapaces se estima entre dos y ocho veces la humana según la especie y el estudio (por ejemplo, Reymond 1985 midió unas 2,5 veces en el águila audaz; otras fuentes divulgativas dan 4-8 veces). Usamos 'unas cuatro veces' como cifra redonda intermedia. Se suele citar que un águila puede ver un conejo a unos 3 km. Las rapaces tienen dos fóveas por ojo, más conos por milímetro cuadrado que nosotros y ven parte del ultravioleta. Sus ojos son casi del tamaño de los humanos pese a pesar unos 4-6 kg, y apenas pueden girar en la órbita, por eso mueven la cabeza. Cómo se sentiría un humano con esa vista es imaginación.",
+ "fuentes": [
+  "Reymond, L. (1985), Vision Research 25(10):1477-1491",
+  "Audubon Society, 'How do eagles see?'",
+  "Mitkus et al. (2018), 'Raptor vision', Oxford Research Encyclopedia of Neuroscience"
+ ],
+ "claves": [
+  "águila",
+  "cuatro",
+  "kilómetros",
+  "conejo",
+  "ultravioleta",
+  "cabeza"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras con los ojos de un águila?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦅",
+    "👀"
+   ]
+  },
+  {
+   "texto": "Lo primero que notarías es la nitidez. Verías unas cuatro veces mejor que ahora.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "veces más nítido",
+   "emojis": [
+    "👁️"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Leerías un cartel desde el final del barrio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪧",
+    "🔭"
+   ],
+   "rotulo": "Modo prismáticos",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Desde lo alto de una montaña, verías un conejo a más de tres kilómetros.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🐇"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "conejo"
+   ]
+  },
+  {
+   "texto": "Y verías colores nuevos: las águilas ven parte del ultravioleta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌈",
+    "✨"
+   ],
+   "rotulo": "Colores nuevos",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Pero hay truco. Los ojos del águila son casi tan grandes como los tuyos, y apenas se mueven.",
+   "tipo": "duda",
+   "emojis": [
+    "👀",
+    "🔒"
+   ],
+   "sello": "¡TRUCO!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Para mirar a un lado tendrías que girar toda la cabeza. Como un búho, pero sin tanta gracia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦉",
+    "🔄"
+   ],
+   "rotulo": "Cuello de goma",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "En clase verías la pizarra perfecta... y también lo que escribe tu compañero de la última fila.",
+   "tipo": "versus",
+   "emojis": [
+    "🧑",
+    "🦅"
+   ],
+   "rotulos": [
+    "Tú antes",
+    "Tú águila"
+   ],
+   "rotulo": "Examen sorpresa",
+   "fondo": "casa",
+   "personajes": [
+    "nino",
+    "chico"
+   ]
+  },
+  {
+   "texto": "Eso sí, las águilas ven peor que tú de noche. Al apagar la luz, se acabó el superpoder.",
+   "tipo": "sello",
+   "emojis": [
+    "🌙",
+    "😴"
+   ],
+   "sello": "¡APAGADO!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Vista de dios de día, gallina ciega de noche. ¿Merece la pena?",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🌙"
+   ],
+   "rotulo": "El trato",
+   "fondo": "cielo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Qué sentido animal te gustaría tener? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

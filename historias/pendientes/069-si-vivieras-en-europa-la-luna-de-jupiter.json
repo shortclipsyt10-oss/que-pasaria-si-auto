@@ -1,0 +1,167 @@
+{
+ "id": "069-si-vivieras-en-europa-la-luna-de-jupiter",
+ "titulo": "¿Qué pasaría si vivieras en Europa, la luna de Júpiter? 🧊",
+ "descripcion": "Debajo de su hielo hay un océano con más agua que todos los de la Tierra. Y en tu cielo, un Júpiter gigante.",
+ "hashtags": [
+  "#quepasariasi",
+  "#europa",
+  "#jupiter",
+  "#espacio",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Europa",
+  "luna de Júpiter",
+  "océano",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿VIVIR EN EUROPA?",
+  "emojis": [
+   "🧊",
+   "🪐"
+  ]
+ },
+ "nota_veracidad": "Datos de la NASA: temperatura superficial de unos -160 °C en el ecuador y -220 °C en los polos; gravedad del 13 % de la terrestre; capa de hielo estimada de 15 a 25 km; océano de 60 a 150 km de profundidad con, probablemente, el doble de agua que todos los océanos de la Tierra; radiación en superficie de unos 5,4 sieverts al día, por eso habría que vivir bajo el hielo. Europa tarda unos 3,5 días terrestres en orbitar Júpiter y siempre le muestra la misma cara. Cálculo propio del tamaño de Júpiter en el cielo: 140.000 km de diámetro a 671.000 km dan unos 12°, unas 23 veces el diámetro aparente de la Luna llena. Que haya vida en el océano es especulación; la misión Europa Clipper (lanzada en 2024, llega en 2030) estudiará si es habitable.",
+ "fuentes": [
+  "NASA Science, 'Europa: Facts'",
+  "NASA JPL, misión Europa Clipper",
+  "Sparks et al. (2016), The Astrophysical Journal 829:121 (penachos vistos por Hubble)"
+ ],
+ "claves": [
+  "hielo",
+  "océano",
+  "Júpiter",
+  "grados",
+  "kilómetros",
+  "saltar"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si vivieras en Europa, la luna helada de Júpiter?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🧊",
+    "🪐"
+   ]
+  },
+  {
+   "texto": "Al bajar de la nave: ciento sesenta grados bajo cero.",
+   "tipo": "numero",
+   "valor": "-160",
+   "unidad": "grados",
+   "emojis": [
+    "🥶"
+   ],
+   "fondo": "nieve",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Y al mirar arriba, Júpiter. Veinte veces más grande que la Luna llena, siempre en el mismo sitio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪐",
+    "😮"
+   ],
+   "rotulo": "Vaya vistas",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pesarías tan poco que saltarías casi cuatro metros. Pero no fuera por mucho rato.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦘",
+    "⬆️"
+   ],
+   "rotulo": "Supersaltos",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La radiación de Júpiter te obligaría a vivir bajo un hielo de hasta veinticinco kilómetros.",
+   "tipo": "numero",
+   "valor": "25",
+   "unidad": "km de hielo",
+   "emojis": [
+    "🧊"
+   ],
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Cavarías tu casa como un iglú gigante. Y debajo encontrarías el gran secreto de Europa.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛏️",
+    "🏠"
+   ],
+   "rotulo": "Casa iglú",
+   "fondo": "nieve",
+   "personajes": [
+    "astronauta",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Un océano. Según la NASA, probablemente con el doble de agua que todos los de la Tierra.",
+   "tipo": "versus",
+   "emojis": [
+    "🌊",
+    "🌍"
+   ],
+   "rotulos": [
+    "Europa",
+    "Tierra"
+   ],
+   "rotulo": "Doble de agua",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "A veces, ese agua escaparía por grietas en forma de chorros gigantes hacia el espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛲",
+    "💨"
+   ],
+   "rotulo": "Géiseres helados",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Habrá algo nadando ahí abajo? Nadie lo sabe todavía.",
+   "tipo": "duda",
+   "emojis": [
+    "🐙",
+    "❓"
+   ],
+   "sello": "¿VIDA?",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "La sonda Europa Clipper llegará en dos mil treinta para empezar a averiguarlo.",
+   "tipo": "fecha",
+   "anio": "2030",
+   "emojis": [
+    "🛰️"
+   ],
+   "rotulo": "Europa Clipper",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Te mudarías a Europa? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

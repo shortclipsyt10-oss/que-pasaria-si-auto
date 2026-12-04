@@ -1,0 +1,170 @@
+{
+ "id": "072-si-intentaras-caminar-sobre-una-nube",
+ "titulo": "¿Qué pasaría si intentaras caminar sobre una nube? ☁️",
+ "descripcion": "Parece un colchón de algodón, pero pesa como cien elefantes. Y aun así, la atravesarías.",
+ "hashtags": [
+  "#quepasariasi",
+  "#nubes",
+  "#ciencia",
+  "#fisica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "nubes",
+  "cielo",
+  "física",
+  "meteorología"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿CAMINAR SOBRE NUBES?",
+  "emojis": [
+   "☁️",
+   "🚶"
+  ]
+ },
+ "nota_veracidad": "Estimación de la meteoróloga Peggy LeMone (NCAR), recogida por el USGS: una nube cúmulo de aproximadamente 1 km³ contiene unos 0,5 g de agua por metro cúbico, unas 500 toneladas, el peso de unos cien elefantes. Las gotitas miden unos 0,01-0,02 mm y caen a menos de un centímetro por segundo, así que las corrientes de aire ascendente las sostienen. El aire de la nube pesa mucho más que el agua que lleva, por eso flota en conjunto. Una nube por dentro es básicamente niebla: no ofrece ningún apoyo. La situación de 'caminar' sobre ella es imaginaria; el paracaídas está para que la historia acabe bien.",
+ "fuentes": [
+  "USGS Water Science School, 'How much does a cloud weigh?'",
+  "NCAR/UCAR, Peggy LeMone, estimación del peso de un cúmulo",
+  "NOAA National Weather Service, 'Cloud classification'"
+ ],
+ "claves": [
+  "nube",
+  "toneladas",
+  "elefantes",
+  "gotitas",
+  "niebla",
+  "paracaídas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si saltaras de un avión para caminar sobre una nube?",
+   "tipo": "pregunta",
+   "emojis": [
+    "☁️",
+    "🚶"
+   ]
+  },
+  {
+   "texto": "Desde arriba parece un colchón de algodón perfecto. Esponjoso, blanquito, ideal para una siesta.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "😴"
+   ],
+   "rotulo": "Cama de algodón",
+   "fondo": "cielo",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Pero sorpresa: una nube normal pesa unas quinientas toneladas. Como cien elefantes.",
+   "tipo": "numero",
+   "valor": "500",
+   "unidad": "toneladas",
+   "emojis": [
+    "🐘"
+   ],
+   "fondo": "cielo"
+  },
+  {
+   "texto": "¿Y cómo flota? Porque ese agua está repartida en gotitas diminutas, cien veces más finas que un pelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🔬"
+   ],
+   "rotulo": "Gotitas mini",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Caen tan despacio que el aire caliente que sube las sostiene. Como polvo flotando al sol.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "⬆️"
+   ],
+   "rotulo": "Ascensor de aire",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Así que pondrías un pie y... nada. La nube no te sujetaría ni un segundo.",
+   "tipo": "sello",
+   "emojis": [
+    "🦶",
+    "☁️"
+   ],
+   "sello": "¡NADA!",
+   "fondo": "cielo",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Dentro, sería como meterte en una niebla espesa. No verías ni tus propias manos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌫️",
+    "🙈"
+   ],
+   "rotulo": "Niebla total",
+   "fondo": "cielo",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Y al salir por abajo estarías empapado, como si te hubieran rociado con un pulverizador gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "💦",
+    "😖"
+   ],
+   "rotulo": "Ducha gratis",
+   "fondo": "cielo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Menos mal que llevabas paracaídas. Aterrizarías en el campo, mojado pero feliz.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪂",
+    "😅"
+   ],
+   "rotulo": "Aterrizaje suave",
+   "fondo": "campo",
+   "personajes": [
+    "chico",
+    "granjero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Moraleja: las nubes, mejor para mirarlas tumbado en el césped.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "😌"
+   ],
+   "rotulo": "Plan B",
+   "fondo": "campo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "¿Qué forma tenía la última nube que viste? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

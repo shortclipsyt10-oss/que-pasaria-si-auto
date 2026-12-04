@@ -1,0 +1,174 @@
+{
+ "id": "071-si-vivieras-un-dia-en-un-castillo-medieval",
+ "titulo": "¿Qué pasaría si vivieras un día en un castillo medieval? 🏰",
+ "descripcion": "Sin tenedores, con platos de pan y un baño que daba al foso. Y no, no todo el mundo olía mal.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#edadmedia",
+  "#castillos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "castillo",
+  "Edad Media",
+  "historia",
+  "mitos"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿UN DÍA EN UN CASTILLO?",
+  "emojis": [
+   "🏰",
+   "👑"
+  ]
+ },
+ "nota_veracidad": "Escena general de un castillo europeo de los siglos XIII-XV; las costumbres variaban por región y época. El tenedor individual llegó a Europa occidental desde Bizancio pero no se generalizó en la mesa hasta los siglos XVI-XVII. Se usaban 'trinchos' (rebanadas de pan duro como plato) que a veces se daban a los pobres o a los perros. Las letrinas (garderobes) eran salientes en el muro que vertían al foso o a un pozo. El cristal en las ventanas era caro y escaso; se usaban contraventanas, tela o pergamino. Las velas de sebo olían a grasa; las de cera eran de lujo. El mito de que en la Edad Media nadie se lavaba es falso: había baños públicos en muchas ciudades y la gente se lavaba con agua y jabón. También se bebía cerveza floja, pero el agua no se evitaba siempre.",
+ "fuentes": [
+  "Gies, J. y F. (1974), 'Life in a Medieval Castle', Harper",
+  "Woolgar, C. M. (2016), 'The Culture of Food in England, 1200-1500', Yale University Press",
+  "English Heritage, 'Medieval toilets' y 'Life in a castle'"
+ ],
+ "claves": [
+  "castillo",
+  "pan",
+  "tenedor",
+  "foso",
+  "velas",
+  "mito"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si despertaras un día dentro de un castillo medieval?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🏰",
+    "👑"
+   ]
+  },
+  {
+   "texto": "Te levantarías con frío. Las ventanas casi nunca tenían cristal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "🪟"
+   ],
+   "rotulo": "Aire acondicionado gratis",
+   "fondo": "palacio",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "En el suelo no habría alfombras, sino juncos y hierbas aromáticas para que oliera bien.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌿",
+    "🌾"
+   ],
+   "rotulo": "Suelo perfumado",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Para desayunar, los mayores tomaban pan, queso y cerveza floja.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍞",
+     "Pan"
+    ],
+    [
+     "🧀",
+     "Queso"
+    ],
+    [
+     "🍺",
+     "Cerveza floja"
+    ]
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "reina"
+   ]
+  },
+  {
+   "texto": "En el banquete no habría tenedores. Comerías con cuchillo, cuchara y los dedos.",
+   "tipo": "sello",
+   "emojis": [
+    "🍴"
+   ],
+   "sello": "¡SIN TENEDOR!",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "chico"
+   ]
+  },
+  {
+   "texto": "Y el plato sería una rebanada de pan duro. Al acabar, se la daban a los perros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍞",
+    "🐕"
+   ],
+   "rotulo": "Plato comestible",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "El baño era un agujero en la pared. Lo que caía terminaba en el foso. Mejor no bañarse en él.",
+   "tipo": "sello",
+   "emojis": [
+    "🚽",
+    "🏰"
+   ],
+   "sello": "¡AL FOSO!",
+   "fondo": "palacio",
+   "personajes": [
+    "soldado"
+   ]
+  },
+  {
+   "texto": "Por la noche, velas de grasa animal que olían a fritura.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕯️",
+    "👃"
+   ],
+   "rotulo": "Olor a sebo",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Pero hay un mito falso: que nadie se lavaba. Había baños públicos y la gente usaba jabón.",
+   "tipo": "duda",
+   "emojis": [
+    "🧼",
+    "🛁"
+   ],
+   "sello": "¡FALSO!",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Así que olerías a humo de chimenea, sí. Pero no a cerdo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "😅"
+   ],
+   "rotulo": "Huele a leña",
+   "fondo": "pueblo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿A qué época viajarías tú? Dímelo en los comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "068-si-te-crujieras-los-nudillos-todos-los-dias",
+ "titulo": "¿Qué pasaría si te crujieras los nudillos cada día? 🤞",
+ "descripcion": "Un médico lo hizo con una sola mano durante sesenta años para salir de dudas. Y ganó un premio por ello.",
+ "hashtags": [
+  "#quepasariasi",
+  "#nudillos",
+  "#cuerpohumano",
+  "#mitos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "nudillos",
+  "artritis",
+  "cuerpo humano",
+  "mitos"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿CRUJIRTE LOS DEDOS?",
+  "emojis": [
+   "✋",
+   "💥"
+  ]
+ },
+ "nota_veracidad": "El chasquido se asocia a la formación rápida de una cavidad de gas en el líquido sinovial de la articulación (Kawchuk et al., 2015, PLOS ONE, grabado con resonancia magnética en tiempo real). Tras crujir, hace falta unos veinte minutos para poder repetir (Unsworth et al., 1971). Donald Unger se crujió los nudillos de la mano izquierda al menos dos veces al día durante unos sesenta años (estimó unas 36.500 veces) y no los de la derecha; no encontró artritis en ninguna (Arthritis & Rheumatism, 1998) y recibió el Ig Nobel de Medicina en 2009. Estudios más grandes tampoco encuentran relación con la artritis (deWeber et al., 2011). Es un experimento de una sola persona, por eso se cuenta como anécdota; si crujir duele o hincha, conviene ir al médico.",
+ "fuentes": [
+  "Unger, D. (1998), Arthritis & Rheumatism 41(5):949",
+  "Kawchuk et al. (2015), PLOS ONE 10(4): e0119470",
+  "deWeber et al. (2011), J Am Board Fam Med 24(2):169",
+  "Improbable Research, Ig Nobel 2009 (Medicina)"
+ ],
+ "claves": [
+  "nudillos",
+  "burbuja",
+  "veinte",
+  "sesenta",
+  "artritis",
+  "premio"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te crujieras los nudillos todos los días de tu vida?",
+   "tipo": "pregunta",
+   "emojis": [
+    "✋",
+    "💥"
+   ]
+  },
+  {
+   "texto": "Seguro que alguien te ha dicho: deja de hacer eso, que te saldrá artritis.",
+   "tipo": "duda",
+   "emojis": [
+    "👵",
+    "☝️"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "casa",
+   "personajes": [
+    "anciano",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Primero, el ruido. Al estirar el dedo, se forma de golpe una burbuja de gas. ¡Crac!",
+   "tipo": "sello",
+   "emojis": [
+    "🫧",
+    "🤞"
+   ],
+   "sello": "¡CRAC!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Después tendrías que esperar unos veinte minutos para volver a crujirlo.",
+   "tipo": "numero",
+   "valor": "20",
+   "unidad": "minutos de espera",
+   "emojis": [
+    "⏱️"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Un médico, Donald Unger, quiso saber la verdad. Y experimentó con sus propias manos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👨‍⚕️",
+    "✋"
+   ],
+   "rotulo": "El experimento",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Durante sesenta años se crujió solo los nudillos de la mano izquierda. La derecha, nunca.",
+   "tipo": "versus",
+   "emojis": [
+    "🤚",
+    "✋"
+   ],
+   "rotulos": [
+    "Izquierda: crac",
+    "Derecha: nada"
+   ],
+   "rotulo": "Mano contra mano",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Calculó que fueron más de treinta y seis mil crujidos.",
+   "tipo": "numero",
+   "valor": "36.500",
+   "unidad": "crujidos",
+   "emojis": [
+    "💥"
+   ],
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "¿El resultado? Ninguna de las dos manos tenía artritis. Y estudios más grandes dicen lo mismo.",
+   "tipo": "sello",
+   "emojis": [
+    "🤚",
+    "✋"
+   ],
+   "sello": "¡EMPATE!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Por su paciencia, en dos mil nueve ganó un premio Ig Nobel, el de la ciencia que hace reír.",
+   "tipo": "fecha",
+   "anio": "2009",
+   "emojis": [
+    "🏆"
+   ],
+   "rotulo": "Premio Ig Nobel",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "medico",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí: si al crujir te duele, eso no es normal. Pregunta al médico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "👍"
+   ],
+   "rotulo": "Sin dolor, sin problema",
+   "fondo": "casa",
+   "personajes": [
+    "medico",
+    "chico"
+   ]
+  },
+  {
+   "texto": "¿Tú te crujes los dedos? Dímelo en los comentarios y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

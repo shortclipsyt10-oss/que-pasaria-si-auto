@@ -1,0 +1,177 @@
+{
+ "id": "067-si-te-tragaras-una-semilla-de-sandia",
+ "titulo": "¿Qué pasaría si te tragaras una semilla de sandía? 🍉",
+ "descripcion": "De pequeños nos decían que nos crecería una sandía en la barriga. Esto es lo que pasa de verdad.",
+ "hashtags": [
+  "#quepasariasi",
+  "#sandia",
+  "#cuerpohumano",
+  "#mitos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sandía",
+  "semillas",
+  "estómago",
+  "mitos"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SANDÍA EN LA BARRIGA?",
+  "emojis": [
+   "🍉",
+   "😱"
+  ]
+ },
+ "nota_veracidad": "Las semillas no pueden germinar en el estómago: no hay suelo y el jugo gástrico tiene un pH de 1,5 a 3,5 (parecido al del zumo de limón, pH 2-2,6). El tránsito digestivo completo suele durar entre uno y tres días (puede llegar a cinco). Las semillas suelen salir casi intactas porque su cubierta es dura de digerir. Datos nutricionales de semillas secas de sandía según USDA: unas 560 kcal y unos 28 g de proteína por 100 g. Tostadas se comen como snack en Oriente Medio, Asia y partes de África. Una sandía tiene cientos de semillas (el número varía mucho por variedad).",
+ "fuentes": [
+  "Mayo Clinic, 'Digestion: How long does it take?'",
+  "USDA FoodData Central, semillas de sandía secas",
+  "Cleveland Clinic (2023), 'Is it bad to swallow watermelon seeds?'"
+ ],
+ "claves": [
+  "semilla",
+  "sandía",
+  "ácido",
+  "limón",
+  "días",
+  "proteína"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te tragaras una semilla de sandía?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍉",
+    "🌱"
+   ]
+  },
+  {
+   "texto": "De pequeño seguro que te lo dijeron: cuidado, que te va a crecer una sandía en la barriga.",
+   "tipo": "duda",
+   "emojis": [
+    "🍉",
+    "🤰"
+   ],
+   "sello": "¿LEYENDA?",
+   "fondo": "casa",
+   "personajes": [
+    "nino",
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pues tranquilo. La semilla bajaría hasta el estómago y se llevaría una sorpresa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌰",
+    "⬇️"
+   ],
+   "rotulo": "Viaje al estómago",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Allí no hay tierra, ni luz, y el ácido es tan fuerte como el zumo de limón.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌍",
+     "Sin tierra"
+    ],
+    [
+     "🌑",
+     "Sin luz"
+    ],
+    [
+     "🍋",
+     "Mucho ácido"
+    ]
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Ninguna planta puede brotar ahí dentro. Ni la más valiente.",
+   "tipo": "sello",
+   "emojis": [
+    "🌱"
+   ],
+   "sello": "¡IMPOSIBLE!",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Como su cáscara es muy dura, casi no se digiere. Viajaría por tus tripas sin prisa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌰",
+    "🐌"
+   ],
+   "rotulo": "Modo turista",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Y entre uno y tres días después, saldría por el otro lado. Tal cual entró.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "días de viaje",
+   "emojis": [
+    "🚽"
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Lo más curioso: las semillas de sandía secas tienen casi tanta proteína como la carne.",
+   "tipo": "versus",
+   "emojis": [
+    "🌰",
+    "🥩"
+   ],
+   "rotulos": [
+    "Semillas",
+    "Ternera"
+   ],
+   "rotulo": "Pelea de proteínas",
+   "fondo": "playa"
+  },
+  {
+   "texto": "En muchos países se comen como pipas. Una sandía puede traer cientos de ellas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍉",
+    "😋"
+   ],
+   "rotulo": "Pipas gratis",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así que no, no serías un huerto con patas. Como mucho, un huerto de paso.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🌾",
+    "😂"
+   ],
+   "rotulo": "Mito desmontado",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "¿Qué otro mito te contaron de pequeño? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
