@@ -1,0 +1,162 @@
+{
+ "id": "078-si-despertaras-en-el-antiguo-egipto",
+ "titulo": "¿Qué pasaría si despertaras en el Antiguo Egipto? 🏺",
+ "descripcion": "Almohadas de madera, sueldo en cerveza y gatos que mandan en casa. Así sería un día hace 4.500 años.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#egipto",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "antiguo egipto",
+  "historia",
+  "pirámides",
+  "Cleopatra"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿UN DÍA EN EGIPTO?",
+  "emojis": [
+   "🏺",
+   "🐈"
+  ]
+ },
+ "nota_veracidad": "Los egipcios usaban reposacabezas de madera o piedra. El kohl lo usaban hombres y mujeres; se cree que reducía el reflejo del sol y un estudio (Tapsoba et al., 2010) sugiere efecto contra infecciones. Las excavaciones de Mark Lehner y Zahi Hawass en Giza indican que los constructores eran trabajadores organizados, con raciones y atención médica, no esclavos; la ración de unos 4-5 litros de cerveza diaria es una estimación a partir de textos de raciones, y era cerveza espesa y de poco alcohol. Cleopatra murió en el 30 a. C.; la Gran Pirámide se terminó hacia el 2560 a. C. y la llegada a la Luna fue en 1969. La pirámide estaba recubierta de piedra caliza blanca pulida.",
+ "fuentes": [
+  "Lehner, M. y Hawass, Z. (2017), 'Giza and the Pyramids', Thames & Hudson",
+  "Tapsoba, I. et al. (2010), 'Finding out Egyptian gods' secret using analytical chemistry', Analytical Chemistry 82",
+  "British Museum, 'Headrest' y colecciones del Antiguo Egipto"
+ ],
+ "claves": [
+  "Egipto",
+  "kohl",
+  "cerveza",
+  "esclavos",
+  "gato",
+  "Cleopatra"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si despertaras en el Antiguo Egipto, hace cuatro mil quinientos años?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🏺",
+    "☀️"
+   ]
+  },
+  {
+   "texto": "Te despiertas con dolor de cuello: tu almohada es un reposacabezas de madera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪵",
+    "😖"
+   ],
+   "rotulo": "Almohada dura",
+   "fondo": "egipto",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Antes de salir te pintas los ojos con kohl. Lo hacían hombres y mujeres, y se cree que protegía del sol.",
+   "tipo": "emoji",
+   "emojis": [
+    "👁️",
+    "🖤"
+   ],
+   "rotulo": "Ojos pintados",
+   "fondo": "egipto",
+   "personajes": [
+    "chico",
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Desayuno, comida y cena: pan, cebollas y cerveza. Una cerveza espesa, con poquísimo alcohol, casi comida.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍞",
+     "Pan"
+    ],
+    [
+     "🧅",
+     "Cebollas"
+    ],
+    [
+     "🍺",
+     "Cerveza espesa"
+    ]
+   ]
+  },
+  {
+   "texto": "Si trabajas en las pirámides, te pagan en comida: unos cuatro litros de cerveza al día.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "litros al día",
+   "emojis": [
+    "🍺"
+   ],
+   "rotulo": "Sueldo líquido",
+   "fondo": "egipto"
+  },
+  {
+   "texto": "Y ojo: según los arqueólogos, los constructores no eran esclavos, sino trabajadores con casa y médico.",
+   "tipo": "sello",
+   "emojis": [
+    "🔺",
+    "👷"
+   ],
+   "sello": "¡MITO!",
+   "fondo": "egipto",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "En casa, el jefe es el gato. Los egipcios los adoraban y hasta los momificaban.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "👑"
+   ],
+   "rotulo": "Gato sagrado",
+   "fondo": "egipto"
+  },
+  {
+   "texto": "Y la Gran Pirámide, recién terminada, brillaba blanca, cubierta de piedra pulida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔺",
+    "✨"
+   ],
+   "rotulo": "Pirámide nueva",
+   "fondo": "egipto",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Dato loco: Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de esa pirámide.",
+   "tipo": "versus",
+   "emojis": [
+    "🔺",
+    "🚀"
+   ],
+   "rotulos": [
+    "Gran Pirámide",
+    "Llegada a la Luna"
+   ],
+   "rotulo": "Cleopatra en medio"
+  },
+  {
+   "texto": "¿Qué época del pasado te gustaría visitar? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

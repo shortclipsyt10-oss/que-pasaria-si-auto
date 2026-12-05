@@ -1,0 +1,148 @@
+{
+ "id": "073-si-la-tierra-tuviera-dos-lunas",
+ "titulo": "¿Qué pasaría si la Tierra tuviera dos lunas? 🌕🌕",
+ "descripcion": "Dos lunas en el cielo suena a ciencia ficción... pero puede que ya pasara una vez. Y en 2024 tuvimos una mini-luna de visita.",
+ "hashtags": [
+  "#quepasariasi",
+  "#luna",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "luna",
+  "dos lunas",
+  "espacio",
+  "astronomía"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI HUBIERA DOS LUNAS?",
+  "emojis": [
+   "🌕",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "La hipótesis de la segunda luna es de Jutzi y Asphaug (Nature, 2011): un compañero de unos 1.200 km de diámetro (alrededor de un tercio del diámetro lunar) que habría chocado con la Luna a unos 2,4 km/s, lento para un impacto espacial, y explicaría las tierras altas de la cara oculta. Es una propuesta, no un hecho demostrado. Lo de mareas, noches más claras y más eclipses con dos lunas actuales es especulativo (ver el libro de Neil F. Comins). La mini-luna 2024 PT5 es real: un asteroide de unos 10 m capturado temporalmente entre el 29 de septiembre y el 25 de noviembre de 2024; técnicamente no completó una órbita entera.",
+ "fuentes": [
+  "Jutzi, M. y Asphaug, E. (2011), 'Forming the lunar farside highlands by accretion of a companion moon', Nature 476",
+  "Comins, N. F. (2010), 'What If the Earth Had Two Moons?', St. Martin's Press",
+  "NASA/JPL CNEOS, asteroide 2024 PT5 (2024)"
+ ],
+ "claves": [
+  "dos lunas",
+  "segunda luna",
+  "cara oculta",
+  "mareas",
+  "eclipses",
+  "mini-luna"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra tuviera dos lunas?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌕",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Mirarías al cielo de noche y verías dos lunas. La de siempre y una hermana pequeña.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "🌖"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Y ojo: un estudio de dos mil once propone que, hace miles de millones de años, quizá tuvimos una de verdad.",
+   "tipo": "duda",
+   "emojis": [
+    "🌑",
+    "📜"
+   ],
+   "sello": "¿TEORÍA?",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Mediría unos mil doscientos kilómetros, como un tercio de nuestra Luna.",
+   "tipo": "numero",
+   "valor": "1.200",
+   "unidad": "km",
+   "emojis": [
+    "🌑"
+   ],
+   "rotulo": "La luna perdida",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero acabó chocando contra la Luna, lento para ser el espacio, y se quedó pegada para siempre.",
+   "tipo": "sello",
+   "emojis": [
+    "🌕",
+    "🌑"
+   ],
+   "sello": "¡PLAF!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Por eso, según la teoría, la cara oculta de la Luna tiene más montañas que la que vemos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏔️",
+    "🌕"
+   ],
+   "rotulo": "Cara oculta",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Con dos lunas hoy, tendríamos mareas más raras, noches más claras y muchos más eclipses.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌊",
+     "Mareas raras"
+    ],
+    [
+     "🌕",
+     "Noches claras"
+    ],
+    [
+     "🌑",
+     "Más eclipses"
+    ]
+   ]
+  },
+  {
+   "texto": "Curiosidad real: en dos mil veinticuatro tuvimos una mini-luna, un asteroide de diez metros que nos acompañó casi dos meses.",
+   "tipo": "fecha",
+   "anio": 2024,
+   "emojis": [
+    "☄️"
+   ],
+   "rotulo": "Mini-luna de visita",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "La Tierra, encantada de tener compañía, aunque fuera una roca del tamaño de un autobús.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪨",
+    "🚌"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Qué nombre le pondrías a la segunda luna? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

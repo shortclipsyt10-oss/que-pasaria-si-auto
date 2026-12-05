@@ -1,0 +1,167 @@
+{
+ "id": "077-si-naciera-un-volcan-en-tu-huerto",
+ "titulo": "¿Qué pasaría si naciera un volcán en tu huerto? 🌋",
+ "descripcion": "Parece imposible, pero le pasó a un granjero en México en 1943. En un día, su campo de maíz ya era una montaña.",
+ "hashtags": [
+  "#quepasariasi",
+  "#volcanes",
+  "#historiareal",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "volcán",
+  "Parícutin",
+  "México",
+  "geología"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿UN VOLCÁN EN TU HUERTO?",
+  "emojis": [
+   "🌋",
+   "🌽"
+  ]
+ },
+ "nota_veracidad": "Caso real: el Parícutin nació el 20 de febrero de 1943 en un maizal de Michoacán (México). Según el USGS, el cono alcanzó unos 50 m en el primer día y 336 m al cabo de un año; la erupción terminó en 1952, tras nueve años, con unos 424 m de altura. La lava cubrió los pueblos de Parícutin y San Juan Parangaricutiro, cuya iglesia aún asoma y se visita. La lava avanzó lentamente y la población fue reubicada. La comparación con un edificio de quince pisos es aproximada (unos 3,3 m por planta).",
+ "fuentes": [
+  "USGS, 'Parícutin: the volcano born in a Mexican cornfield'",
+  "Smithsonian Institution, Global Volcanism Program, 'Parícutin'",
+  "Luhr, J. F. y Simkin, T. (1993), 'Parícutin: The Volcano Born in a Mexican Cornfield', Geoscience Press"
+ ],
+ "claves": [
+  "volcán",
+  "maíz",
+  "cincuenta metros",
+  "Parícutin",
+  "iglesia",
+  "nueve años"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un día naciera un volcán en medio de tu huerto?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌋",
+    "🌽"
+   ]
+  },
+  {
+   "texto": "Pues pasó de verdad. México, mil novecientos cuarenta y tres: un granjero ara su campo de maíz.",
+   "tipo": "fecha",
+   "anio": 1943,
+   "emojis": [
+    "🌽"
+   ],
+   "rotulo": "Un día normal",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "De repente, el suelo se abre en una grieta y empieza a salir humo y olor a azufre.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🕳️"
+   ],
+   "rotulo": "¿Y esto?",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En un solo día ya era una montaña de cincuenta metros. ¡Como un edificio de quince pisos!",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "metros",
+   "emojis": [
+    "🌋"
+   ],
+   "rotulo": "En un día",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Al año medía trescientos treinta y seis metros. ¡El huerto se había convertido en volcán!",
+   "tipo": "numero",
+   "valor": "336",
+   "unidad": "metros",
+   "emojis": [
+    "🌋"
+   ],
+   "rotulo": "En un año",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Vinieron científicos de todo el mundo: casi nunca se había visto nacer un volcán.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "📸"
+   ],
+   "rotulo": "Volcán bebé",
+   "fondo": "volcan",
+   "personajes": [
+    "cientifico",
+    "explorador"
+   ]
+  },
+  {
+   "texto": "La lava avanzó despacio y los vecinos tuvieron tiempo de mudarse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧳",
+    "🐢"
+   ],
+   "rotulo": "Mudanza",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Hoy, de un pueblo cubierto por la lava solo asoma la torre de su iglesia.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛪",
+    "🪨"
+   ],
+   "rotulo": "La torre que asoma",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "El volcán se apagó en mil novecientos cincuenta y dos, tras nueve años de erupción.",
+   "tipo": "fecha",
+   "anio": 1952,
+   "emojis": [
+    "🌋"
+   ],
+   "rotulo": "Fin de la fiesta",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Ahora se llama Parícutin y se sube de excursión a su cima.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥾",
+    "⛰️"
+   ],
+   "rotulo": "Excursión",
+   "fondo": "volcan",
+   "personajes": [
+    "explorador",
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Te imaginas un volcán en tu jardín? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

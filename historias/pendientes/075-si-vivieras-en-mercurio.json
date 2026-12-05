@@ -1,0 +1,149 @@
+{
+ "id": "075-si-vivieras-en-mercurio",
+ "titulo": "¿Qué pasaría si vivieras en Mercurio? ☀️",
+ "descripcion": "Un Sol tres veces más grande, días más largos que años y hielo escondido junto al horno del sistema solar.",
+ "hashtags": [
+  "#quepasariasi",
+  "#mercurio",
+  "#espacio",
+  "#planetas",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "mercurio",
+  "planetas",
+  "sistema solar",
+  "NASA"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿VIVIR EN MERCURIO?",
+  "emojis": [
+   "☀️",
+   "🔥"
+  ]
+ },
+ "nota_veracidad": "Datos de la NASA: el año de Mercurio dura 88 días terrestres y su día solar (de amanecer a amanecer) unos 176; la superficie llega a unos 430 °C de día y baja a unos -180 °C de noche; el plomo se funde a 327 °C. Desde Mercurio el Sol se ve hasta unas tres veces más grande. En algunas longitudes el Sol sale, se detiene, retrocede y vuelve a salir por la combinación de su rotación lenta y su órbita excéntrica. La sonda MESSENGER confirmó en 2012 hielo de agua en cráteres polares en sombra permanente. Vivir allí es imaginario: no hay atmósfera respirable.",
+ "fuentes": [
+  "NASA Science, 'Mercury: Facts'",
+  "NASA/JHUAPL, misión MESSENGER: hielo en los polos de Mercurio (2012)",
+  "NASA Solar System Exploration, 'Mercury in depth'"
+ ],
+ "claves": [
+  "Mercurio",
+  "ochenta y ocho",
+  "ciento setenta y seis",
+  "cuatrocientos treinta",
+  "hielo",
+  "doble amanecer"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si vivieras en Mercurio, el planeta más cercano al Sol?",
+   "tipo": "pregunta",
+   "emojis": [
+    "☀️",
+    "🪐"
+   ]
+  },
+  {
+   "texto": "Aterrizas y lo primero que ves es un Sol gigante, casi tres veces más grande que desde la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "😎"
+   ],
+   "rotulo": "Sol XXL",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Allí un año dura solo ochenta y ocho días. Cumplirías años cuatro veces más.",
+   "tipo": "numero",
+   "valor": "88",
+   "unidad": "días",
+   "emojis": [
+    "🎂"
+   ],
+   "rotulo": "Un año",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero un día, de amanecer a amanecer, dura ciento setenta y seis días terrestres. ¡Más largo que su año!",
+   "tipo": "numero",
+   "valor": "176",
+   "unidad": "días",
+   "emojis": [
+    "🌅"
+   ],
+   "rotulo": "Un solo día",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "A mediodía, el suelo llega a cuatrocientos treinta grados. Se derretiría el plomo.",
+   "tipo": "numero",
+   "valor": "430",
+   "unidad": "°C",
+   "emojis": [
+    "🔥"
+   ],
+   "rotulo": "Horno",
+   "fondo": "luna"
+  },
+  {
+   "texto": "De noche, sin aire que guarde el calor, baja a ciento ochenta bajo cero.",
+   "tipo": "numero",
+   "valor": "180",
+   "unidad": "°C bajo cero",
+   "emojis": [
+    "🥶"
+   ],
+   "rotulo": "Congelador",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Lo más raro: en algunos sitios el Sol sale, se para, retrocede y vuelve a salir. Doble amanecer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌅",
+    "🔙"
+   ],
+   "rotulo": "Sol marcha atrás",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y sorpresa: en cráteres de los polos, siempre a la sombra, la NASA encontró hielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🕳️"
+   ],
+   "rotulo": "Hielo en el horno",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Así que tu casa iría junto a esos cráteres, entre el horno y el congelador.",
+   "tipo": "versus",
+   "emojis": [
+    "🔥",
+    "🧊"
+   ],
+   "rotulos": [
+    "Horno",
+    "Congelador"
+   ],
+   "rotulo": "Tu barrio ideal"
+  },
+  {
+   "texto": "¿Aguantarías un día que dura medio año? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

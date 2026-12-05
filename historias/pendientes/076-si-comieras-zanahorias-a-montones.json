@@ -1,0 +1,168 @@
+{
+ "id": "076-si-comieras-zanahorias-a-montones",
+ "titulo": "¿Qué pasaría si comieras zanahorias a montones? 🥕",
+ "descripcion": "No verías en la oscuridad como un gato... pero podrías volverte un poco naranja. Y el mito nació en una guerra.",
+ "hashtags": [
+  "#quepasariasi",
+  "#mitos",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "zanahorias",
+  "mitos",
+  "cuerpo humano",
+  "carotenemia"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿PIEL NARANJA?",
+  "emojis": [
+   "🥕",
+   "🧡"
+  ]
+ },
+ "nota_veracidad": "La carotenemia es una coloración amarillo-anaranjada de la piel, sobre todo palmas y plantas, por exceso de betacaroteno; es benigna y desaparece en semanas o meses al reducir su consumo. La cantidad citada ('unas tres zanahorias grandes al día durante semanas', unos 20 mg de betacaroteno diarios) es una orientación divulgativa y varía según la persona. La vitamina A previene la ceguera nocturna si hay carencia, pero no da visión nocturna extra. El mito se popularizó en la Segunda Guerra Mundial: la propaganda británica atribuyó a las zanahorias el éxito nocturno de sus pilotos para ocultar el radar aerotransportado (según el Smithsonian, la historia es en parte reconstruida a posteriori).",
+ "fuentes": [
+  "Smithsonian Magazine (2013), 'A WWII Propaganda Campaign Popularized the Myth That Carrots Help You See in the Dark'",
+  "Maharshak, N. et al. (2003), 'Carotenoderma: a review of the current literature', International Journal of Dermatology 42",
+  "NIH Office of Dietary Supplements, 'Vitamin A and Carotenoids'"
+ ],
+ "claves": [
+  "zanahorias",
+  "mito",
+  "radar",
+  "naranja",
+  "carotenemia",
+  "betacaroteno"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si comieras zanahorias todos los días, a montones?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🥕",
+    "😋"
+   ]
+  },
+  {
+   "texto": "Primero, el gran mito: ¿te harían ver en la oscuridad como un gato?",
+   "tipo": "duda",
+   "emojis": [
+    "🥕",
+    "👀"
+   ],
+   "sello": "¿MITO?",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Nace en la Segunda Guerra Mundial: pilotos británicos que encontraban aviones de noche con una puntería increíble.",
+   "tipo": "fecha",
+   "anio": 1940,
+   "emojis": [
+    "✈️"
+   ],
+   "rotulo": "Pilotos nocturnos",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "El secreto era un radar nuevo. Pero para despistar, se dijo que comían muchas zanahorias.",
+   "tipo": "versus",
+   "emojis": [
+    "🥕",
+    "📡"
+   ],
+   "rotulos": [
+    "Zanahorias",
+    "Radar"
+   ],
+   "rotulo": "El secreto"
+  },
+  {
+   "texto": "Spoiler: no verías como un gato. La vitamina A cuida tus ojos, pero solo si te falta.",
+   "tipo": "sello",
+   "emojis": [
+    "🐱",
+    "👀"
+   ],
+   "sello": "¡NADA!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Lo que sí pasaría, si comes unas tres grandes al día durante semanas...",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "zanahorias al día",
+   "emojis": [
+    "🥕"
+   ],
+   "rotulo": "Durante semanas",
+   "fondo": "casa"
+  },
+  {
+   "texto": "¡Tu piel se volvería naranja! Sobre todo las palmas de las manos y las plantas de los pies.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖐️",
+    "🧡"
+   ],
+   "rotulo": "Modo naranja",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se llama carotenemia: el betacaroteno, el pigmento naranja, se acumula bajo la piel.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥕",
+    "🔬"
+   ],
+   "rotulo": "Carotenemia",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ]
+  },
+  {
+   "texto": "Tranquilo, es inofensiva. Si bajas el ritmo, en unas semanas recuperas tu color.",
+   "tipo": "emoji",
+   "emojis": [
+    "😌",
+    "✅"
+   ],
+   "rotulo": "Sin peligro",
+   "fondo": "casa",
+   "personajes": [
+    "medico",
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Eso sí, en Halloween tendrías el disfraz de calabaza ya puesto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎃",
+    "😂"
+   ],
+   "rotulo": "Disfraz gratis",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "¿Cuál es la verdura que más comes? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

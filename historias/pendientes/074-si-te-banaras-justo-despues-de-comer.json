@@ -1,0 +1,172 @@
+{
+ "id": "074-si-te-banaras-justo-despues-de-comer",
+ "titulo": "¿Qué pasaría si te bañaras justo después de comer? 🏊",
+ "descripcion": "Las famosas dos horas de espera en la playa. ¿Tenían razón tus padres o era un mito?",
+ "hashtags": [
+  "#quepasariasi",
+  "#mitos",
+  "#cuerpohumano",
+  "#verano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "corte de digestión",
+  "mitos",
+  "cuerpo humano",
+  "nadar"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿2 HORAS SIN BAÑARTE?",
+  "emojis": [
+   "🥪",
+   "🏊"
+  ]
+ },
+ "nota_veracidad": "El Consejo Científico Asesor de la Cruz Roja Americana revisó la evidencia en 2011 y no encontró relación entre comer antes de nadar y ahogamientos. Tras comer aumenta el flujo de sangre al aparato digestivo, pero no lo bastante para impedir nadar. Lo que en España se llama 'corte de digestión' se asocia sobre todo al choque por agua fría (hidrocución): el cambio brusco de temperatura, que se previene entrando poco a poco. Comer en exceso puede dar pesadez o algún calambre, pero no es la causa del peligro. No sustituye el consejo médico en casos concretos.",
+ "fuentes": [
+  "American Red Cross Scientific Advisory Council (2011), 'Eating before swimming', revisión científica",
+  "Tipton, M. J. (1989), 'The initial responses to cold-water immersion in man', Clinical Science 77",
+  "Mayo Clinic, 'Is it dangerous to swim after eating?'"
+ ],
+ "claves": [
+  "dos horas",
+  "digestión",
+  "mito",
+  "Cruz Roja",
+  "agua fría",
+  "poco a poco"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te bañaras justo después de comer?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🥪",
+    "🏊"
+   ]
+  },
+  {
+   "texto": "Verano, playa, acabas el bocadillo y alguien grita: ¡Dos horas sin bañarte!",
+   "tipo": "emoji",
+   "emojis": [
+    "🥪",
+    "⏰"
+   ],
+   "rotulo": "La regla sagrada",
+   "fondo": "playa",
+   "personajes": [
+    "nino",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Dos horas mirando el mar, con el bañador puesto.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "horas",
+   "emojis": [
+    "⏰"
+   ],
+   "rotulo": "Espera eterna",
+   "fondo": "playa"
+  },
+  {
+   "texto": "¿Pero de dónde sale? La idea era que la digestión le roba la sangre a los músculos.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔",
+    "💪"
+   ],
+   "sello": "¿MITO?",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Es verdad que después de comer llega más sangre al estómago. Pero queda de sobra para nadar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩸",
+    "🍽️"
+   ],
+   "rotulo": "Sangre a la barriga",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "En dos mil once, la Cruz Roja Americana revisó los estudios: ninguna prueba de que comer antes de nadar sea peligroso.",
+   "tipo": "sello",
+   "emojis": [
+    "📚",
+    "🔍"
+   ],
+   "sello": "¡MITO!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Así que te meterías al agua y nadarías tan tranquilo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏊",
+    "😎"
+   ],
+   "rotulo": "Chapuzón",
+   "fondo": "playa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Lo que sí cuenta es el agua muy fría: el cambio brusco de temperatura es lo que de verdad sienta mal.",
+   "tipo": "versus",
+   "emojis": [
+    "🍔",
+    "🧊"
+   ],
+   "rotulos": [
+    "La comida",
+    "El agua fría"
+   ],
+   "rotulo": "El culpable real"
+  },
+  {
+   "texto": "Por eso el truco es entrar poco a poco, mojándote la nuca y los brazos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦶",
+    "🌊"
+   ],
+   "rotulo": "Poco a poco",
+   "fondo": "playa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Si comes tres platos de paella, quizá estés pesado. Pero eso es pereza, no peligro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥘",
+    "😴"
+   ],
+   "rotulo": "Siesta opcional",
+   "fondo": "playa",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "¿Te obligaban a esperar dos horas? Cuéntamelo y síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
