@@ -1,0 +1,168 @@
+{
+ "id": "081-si-vivieras-en-pluton",
+ "titulo": "¿Qué pasaría si vivieras en Plutón? 🥶",
+ "descripcion": "Un año dura 248 años, el mediodía parece un atardecer y la gravedad te deja saltar como un canguro.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#pluton",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Plutón",
+  "planeta enano",
+  "New Horizons",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿VIVIR EN PLUTÓN?",
+  "emojis": [
+   "🥶",
+   "🏠"
+  ]
+ },
+ "nota_veracidad": "Datos de la NASA: Plutón tiene una temperatura media de unos -230 °C, un día de 6,4 días terrestres (153 horas), un año de 248 años terrestres y una gravedad del 6 % de la terrestre (por eso se saltaría unas 15 veces más alto, simplificando). La sonda New Horizons (2015) fotografió el 'corazón' (Tombaugh Regio), con un glaciar de hielo de nitrógeno (Sputnik Planitia) de unos 1.000 km, y una neblina azul. Según la herramienta 'Pluto Time' de la NASA, la luz del mediodía en Plutón se parece a la de la Tierra justo después de la puesta de sol. Caronte y Plutón se muestran siempre la misma cara, así que Caronte no se mueve en el cielo. Vivir allí es imaginario: se necesitaría un traje o una base sellada.",
+ "fuentes": [
+  "NASA Science, 'Pluto: Facts'",
+  "NASA, 'Pluto Time'",
+  "Stern, S. A. et al. (2015), 'The Pluto system: Initial results from its exploration by New Horizons', Science 350"
+ ],
+ "claves": [
+  "Plutón",
+  "doscientos treinta",
+  "corazón",
+  "Caronte",
+  "doscientos cuarenta y ocho"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te mudaras a vivir a Plutón?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🥶",
+    "🏠"
+   ]
+  },
+  {
+   "texto": "Bajas de la nave y el termómetro marca doscientos treinta grados bajo cero.",
+   "tipo": "numero",
+   "valor": "-230",
+   "unidad": "°C",
+   "emojis": [
+    "🥶"
+   ],
+   "rotulo": "Bienvenido",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Miras al cielo: el Sol es solo una estrella muy brillante. A mediodía hay la luz de un atardecer.",
+   "tipo": "emoji",
+   "emojis": [
+    "⭐",
+    "🌇"
+   ],
+   "rotulo": "Mediodía oscuro",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero la gravedad es tan floja que saltas unas quince veces más alto que en la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦘",
+    "🚀"
+   ],
+   "rotulo": "Supersalto",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Cada día dura casi una semana: ciento cincuenta y tres horas.",
+   "tipo": "numero",
+   "valor": "153",
+   "unidad": "horas por día",
+   "emojis": [
+    "🕰️"
+   ],
+   "rotulo": "Días eternos",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Y tu cumpleaños... nunca llega. Un año en Plutón dura doscientos cuarenta y ocho años.",
+   "tipo": "sello",
+   "emojis": [
+    "🎂",
+    "⏳"
+   ],
+   "sello": "¡NUNCA!",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Paseas por su famoso corazón: un glaciar de hielo de nitrógeno de mil kilómetros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤍",
+    "🧊"
+   ],
+   "rotulo": "El corazón de Plutón",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Desde un lado de Plutón, su luna Caronte se ve siempre quieta, en el mismo sitio del cielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌑",
+    "📌"
+   ],
+   "rotulo": "Luna quieta",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y al cielo le rodea una neblina azul, como en la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔵",
+    "✨"
+   ],
+   "rotulo": "Neblina azul",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Eso sí, una llamada a casa tarda unas cinco horas en llegar.",
+   "tipo": "versus",
+   "emojis": [
+    "📞",
+    "🌍"
+   ],
+   "rotulos": [
+    "Plutón",
+    "Tierra"
+   ],
+   "rotulo": "Cinco horas de espera"
+  },
+  {
+   "texto": "¿Te irías a vivir a Plutón? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

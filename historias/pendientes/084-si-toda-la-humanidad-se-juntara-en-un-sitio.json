@@ -1,0 +1,172 @@
+{
+ "id": "084-si-toda-la-humanidad-se-juntara-en-un-sitio",
+ "titulo": "¿Qué pasaría si toda la humanidad se juntara en un solo sitio? 👥",
+ "descripcion": "Ocho mil millones de personas, todas juntas. ¿Cuánto espacio ocupamos de verdad? Menos de lo que crees.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#curiosidades",
+  "#humanidad",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "humanidad",
+  "población mundial",
+  "Tenerife",
+  "escala"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿TODOS EN UN SITIO?",
+  "emojis": [
+   "👥",
+   "🏝️"
+  ]
+ },
+ "nota_veracidad": "Somos unos 8.000 millones de personas (ONU, noviembre de 2022). Cálculos propios: de pie, a unas cuatro personas por metro cuadrado, ocuparíamos unos 2.000 km², parecido a la isla de Tenerife (2.034 km²); National Geographic hizo un cálculo similar en 2011 con Los Ángeles. Con un volumen medio de unos 50 litros por persona (contando niños), toda la humanidad cabría en un cubo de unos 740 m de lado, menos que el Burj Khalifa (828 m). En fila, a 1,5 m por persona con los brazos abiertos, saldrían unos 12 millones de km: unas 300 vueltas a la Tierra. Según Schultheiss et al. (2022), la biomasa de todas las hormigas es aproximadamente una quinta parte de la humana. Son estimaciones redondeadas.",
+ "fuentes": [
+  "ONU (2022), 'World Population Prospects 2022'",
+  "National Geographic (2011), '7 Billion' (Population Seven Billion)",
+  "Schultheiss, P. et al. (2022), 'The abundance, biomass, and distribution of ants on Earth', PNAS 119"
+ ],
+ "claves": [
+  "ocho mil millones",
+  "Tenerife",
+  "cubo",
+  "trescientas vueltas",
+  "hormigas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si toda la humanidad se juntara en un solo sitio?",
+   "tipo": "emoji",
+   "emojis": [
+    "👥",
+    "📍"
+   ],
+   "rotulo": "¡Todos juntos!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Somos ocho mil millones de personas. Suena a muchísimo.",
+   "tipo": "numero",
+   "valor": "8.000.000.000",
+   "unidad": "personas",
+   "emojis": [
+    "👥"
+   ],
+   "rotulo": "La humanidad",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Pero si nos ponemos de pie, bien apretados, cabríamos más o menos en la isla de Tenerife.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🧍"
+   ],
+   "rotulo": "Todos en una isla",
+   "fondo": "playa",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Y el resto del planeta se quedaría vacío. Los animales, encantados.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦌",
+    "😎"
+   ],
+   "rotulo": "Planeta libre",
+   "fondo": "bosque",
+   "personajes": [
+    "oso",
+    "conejo"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Si nos apiláramos como cajas, toda la humanidad cabría en un cubo de unos setecientos metros.",
+   "tipo": "numero",
+   "valor": "740",
+   "unidad": "metros de lado",
+   "emojis": [
+    "🧊"
+   ],
+   "rotulo": "El cubo humano",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "¡Más bajo que el edificio más alto del mundo!",
+   "tipo": "versus",
+   "emojis": [
+    "🧊",
+    "🏙️"
+   ],
+   "rotulos": [
+    "Cubo humano",
+    "Burj Khalifa"
+   ],
+   "rotulo": "Gana el edificio"
+  },
+  {
+   "texto": "En cambio, si nos diéramos la mano en una fila, daríamos unas trescientas vueltas a la Tierra.",
+   "tipo": "numero",
+   "valor": "300",
+   "unidad": "vueltas al mundo",
+   "emojis": [
+    "🤝"
+   ],
+   "rotulo": "La fila más larga",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Y pesaríamos unas cinco veces más que todas las hormigas del mundo juntas.",
+   "tipo": "versus",
+   "emojis": [
+    "👥",
+    "🐜"
+   ],
+   "rotulos": [
+    "Humanos",
+    "Hormigas"
+   ],
+   "rotulo": "Peso pesado"
+  },
+  {
+   "texto": "Eso sí, la cola para el baño sería legendaria.",
+   "tipo": "sello",
+   "emojis": [
+    "🚻",
+    "⏳"
+   ],
+   "sello": "¡ETERNA!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Al final, nos cabe la humanidad entera en una isla. El planeta es enorme... y nosotros, pequeños.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "❤️"
+   ],
+   "rotulo": "Pequeños",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Dónde juntarías a todo el mundo? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

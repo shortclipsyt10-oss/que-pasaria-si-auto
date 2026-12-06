@@ -1,0 +1,167 @@
+{
+ "id": "083-si-el-calendario-se-saltara-diez-dias",
+ "titulo": "¿Qué pasaría si el calendario se saltara diez días? 📅",
+ "descripcion": "Te acuestas el jueves 4 y te despiertas el viernes 15. Parece imposible, pero pasó de verdad en 1582.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#calendario",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "calendario gregoriano",
+  "1582",
+  "historia",
+  "año bisiesto"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿10 DÍAS BORRADOS?",
+  "emojis": [
+   "📅",
+   "😱"
+  ]
+ },
+ "nota_veracidad": "Hecho real: con la bula Inter gravissimas del papa Gregorio XIII, en España, Italia, Portugal y Polonia al jueves 4 de octubre de 1582 le siguió el viernes 15 de octubre. El calendario juliano tenía años unos 11 minutos más largos que el año solar, y se habían acumulado 10 días de desfase respecto al equinoccio. Gran Bretaña y sus colonias cambiaron en 1752 (saltando 11 días: del 2 al 14 de septiembre); las famosas protestas para 'devolver los 11 días' son en gran parte una leyenda. Desde entonces, los años múltiplos de 100 solo son bisiestos si son múltiplos de 400 (2000 sí, 1900 no).",
+ "fuentes": [
+  "Gregorio XIII (1582), bula 'Inter gravissimas'",
+  "Richards, E. G. (1998), 'Mapping Time: The Calendar and its History', Oxford University Press",
+  "Royal Museums Greenwich, 'The 1752 calendar change'"
+ ],
+ "claves": [
+  "diez días",
+  "mil quinientos ochenta y dos",
+  "once minutos",
+  "bisiesto",
+  "Gran Bretaña"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te fueras a dormir un jueves cuatro y despertaras el viernes quince?",
+   "tipo": "pregunta",
+   "emojis": [
+    "📅",
+    "😴"
+   ]
+  },
+  {
+   "texto": "Pues pasó de verdad. España, mil quinientos ochenta y dos.",
+   "tipo": "fecha",
+   "anio": 1582,
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Año del salto",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Un jueves cuatro de octubre, la gente se acostó tan tranquila...",
+   "tipo": "emoji",
+   "emojis": [
+    "🛏️",
+    "🌙"
+   ],
+   "rotulo": "Jueves 4",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Y al día siguiente era viernes quince. Diez días borrados de golpe.",
+   "tipo": "sello",
+   "emojis": [
+    "📅",
+    "✂️"
+   ],
+   "sello": "¡-10 DÍAS!",
+   "fondo": "pueblo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿El motivo? El calendario antiguo tenía años once minutos demasiado largos.",
+   "tipo": "numero",
+   "valor": "11",
+   "unidad": "minutos de más",
+   "emojis": [
+    "⏰"
+   ],
+   "rotulo": "Calendario juliano",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Once minutos parecen nada, pero en siglos se acumularon diez días de retraso.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏳",
+    "🌸"
+   ],
+   "rotulo": "La primavera llegaba antes",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Así que el papa Gregorio trece cambió el calendario. Por eso hoy se llama gregoriano.",
+   "tipo": "emoji",
+   "emojis": [
+    "📜",
+    "✒️"
+   ],
+   "rotulo": "Calendario nuevo",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ]
+  },
+  {
+   "texto": "Y cambió los bisiestos: el año dos mil fue bisiesto, pero el mil novecientos no.",
+   "tipo": "versus",
+   "emojis": [
+    "✅",
+    "❌"
+   ],
+   "rotulos": [
+    "2000",
+    "1900"
+   ],
+   "rotulo": "Bisiestos raros"
+  },
+  {
+   "texto": "Los británicos tardaron en hacer caso. Cambiaron en mil setecientos cincuenta y dos, y se saltaron once días.",
+   "tipo": "fecha",
+   "anio": 1752,
+   "emojis": [
+    "🫖"
+   ],
+   "rotulo": "Llegan tarde",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Dice la leyenda que hubo protestas para recuperar esos días. Pero los historiadores lo dudan.",
+   "tipo": "duda",
+   "emojis": [
+    "📢",
+    "🤔"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "¿Qué harías si te quitaran diez días? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

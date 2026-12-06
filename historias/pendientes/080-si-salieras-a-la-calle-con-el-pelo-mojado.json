@@ -1,0 +1,181 @@
+{
+ "id": "080-si-salieras-a-la-calle-con-el-pelo-mojado",
+ "titulo": "¿Qué pasaría si salieras a la calle con el pelo mojado? 💇",
+ "descripcion": "Tu abuela dice que te vas a resfriar. La ciencia dice... que tiene razón solo a medias.",
+ "hashtags": [
+  "#quepasariasi",
+  "#mitos",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "pelo mojado",
+  "resfriado",
+  "mitos",
+  "cuerpo humano"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿PELO MOJADO = RESFRIADO?",
+  "emojis": [
+   "💇",
+   "🤧"
+  ]
+ },
+ "nota_veracidad": "Los resfriados los causan virus (sobre todo rinovirus, con más de 160 tipos conocidos, y otros virus, en total más de 200). Sin virus no hay resfriado. En el estudio de Johnson y Eccles (2005), 90 personas metieron los pies en agua fría 20 minutos: el 29 % tuvo síntomas de resfriado en los días siguientes, frente al 9 % del grupo de control; los autores proponen que el frío podría activar una infección que ya estaba incubándose, pero no está demostrado. Que perdemos casi la mitad del calor por la cabeza es un mito: es más o menos un 10 % (Vreeman y Carroll, BMJ 2008). Pasar más tiempo en interiores en invierno favorece el contagio.",
+ "fuentes": [
+  "Johnson, C. y Eccles, R. (2005), 'Acute cooling of the feet and the onset of common cold symptoms', Family Practice 22",
+  "Vreeman, R. y Carroll, A. (2008), 'Festive medical myths', BMJ 337",
+  "CDC, 'Common Colds: Protect Yourself and Others'"
+ ],
+ "claves": [
+  "virus",
+  "resfriado",
+  "mito",
+  "diez por ciento",
+  "pies",
+  "frío"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si salieras a la calle en pleno invierno con el pelo mojado?",
+   "tipo": "pregunta",
+   "emojis": [
+    "💇",
+    "❄️"
+   ]
+  },
+  {
+   "texto": "Abres la puerta y se oye a tu abuela: ¡Te vas a resfriar!",
+   "tipo": "emoji",
+   "emojis": [
+    "👵",
+    "📢"
+   ],
+   "rotulo": "¡Sécate!",
+   "fondo": "casa",
+   "personajes": [
+    "anciano",
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero los resfriados no los causa el frío. Los causan virus, y hay más de doscientos tipos.",
+   "tipo": "numero",
+   "valor": "200",
+   "unidad": "tipos de virus",
+   "emojis": [
+    "🦠"
+   ],
+   "rotulo": "Los culpables",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Sin virus cerca, podrías ir empapado y no te resfriarías.",
+   "tipo": "sello",
+   "emojis": [
+    "💦",
+    "🙂"
+   ],
+   "sello": "¡MITO!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Eso sí, pasarás frío: el agua se evapora y se lleva tu calor.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🥶"
+   ],
+   "rotulo": "Cabeza helada",
+   "fondo": "nieve",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Otro mito: no pierdes la mitad del calor por la cabeza. Solo un diez por ciento, más o menos.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "%",
+   "emojis": [
+    "🧢"
+   ],
+   "rotulo": "Calor por la cabeza",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Ahora, el giro: en un experimento, gente con los pies en agua fría veinte minutos se resfrió más.",
+   "tipo": "versus",
+   "emojis": [
+    "🦶",
+    "🧍"
+   ],
+   "rotulos": [
+    "Pies fríos: 29 %",
+    "Sin frío: 9 %"
+   ],
+   "rotulo": "Experimento de 2005"
+  },
+  {
+   "texto": "Quizá el frío despierta un virus que ya llevabas dentro. Pero todavía no está demostrado.",
+   "tipo": "duda",
+   "emojis": [
+    "🦠",
+    "🤔"
+   ],
+   "sello": "¿QUIZÁ?",
+   "fondo": "casa",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "¿Y por qué nos resfriamos más en invierno? Por esto:",
+   "tipo": "lista",
+   "items": [
+    [
+     "🏠",
+     "Más tiempo dentro"
+    ],
+    [
+     "👥",
+     "Todos juntos"
+    ],
+    [
+     "🦠",
+     "El virus salta"
+    ]
+   ]
+  },
+  {
+   "texto": "Conclusión: tu abuela tiene medio razón. Sécate el pelo, pero el villano es el virus.",
+   "tipo": "emoji",
+   "emojis": [
+    "👵",
+    "🏆"
+   ],
+   "rotulo": "Medio razón",
+   "fondo": "casa",
+   "personajes": [
+    "anciano",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Qué otro mito de tu abuela quieres que investiguemos? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

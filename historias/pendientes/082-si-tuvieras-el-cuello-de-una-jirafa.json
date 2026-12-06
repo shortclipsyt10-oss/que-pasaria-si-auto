@@ -1,0 +1,171 @@
+{
+ "id": "082-si-tuvieras-el-cuello-de-una-jirafa",
+ "titulo": "¿Qué pasaría si tuvieras el cuello de una jirafa? 🦒",
+ "descripcion": "Verías todos los conciertos en primera fila... pero necesitarías un corazón de 11 kilos y bajar a beber sería un problema.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#jirafa",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "jirafa",
+  "animales",
+  "cuerpo humano",
+  "cuello"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿CUELLO DE JIRAFA?",
+  "emojis": [
+   "🦒",
+   "😮"
+  ]
+ },
+ "nota_veracidad": "El cuello de una jirafa adulta mide cerca de 2 metros y tiene 7 vértebras cervicales, como el humano y casi todos los mamíferos; cada una puede superar los 25 cm. Su corazón pesa unos 11 kg y su presión arterial es más o menos el doble de la humana (Mitchell y Skinner, 2009). Las venas del cuello tienen válvulas y la piel tensa de las patas actúa como una media de compresión (Petersen et al., 2013). La lengua mide unos 45-50 cm y es oscura; que el color la proteja del sol es una hipótesis. Ponerle a una persona un cuello así es imaginario.",
+ "fuentes": [
+  "Mitchell, G. y Skinner, J. D. (2009), 'An allometric analysis of the giraffe cardiovascular system', Comparative Biochemistry and Physiology A 154",
+  "Petersen, K. K. et al. (2013), 'Protection against high intravascular pressure in giraffe legs', AJP Regulatory 305",
+  "Smithsonian's National Zoo, 'Giraffe'"
+ ],
+ "claves": [
+  "jirafa",
+  "siete vértebras",
+  "once kilos",
+  "corazón",
+  "lengua"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras con el cuello de una jirafa?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦒",
+    "😮"
+   ]
+  },
+  {
+   "texto": "Te levantas y... ¡pum! Te das con la lámpara. Tu cuello mide casi dos metros.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "metros de cuello",
+   "emojis": [
+    "🦒"
+   ],
+   "rotulo": "Cuello XXL",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Lo curioso: tendrías los mismos huesos que ahora. Siete vértebras, solo que gigantes.",
+   "tipo": "versus",
+   "emojis": [
+    "🧍",
+    "🦒"
+   ],
+   "rotulos": [
+    "7 vértebras",
+    "7 vértebras"
+   ],
+   "rotulo": "¡Empate!"
+  },
+  {
+   "texto": "Para subir la sangre hasta tu cabeza necesitarías un corazón de unos once kilos.",
+   "tipo": "numero",
+   "valor": "11",
+   "unidad": "kilos de corazón",
+   "emojis": [
+    "❤️"
+   ],
+   "rotulo": "Corazón de jirafa",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Y una presión de la sangre del doble de la normal. Tu médico alucinaría.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "😱"
+   ],
+   "rotulo": "Presión doble",
+   "fondo": "casa",
+   "personajes": [
+    "medico",
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo bueno: en los conciertos estarías siempre en primera fila.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎸",
+    "👀"
+   ],
+   "rotulo": "Vista VIP",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Lo malo: para beber agua tendrías que abrir las piernas como una jirafa.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🤸"
+   ],
+   "rotulo": "Postura rara",
+   "fondo": "campo",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Por suerte, tendrías válvulas en el cuello para no marearte al agacharte.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔧",
+    "😵‍💫"
+   ],
+   "rotulo": "Antimareo",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Y de regalo, una lengua de casi cincuenta centímetros, negra y azulada. Adiós al cepillo de dientes.",
+   "tipo": "emoji",
+   "emojis": [
+    "👅",
+    "🪥"
+   ],
+   "rotulo": "Lengua XXL",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí: comprar bufandas te arruinaría.",
+   "tipo": "sello",
+   "emojis": [
+    "🧣",
+    "💸"
+   ],
+   "sello": "¡RUINA!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "¿Qué parte de un animal te gustaría tener? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

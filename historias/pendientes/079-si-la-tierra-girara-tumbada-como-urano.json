@@ -1,0 +1,172 @@
+{
+ "id": "079-si-la-tierra-girara-tumbada-como-urano",
+ "titulo": "¿Qué pasaría si la Tierra girara tumbada como Urano? 🌍",
+ "descripcion": "Meses de día sin parar, meses de noche y veranos en el Polo Norte. Así sería nuestro planeta tumbado de lado.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#urano",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Tierra",
+  "Urano",
+  "estaciones",
+  "inclinación"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿LA TIERRA TUMBADA?",
+  "emojis": [
+   "🌍",
+   "😴"
+  ]
+ },
+ "nota_veracidad": "Urano tiene el eje inclinado unos 98 grados y cada polo pasa unos 42 años de luz y 42 de oscuridad, porque su año dura 84 años (NASA). La Tierra está inclinada 23,4 grados. Lo de una Tierra tumbada es un escenario hipotético: con su año de 365 días, gran parte del planeta tendría meses seguidos de día y de noche. Los modelos de clima de planetas muy inclinados (Ferreira et al., 2014) indican que los polos serían, de media anual, más cálidos que el ecuador; los detalles concretos son simplificación.",
+ "fuentes": [
+  "NASA Science, 'Uranus: Facts'",
+  "Ferreira, D. et al. (2014), 'Climate at high-obliquity', Icarus 243",
+  "NASA Earth Observatory, 'Milankovitch (Orbital) Cycles'"
+ ],
+ "claves": [
+  "Urano",
+  "tumbada",
+  "Polo Norte",
+  "verano",
+  "noche",
+  "ecuador"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra girara tumbada de lado, como el planeta Urano?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "😴"
+   ],
+   "rotulo": "¿Tumbada?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Urano rueda por el espacio con el eje casi horizontal. Quizá por un choque gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪐",
+    "💥"
+   ],
+   "rotulo": "El planeta rodante",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Allí cada polo tiene cuarenta y dos años seguidos de sol, y luego cuarenta y dos de noche.",
+   "tipo": "numero",
+   "valor": "42",
+   "unidad": "años de día",
+   "emojis": [
+    "☀️"
+   ],
+   "rotulo": "En Urano",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Ahora tumbamos la Tierra. En junio, el Polo Norte apunta directo al Sol.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧭",
+    "☀️"
+   ],
+   "rotulo": "Polo al Sol",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Resultado: en medio mundo, meses de día. El sol no se pone ni a medianoche.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🕛"
+   ],
+   "rotulo": "Día sin fin",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y el Polo Norte, el sitio más frío, tendría veranos más calurosos que el trópico.",
+   "tipo": "versus",
+   "emojis": [
+    "🧊",
+    "🔥"
+   ],
+   "rotulos": [
+    "Polo hoy",
+    "Polo tumbado"
+   ],
+   "rotulo": "Verano polar"
+  },
+  {
+   "texto": "Los osos polares, según los modelos de clima, pasarían un calor terrible.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐻‍❄️",
+    "🥵"
+   ],
+   "rotulo": "Oso sudando",
+   "fondo": "nieve",
+   "personajes": [
+    "oso"
+   ]
+  },
+  {
+   "texto": "Seis meses después, todo al revés: meses de noche y frío extremo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🥶"
+   ],
+   "rotulo": "Noche eterna",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Y el ecuador? El sol daría vueltas pegado al horizonte, como un atardecer eterno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌅",
+    "🔄"
+   ],
+   "rotulo": "Atardecer infinito",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "chico"
+   ]
+  },
+  {
+   "texto": "Por suerte, la Tierra solo está inclinada veintitrés grados. Lo justo para tener estaciones suaves.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "😌"
+   ],
+   "sello": "¡UF!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Te gustaría un verano de seis meses sin noche? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
