@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T04:41+00:00",
+ "actualizado": "2026-12-06T07:52+00:00",
  "videos": [
   {
    "id": "015-si-fueras-del-tamano-de-una-hormiga",
@@ -7,11 +7,11 @@
    "titulo": "¿Qué pasaría si fueras del tamaño de una hormiga? 🐜 #shorts",
    "paleta": "ciencia",
    "publicado": "2026-12-05T18:00:14Z",
-   "horas": 10.7,
-   "visitas": 1247,
+   "horas": 13.9,
+   "visitas": 1292,
    "likes": 16,
    "comentarios": 0,
-   "visitas_por_hora": 116.61
+   "visitas_por_hora": 93.18
   },
   {
    "id": "014-si-la-tierra-tuviera-anillos",
@@ -19,11 +19,11 @@
    "titulo": "¿Qué pasaría si la Tierra tuviera anillos como Saturno? 🪐 #shorts",
    "paleta": "espacio",
    "publicado": "2026-12-04T18:00:00Z",
-   "horas": 34.7,
-   "visitas": 1373,
-   "likes": 19,
+   "horas": 37.9,
+   "visitas": 1401,
+   "likes": 20,
    "comentarios": 1,
-   "visitas_por_hora": 39.57
+   "visitas_por_hora": 37.0
   },
   {
    "id": "013-si-te-tragaras-un-chicle",
@@ -31,11 +31,11 @@
    "titulo": "¿Qué pasaría si te tragaras un chicle? 🍬 #shorts",
    "paleta": "cuerpo",
    "publicado": "2026-12-03T18:00:13Z",
-   "horas": 58.7,
-   "visitas": 1287,
+   "horas": 61.9,
+   "visitas": 1289,
    "likes": 14,
    "comentarios": 1,
-   "visitas_por_hora": 21.93
+   "visitas_por_hora": 20.84
   },
   {
    "id": "012-si-vivieras-en-marte",
@@ -43,11 +43,11 @@
    "titulo": "¿Qué pasaría si vivieras en Marte? 🔴 #shorts",
    "paleta": "espacio",
    "publicado": "2026-12-02T18:00:09Z",
-   "horas": 82.7,
-   "visitas": 1368,
+   "horas": 85.9,
+   "visitas": 1369,
    "likes": 31,
    "comentarios": 0,
-   "visitas_por_hora": 16.54
+   "visitas_por_hora": 15.94
   },
   {
    "id": "009-si-los-humanos-desaparecieran",
@@ -55,11 +55,11 @@
    "titulo": "¿Qué pasaría si los humanos desapareciéramos? 🏙️ #shorts",
    "paleta": "animales",
    "publicado": "2026-11-29T18:00:04Z",
-   "horas": 154.7,
+   "horas": 157.9,
    "visitas": 2002,
    "likes": 26,
    "comentarios": 1,
-   "visitas_por_hora": 12.94
+   "visitas_por_hora": 12.68
   },
   {
    "id": "007-si-desaparecieran-los-mosquitos",
@@ -67,11 +67,11 @@
    "titulo": "¿Qué pasaría si desaparecieran todos los mosquitos? 🦟 #shorts",
    "paleta": "animales",
    "publicado": "2026-11-27T18:00:23Z",
-   "horas": 202.7,
-   "visitas": 2547,
+   "horas": 205.9,
+   "visitas": 2548,
    "likes": 25,
    "comentarios": 0,
-   "visitas_por_hora": 12.57
+   "visitas_por_hora": 12.38
   },
   {
    "id": "011-si-cavaras-el-agujero-mas-profundo",
@@ -79,11 +79,11 @@
    "titulo": "¿Hasta dónde llegarías cavando un agujero? ⛏️ #shorts",
    "paleta": "ciencia",
    "publicado": "2026-12-01T18:00:05Z",
-   "horas": 106.7,
+   "horas": 109.9,
    "visitas": 1306,
    "likes": 22,
    "comentarios": 0,
-   "visitas_por_hora": 12.24
+   "visitas_por_hora": 11.89
   },
   {
    "id": "003-si-dejaras-de-dormir",
@@ -91,23 +91,11 @@
    "titulo": "¿Qué pasaría si dejaras de dormir? 😴 #shorts",
    "paleta": "cuerpo",
    "publicado": "2026-11-26T08:00:37Z",
-   "horas": 236.7,
+   "horas": 239.9,
    "visitas": 2252,
    "likes": 48,
    "comentarios": 0,
-   "visitas_por_hora": 9.51
-  },
-  {
-   "id": "010-moneda-desde-un-rascacielos",
-   "youtube_id": "OezAJQxtETw",
-   "titulo": "¿Y si tiraras una moneda desde un rascacielos? 🪙 #shorts",
-   "paleta": "ciencia",
-   "publicado": "2026-11-30T18:00:38Z",
-   "horas": 130.7,
-   "visitas": 1199,
-   "likes": 14,
-   "comentarios": 0,
-   "visitas_por_hora": 9.17
+   "visitas_por_hora": 9.39
   },
   {
    "id": "005-si-la-tierra-dejara-de-girar",
@@ -115,11 +103,23 @@
    "titulo": "¿Qué pasaría si la Tierra dejara de girar? 🌍 #shorts",
    "paleta": "espacio",
    "publicado": "2026-11-26T14:00:28Z",
-   "horas": 230.7,
+   "horas": 233.9,
    "visitas": 2113,
    "likes": 32,
    "comentarios": 1,
-   "visitas_por_hora": 9.16
+   "visitas_por_hora": 9.04
+  },
+  {
+   "id": "010-moneda-desde-un-rascacielos",
+   "youtube_id": "OezAJQxtETw",
+   "titulo": "¿Y si tiraras una moneda desde un rascacielos? 🪙 #shorts",
+   "paleta": "ciencia",
+   "publicado": "2026-11-30T18:00:38Z",
+   "horas": 133.9,
+   "visitas": 1199,
+   "likes": 14,
+   "comentarios": 0,
+   "visitas_por_hora": 8.96
   },
   {
    "id": "001-todos-saltan-a-la-vez",
@@ -127,11 +127,11 @@
    "titulo": "¿Qué pasaría si todo el mundo saltara a la vez? 🌍 #shorts",
    "paleta": "espacio",
    "publicado": "2026-11-25T17:02:24Z",
-   "horas": 251.7,
+   "horas": 254.8,
    "visitas": 2192,
    "likes": 22,
    "comentarios": 1,
-   "visitas_por_hora": 8.71
+   "visitas_por_hora": 8.6
   },
   {
    "id": "002-si-la-luna-desapareciera",
@@ -139,11 +139,11 @@
    "titulo": "¿Qué pasaría si la Luna desapareciera? 🌙 #shorts",
    "paleta": "espacio",
    "publicado": "2026-11-25T23:00:24Z",
-   "horas": 245.7,
+   "horas": 248.9,
    "visitas": 1873,
    "likes": 20,
    "comentarios": 0,
-   "visitas_por_hora": 7.62
+   "visitas_por_hora": 7.53
   },
   {
    "id": "008-si-cayeras-en-un-agujero-negro",
@@ -151,11 +151,11 @@
    "titulo": "¿Qué pasaría si cayeras en un agujero negro? 🕳️ #shorts",
    "paleta": "espacio",
    "publicado": "2026-11-28T18:00:33Z",
-   "horas": 178.7,
+   "horas": 181.9,
    "visitas": 1237,
    "likes": 9,
    "comentarios": 0,
-   "visitas_por_hora": 6.92
+   "visitas_por_hora": 6.8
   },
   {
    "id": "004-agujero-que-atraviesa-la-tierra",
@@ -163,11 +163,11 @@
    "titulo": "¿Y si saltaras por un agujero que atraviesa la Tierra? 🕳️ #shorts",
    "paleta": "ciencia",
    "publicado": "2026-11-26T11:00:38Z",
-   "horas": 233.7,
+   "horas": 236.9,
    "visitas": 1531,
    "likes": 28,
    "comentarios": 2,
-   "visitas_por_hora": 6.55
+   "visitas_por_hora": 6.46
   },
   {
    "id": "006-si-el-sol-se-apagara",
@@ -175,11 +175,11 @@
    "titulo": "¿Qué pasaría si el Sol se apagara? ☀️ #shorts",
    "paleta": "espacio",
    "publicado": "2026-11-26T17:00:25Z",
-   "horas": 227.7,
+   "horas": 230.9,
    "visitas": 1485,
    "likes": 25,
    "comentarios": 0,
-   "visitas_por_hora": 6.52
+   "visitas_por_hora": 6.43
   },
   {
    "id": "016-si-vivieras-en-venus",
@@ -187,7 +187,7 @@
    "titulo": "¿Qué pasaría si vivieras en Venus? 🔥 #shorts",
    "paleta": "espacio",
    "publicado": "2026-12-05T19:37:03Z",
-   "horas": 9.1,
+   "horas": 12.3,
    "visitas": 0,
    "likes": 0,
    "comentarios": 0,
