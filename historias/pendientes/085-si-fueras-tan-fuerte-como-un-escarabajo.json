@@ -1,0 +1,173 @@
+{
+ "id": "085-si-fueras-tan-fuerte-como-un-escarabajo",
+ "titulo": "¿Qué pasaría si fueras tan fuerte como un escarabajo pelotero? 🪲",
+ "descripcion": "El animal más fuerte del mundo cabe en tu mano. ¿Y si tú tuvieras su fuerza? Spoiler: hay trampa.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#animales",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "escarabajo pelotero",
+  "animal más fuerte",
+  "fuerza",
+  "insectos"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿FUERZA DE ESCARABAJO?",
+  "emojis": [
+   "🪲",
+   "💪"
+  ]
+ },
+ "nota_veracidad": "Knell y Simmons (2010) midieron que un macho de Onthophagus taurus puede arrastrar unas 1.141 veces su peso; la BBC lo comparó con una persona de 70 kg tirando de 80 toneladas, como seis autobuses de dos pisos llenos. Lo de que un escarabajo a tamaño humano perdería esa ventaja es la ley cuadrado-cubo (Haldane, 1926): la fuerza crece con la sección del músculo y el peso con el volumen. Dacke et al. (2013) demostraron que los escarabajos peloteros se orientan con la luz de la Vía Láctea. La comparación con mudanzas es una simplificación divertida.",
+ "fuentes": [
+  "Knell, R. J. y Simmons, L. W. (2010), Proceedings of the Royal Society B 277",
+  "BBC News (2010), 'Dung beetle is world's strongest insect'",
+  "Haldane, J. B. S. (1926), 'On Being the Right Size'",
+  "Dacke, M. et al. (2013), 'Dung beetles use the Milky Way for orientation', Current Biology 23"
+ ],
+ "claves": [
+  "mil ciento cuarenta y una",
+  "ochenta toneladas",
+  "seis autobuses",
+  "Vía Láctea",
+  "caca"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si fueras tan fuerte como un escarabajo pelotero?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🪲",
+    "💪"
+   ]
+  },
+  {
+   "texto": "Este bichito puede arrastrar mil ciento cuarenta y una veces su propio peso. Es el récord del mundo animal.",
+   "tipo": "numero",
+   "valor": "1.141",
+   "unidad": "veces su peso",
+   "emojis": [
+    "🪲"
+   ],
+   "rotulo": "Récord animal",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Si tú pesas setenta kilos, podrías tirar de unas ochenta toneladas.",
+   "tipo": "numero",
+   "valor": "80",
+   "unidad": "toneladas",
+   "emojis": [
+    "🏋️"
+   ],
+   "rotulo": "Tu nueva fuerza",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso son seis autobuses de dos pisos llenos de gente. Con una cuerda. Tú solo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚌",
+    "🚌",
+    "🪢"
+   ],
+   "rotulo": "Seis autobuses",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico",
+    "gente"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Las mudanzas serían facilísimas: el sofá, la nevera y el piano, todo de un tirón.",
+   "tipo": "sello",
+   "emojis": [
+    "🛋️",
+    "🎹"
+   ],
+   "sello": "¡SIN AYUDA!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí, ellos usan esa fuerza para algo menos glamuroso: empujar bolas de caca.",
+   "tipo": "emoji",
+   "emojis": [
+    "💩",
+    "🪲"
+   ],
+   "rotulo": "Su trabajo",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Pero hay trampa: si un escarabajo creciera hasta tu tamaño, perdería casi toda esa fuerza.",
+   "tipo": "sello",
+   "emojis": [
+    "🪲",
+    "📏"
+   ],
+   "sello": "¡TRAMPA!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La fuerza depende del grosor del músculo, pero el peso crece mucho más rápido. Por eso los pequeños parecen superhéroes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐜",
+    "🦸"
+   ],
+   "rotulo": "Ser pequeño mola",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y lo más increíble: de noche, estos escarabajos se orientan mirando la Vía Láctea.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "🪲"
+   ],
+   "rotulo": "GPS de estrellas",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Tendrías fuerza de gigante... y una brújula hecha de estrellas. No está nada mal.",
+   "tipo": "emoji",
+   "emojis": [
+    "✨",
+    "💪"
+   ],
+   "rotulo": "Superpoderes",
+   "fondo": "campo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "¿Qué moverías tú primero? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

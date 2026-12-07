@@ -1,0 +1,179 @@
+{
+ "id": "088-si-leyeras-a-oscuras-todas-las-noches",
+ "titulo": "¿Qué pasaría si leyeras a oscuras todas las noches? 📖",
+ "descripcion": "«No leas con poca luz, que te quedas ciego». ¿Verdad o mito? Esto es lo que pasa de verdad en tus ojos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#mitos",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "leer a oscuras",
+  "vista",
+  "mitos",
+  "miopía"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿LEER A OSCURAS?",
+  "emojis": [
+   "📖",
+   "👀"
+  ]
+ },
+ "nota_veracidad": "Vreeman y Carroll (2007, BMJ) revisaron este mito: leer con poca luz cansa la vista pero no hay pruebas de daño permanente. Con poca luz la pupila se dilata. Bentivoglio et al. (1997) midieron unos 17 parpadeos por minuto en reposo y unos 4-5 al leer; parpadear menos reseca los ojos. Que pasar poco tiempo al aire libre se asocia con más miopía infantil lo apoyan Rose et al. (2008) y el ensayo de He et al. (2015, JAMA); el mecanismo exacto (luz, mirar lejos) aún se estudia. Si hay molestias persistentes, lo indicado es ir al oftalmólogo.",
+ "fuentes": [
+  "Vreeman, R. C. y Carroll, A. E. (2007), 'Medical myths', BMJ 335",
+  "Bentivoglio, A. R. et al. (1997), 'Analysis of blink rate patterns in normal subjects', Movement Disorders 12",
+  "Rose, K. A. et al. (2008), Ophthalmology 115",
+  "He, M. et al. (2015), JAMA 314"
+ ],
+ "claves": [
+  "mito",
+  "pupila",
+  "diecisiete",
+  "cinco",
+  "aire libre"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si leyeras a oscuras todas las noches? ¿Te quedarías ciego?",
+   "tipo": "pregunta",
+   "emojis": [
+    "📖",
+    "🔦"
+   ]
+  },
+  {
+   "texto": "Seguro que alguien te lo ha dicho: no leas con poca luz, que te vas a estropear la vista.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "☝️"
+   ],
+   "rotulo": "El consejo de siempre",
+   "fondo": "casa",
+   "personajes": [
+    "anciano",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pues unos médicos revisaron las pruebas... y es un mito.",
+   "tipo": "sello",
+   "emojis": [
+    "👀"
+   ],
+   "sello": "¡MITO!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Con poca luz, tu pupila se abre de par en par, como la de un gato, para atrapar más luz.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐱",
+    "👁️"
+   ],
+   "rotulo": "Pupila XXL",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Y parpadeas menos. Normalmente parpadeas unas diecisiete veces por minuto.",
+   "tipo": "numero",
+   "valor": "17",
+   "unidad": "parpadeos por minuto",
+   "emojis": [
+    "😌"
+   ],
+   "rotulo": "En reposo",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Leyendo, puedes bajar a unas cinco. Tus ojos se quedan sin su limpiaparabrisas.",
+   "tipo": "numero",
+   "valor": "5",
+   "unidad": "parpadeos por minuto",
+   "emojis": [
+    "📖"
+   ],
+   "rotulo": "Leyendo",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Por eso, al rato, notarías los ojos cansados, secos y quizá algo de dolor de cabeza.",
+   "tipo": "lista",
+   "items": [
+    [
+     "😵",
+     "Ojos cansados"
+    ],
+    [
+     "💧",
+     "Ojos secos"
+    ],
+    [
+     "🤕",
+     "Dolor de cabeza"
+    ]
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Pero se pasa descansando. Según los estudios, no deja daño permanente.",
+   "tipo": "sello",
+   "emojis": [
+    "😴"
+   ],
+   "sello": "¡SE PASA!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Lo que sí parece influir en la miopía es otra cosa: pasar poco tiempo al aire libre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "☀️"
+   ],
+   "rotulo": "La pista real",
+   "fondo": "bosque",
+   "personajes": [
+    "nino",
+    "chica"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Así que puedes leer con linterna bajo la manta... pero mañana, sal un rato a jugar fuera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔦",
+    "📚"
+   ],
+   "rotulo": "Plan perfecto",
+   "fondo": "campo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "¿A ti también te lo decían? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

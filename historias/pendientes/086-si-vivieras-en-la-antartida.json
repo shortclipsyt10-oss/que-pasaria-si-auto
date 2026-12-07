@@ -1,0 +1,179 @@
+{
+ "id": "086-si-vivieras-en-la-antartida",
+ "titulo": "¿Qué pasaría si vivieras en la Antártida? 🐧",
+ "descripcion": "El lugar más frío, seco y ventoso del planeta. Con seis meses de noche... y millones de pingüinos de vecinos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#antartida",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Antártida",
+  "polo sur",
+  "pingüinos",
+  "frío"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿VIVIR EN LA ANTÁRTIDA?",
+  "emojis": [
+   "🐧",
+   "🥶"
+  ]
+ },
+ "nota_veracidad": "La temperatura más baja medida en superficie es −89,2 °C en la base Vostok (1983, OMM). El espesor medio del hielo antártico es de unos 1.900 m y, si se fundiera todo, el mar subiría unos 58 m (Bedmap2, Fretwell et al. 2013); es un dato de escala, no algo que vaya a pasar de golpe. El agua hirviendo se convierte en nieve al lanzarla al aire con frío extremo (por debajo de unos −30 °C). En el polo sur geográfico hay unos seis meses de luz y seis de oscuridad. Según COMNAP, en invierno viven en la Antártida alrededor de 1.000 personas y en verano unas 4.000-5.000. Las normas para visitantes (IAATO) piden mantenerse a unos 5 m de los animales.",
+ "fuentes": [
+  "Organización Meteorológica Mundial, archivo de extremos climáticos (Vostok, 1983)",
+  "Fretwell, P. et al. (2013), 'Bedmap2', The Cryosphere 7",
+  "COMNAP, Antarctic Station Catalogue",
+  "IAATO, directrices para visitantes de fauna"
+ ],
+ "claves": [
+  "ochenta y nueve",
+  "nieve",
+  "dos kilómetros",
+  "seis meses",
+  "pingüinos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te fueras a vivir a la Antártida?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🧊"
+   ],
+   "rotulo": "¡Al polo sur!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primero, el frío. Allí se midió la temperatura más baja del mundo: ochenta y nueve grados bajo cero.",
+   "tipo": "numero",
+   "valor": "89",
+   "unidad": "grados bajo cero",
+   "emojis": [
+    "🥶"
+   ],
+   "rotulo": "Récord de frío",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Con ese frío, si lanzas agua hirviendo al aire, cae convertida en nieve.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "❄️"
+   ],
+   "rotulo": "Nieve instantánea",
+   "fondo": "nieve",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Bajo tus pies habría hielo de casi dos kilómetros de grosor.",
+   "tipo": "numero",
+   "valor": "1.900",
+   "unidad": "metros de hielo",
+   "emojis": [
+    "🧊"
+   ],
+   "rotulo": "Suelo helado",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Ese hielo guarda tanta agua que, si se derritiera, el mar subiría unos cincuenta y ocho metros.",
+   "tipo": "numero",
+   "valor": "58",
+   "unidad": "metros de mar",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Un congelador gigante",
+   "fondo": "mar"
+  },
+  {
+   "texto": "En el polo sur, el año tiene un solo día y una sola noche: seis meses de sol y seis de oscuridad.",
+   "tipo": "lista",
+   "items": [
+    [
+     "☀️",
+     "6 meses de día"
+    ],
+    [
+     "🌙",
+     "6 meses de noche"
+    ]
+   ],
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Y aunque parezca raro, es un desierto: casi no nieva. Es el desierto más grande del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "❄️"
+   ],
+   "rotulo": "Desierto helado",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Tendrías pocos vecinos: en invierno, solo unas mil personas, casi todas científicas.",
+   "tipo": "numero",
+   "valor": "1.000",
+   "unidad": "vecinos en invierno",
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "Pueblo científico",
+   "fondo": "nieve",
+   "personajes": [
+    "cientifico",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y millones de pingüinos de vecinos. Eso sí, prohibido acercarse a menos de cinco metros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🐧",
+    "📏"
+   ],
+   "rotulo": "Distancia pingüina",
+   "fondo": "nieve",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El lugar más frío, seco y ventoso del planeta... con pingüinos. No suena tan mal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "❤️"
+   ],
+   "rotulo": "Casa helada",
+   "fondo": "nieve",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Aguantarías un invierno allí? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

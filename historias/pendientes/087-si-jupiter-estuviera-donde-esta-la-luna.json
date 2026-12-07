@@ -1,0 +1,170 @@
+{
+ "id": "087-si-jupiter-estuviera-donde-esta-la-luna",
+ "titulo": "¿Qué pasaría si Júpiter estuviera donde está la Luna? 🪐",
+ "descripcion": "Un planeta gigante ocupando medio cielo. El paisaje sería precioso... hasta que te das cuenta de quién manda.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#jupiter",
+  "#astronomia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Júpiter",
+  "Luna",
+  "planetas",
+  "astronomía"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿JÚPITER EN EL CIELO?",
+  "emojis": [
+   "🪐",
+   "🌙"
+  ]
+ },
+ "nota_veracidad": "Es un experimento mental. Datos de NASA: en Júpiter cabrían unas 1.300 Tierras, tiene 318 veces la masa terrestre y la Gran Mancha Roja (unos 16.000 km) es más ancha que la Tierra. Cálculos propios: a 384.400 km, Júpiter (radio 69.911 km) se vería unos 20° de ancho, unas 40 veces la Luna llena; por su mayor tamaño y albedo brillaría miles de veces más que la Luna llena (estimación aproximada). Con esa masa, la Tierra pasaría a orbitar Júpiter, con una vuelta de unas 37 horas, cerca de la órbita de Ío (421.700 km), y las mareas serían del orden de decenas de miles de veces más fuertes. La distancia real Tierra-Júpiter va de unos 590 a 970 millones de km.",
+ "fuentes": [
+  "NASA Science, 'Jupiter: Facts'",
+  "NASA/JPL, Juno y Hubble, mediciones de la Gran Mancha Roja (2017-2018)",
+  "NASA, 'Io: Facts'"
+ ],
+ "claves": [
+  "mil trescientas",
+  "cuarenta veces",
+  "Gran Mancha Roja",
+  "su luna",
+  "treinta y siete horas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si Júpiter estuviera justo donde está la Luna?",
+   "tipo": "emoji",
+   "emojis": [
+    "🪐",
+    "🌙"
+   ],
+   "rotulo": "¡Cambio de vecino!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Júpiter es enorme: dentro cabrían unas mil trescientas Tierras.",
+   "tipo": "numero",
+   "valor": "1.300",
+   "unidad": "Tierras dentro",
+   "emojis": [
+    "🪐"
+   ],
+   "rotulo": "Gigante",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Se vería unas cuarenta veces más ancho que la Luna llena. ¡Medio cielo!",
+   "tipo": "numero",
+   "valor": "40",
+   "unidad": "lunas de ancho",
+   "emojis": [
+    "🪐"
+   ],
+   "rotulo": "Medio cielo",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Verías a simple vista sus rayas de colores y la Gran Mancha Roja, una tormenta más grande que la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌪️",
+    "🔴"
+   ],
+   "rotulo": "Tormenta gigante",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y brillaría tanto que, según un cálculo aproximado, podrías leer un libro de noche en la calle.",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "✨"
+   ],
+   "rotulo": "Farola gigante",
+   "fondo": "noche",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero hay un problema: Júpiter tiene más de trescientas veces la masa de la Tierra.",
+   "tipo": "versus",
+   "emojis": [
+    "🪐",
+    "🌍"
+   ],
+   "rotulos": [
+    "Júpiter",
+    "Tierra"
+   ],
+   "rotulo": "Peso pesado"
+  },
+  {
+   "texto": "Así que no giraría a nuestro alrededor. ¡Seríamos nosotros su nueva luna!",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "🔄"
+   ],
+   "sello": "¡SOMOS LUNA!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Daríamos una vuelta a Júpiter cada treinta y siete horas, casi tan cerca como su luna Ío.",
+   "tipo": "numero",
+   "valor": "37",
+   "unidad": "horas por vuelta",
+   "emojis": [
+    "🔄"
+   ],
+   "rotulo": "Vecinos de Ío",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y las mareas serían miles de veces más fuertes. Ir a la playa... mejor otro día.",
+   "tipo": "sello",
+   "emojis": [
+    "🌊",
+    "🏖️"
+   ],
+   "sello": "¡MAREÓN!",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Menos mal que está lejísimos: a unos seiscientos millones de kilómetros como mínimo.",
+   "tipo": "emoji",
+   "emojis": [
+    "✨",
+    "🔭"
+   ],
+   "rotulo": "Mejor de lejos",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Qué planeta pondrías tú en el cielo? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

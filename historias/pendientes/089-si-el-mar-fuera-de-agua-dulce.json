@@ -1,0 +1,170 @@
+{
+ "id": "089-si-el-mar-fuera-de-agua-dulce",
+ "titulo": "¿Qué pasaría si el mar fuera de agua dulce? 🌊",
+ "descripcion": "Quitamos toda la sal del océano. ¿Flotarías igual? ¿Y los peces? ¿Y el clima? Más cambios de los que crees.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#oceano",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "mar",
+  "agua dulce",
+  "sal",
+  "océano"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿MAR SIN SAL?",
+  "emojis": [
+   "🌊",
+   "🧂"
+  ]
+ },
+ "nota_veracidad": "La salinidad media del océano es de unos 35 g por litro y, según NOAA, si se extendiera toda la sal del mar sobre la tierra firme formaría una capa de más de 166 m. El agua de mar es un 2,5 % más densa, así que en agua dulce se flota algo peor y un barco grande se hunde unos centímetros más (orden de 20-25 cm para un calado de 10 m, cálculo propio). El agua de mar se congela hacia −1,9 °C. Muchos peces marinos no toleran el agua dulce. Las corrientes profundas (circulación termohalina) dependen de la temperatura y la sal, así que el clima cambiaría, pero cómo exactamente es especulación. Según USGS, el océano tiene alrededor del 96,5 % del agua de la Tierra.",
+ "fuentes": [
+  "NOAA, 'Why is the ocean salty?'",
+  "USGS, 'Where is Earth's Water?'",
+  "NOAA, 'Thermohaline circulation'"
+ ],
+ "claves": [
+  "treinta y cinco gramos",
+  "ciento sesenta y seis",
+  "congelaría",
+  "peces de río",
+  "noventa y siete"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si de repente el mar fuera de agua dulce?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🚰"
+   ],
+   "rotulo": "¡Adiós, sal!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Cada litro de mar lleva unos treinta y cinco gramos de sal.",
+   "tipo": "numero",
+   "valor": "35",
+   "unidad": "gramos por litro",
+   "emojis": [
+    "🧂"
+   ],
+   "rotulo": "Mar salado",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Si extendiéramos toda esa sal sobre los continentes, formaría una capa de ciento sesenta y seis metros.",
+   "tipo": "numero",
+   "valor": "166",
+   "unidad": "metros de sal",
+   "emojis": [
+    "🧂"
+   ],
+   "rotulo": "Un edificio de sal",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Primer efecto: al bañarte flotarías un poco peor. Flotar boca arriba costaría más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏊",
+    "😅"
+   ],
+   "rotulo": "Flotas menos",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Los barcos grandes se hundirían unos centímetros más en el agua.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "📏"
+   ],
+   "rotulo": "Más hundidos",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "En invierno, el mar se congelaría antes: el agua salada aguanta hasta casi dos grados bajo cero.",
+   "tipo": "sello",
+   "emojis": [
+    "⛸️",
+    "🧊"
+   ],
+   "sello": "¡A PATINAR!",
+   "fondo": "mar",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Muchos peces de mar lo pasarían fatal: su cuerpo está hecho para el agua salada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐠",
+    "😵"
+   ],
+   "rotulo": "¡Socorro, sin sal!",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "En cambio, los peces de río estarían de fiesta: ¡un océano entero para ellos!",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🎉"
+   ],
+   "rotulo": "Fiesta de río",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Y las corrientes, que dependen en parte de la sal, probablemente cambiarían el clima de muchos países.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌀",
+    "🌡️"
+   ],
+   "rotulo": "Clima revuelto",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "El mar guarda casi el noventa y siete por ciento del agua del planeta. ¡Agua para beber infinita!",
+   "tipo": "numero",
+   "valor": "97",
+   "unidad": "% del agua",
+   "emojis": [
+    "🚰"
+   ],
+   "rotulo": "Barra libre",
+   "fondo": "playa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Te gustaría un mar sin sal? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
