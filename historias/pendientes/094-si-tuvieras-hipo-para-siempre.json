@@ -1,0 +1,180 @@
+{
+ "id": "094-si-tuvieras-hipo-para-siempre",
+ "titulo": "¿Qué pasaría si tuvieras hipo para siempre? 😵",
+ "descripcion": "Un hombre tuvo hipo durante sesenta y ocho años. ¿Qué es el hipo, por qué existe y funcionan los sustos?",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hipo",
+  "diafragma",
+  "cuerpo humano",
+  "récord"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿HIPO PARA SIEMPRE?",
+  "emojis": [
+   "😵",
+   "🫁"
+  ]
+ },
+ "nota_veracidad": "El hipo es una contracción involuntaria del diafragma seguida, unos 35 milisegundos después, del cierre de la glotis, que produce el sonido 'hic'. Según Guinness World Records, Charles Osborne (EE. UU., 1894-1991) tuvo hipo de 1922 a 1990, unos 68 años, con una cifra estimada de 430 millones de hipos, y llevó una vida casi normal. Los fetos tienen hipo en el útero desde etapas tempranas del embarazo. La idea de que el hipo es un resto de antepasados que respiraban por branquias es una hipótesis (Straus et al., 2003), no algo demostrado. Los remedios caseros como el susto tienen poca evidencia; aguantar la respiración puede ayudar porque sube el CO2. El hipo que dura más de dos días conviene consultarlo con un médico.",
+ "fuentes": [
+  "Guinness World Records, 'Longest attack of hiccups'",
+  "Straus, C. et al. (2003), BioEssays 25(2)",
+  "Kahrilas, P. J. y Shi, G. (1997), Gut 41(5)"
+ ],
+ "claves": [
+  "diafragma",
+  "sesenta y ocho años",
+  "cuatrocientos treinta millones",
+  "antes de nacer",
+  "renacuajos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tuvieras hipo para siempre?",
+   "tipo": "pregunta",
+   "emojis": [
+    "😵",
+    "🫁"
+   ]
+  },
+  {
+   "texto": "Empieza en la cena. Hic. Te ríes. Hic. Pasa una hora. Hic... Y ya no para nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍝",
+    "😅"
+   ],
+   "rotulo": "Hic... hic...",
+   "fondo": "casa",
+   "personajes": [
+    "chico",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cada hipo es un tirón del diafragma, el músculo de respirar. Y tu garganta se cierra de golpe: ¡hic!",
+   "tipo": "emoji",
+   "emojis": [
+    "🫁",
+    "🚪"
+   ],
+   "rotulo": "Tirón y portazo",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Por supuesto, tu familia probaría lo de siempre.",
+   "tipo": "lista",
+   "items": [
+    [
+     "👻",
+     "Sustos"
+    ],
+    [
+     "🥛",
+     "Agua al revés"
+    ],
+    [
+     "😤",
+     "Aguantar el aire"
+    ]
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Los sustos casi nunca funcionan. Aguantar la respiración a veces ayuda un poco.",
+   "tipo": "sello",
+   "emojis": [
+    "👻"
+   ],
+   "sello": "¡FALLÓ!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero ojo, que esto pasó de verdad: un granjero estadounidense tuvo hipo durante sesenta y ocho años.",
+   "tipo": "numero",
+   "valor": "68",
+   "unidad": "años con hipo",
+   "emojis": [
+    "🏆"
+   ],
+   "rotulo": "Récord Guinness",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En total, unos cuatrocientos treinta millones de hipos. Y aun así se casó y tuvo ocho hijos.",
+   "tipo": "numero",
+   "valor": "430.000.000",
+   "unidad": "hipos",
+   "emojis": [
+    "😵"
+   ],
+   "rotulo": "Vida casi normal",
+   "fondo": "pueblo",
+   "personajes": [
+    "granjero",
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Lo más curioso: ya tenías hipo antes de nacer, dentro de la barriga de tu madre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤰",
+    "😮"
+   ],
+   "rotulo": "Hipo de bebé",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Algunos científicos creen que es un recuerdo de nuestros antepasados que respiraban como los renacuajos.",
+   "tipo": "duda",
+   "emojis": [
+    "🐸",
+    "🫧"
+   ],
+   "sello": "¿HERENCIA?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Eso sí: si un hipo te dura más de dos días, toca ir al médico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩺",
+    "✅"
+   ],
+   "rotulo": "Consejo",
+   "fondo": "casa",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Cuál es tu truco contra el hipo? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

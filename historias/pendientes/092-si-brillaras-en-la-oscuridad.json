@@ -1,0 +1,175 @@
+{
+ "id": "092-si-brillaras-en-la-oscuridad",
+ "titulo": "¿Qué pasaría si brillaras en la oscuridad como una luciérnaga? ✨",
+ "descripcion": "Ni linterna ni lamparita: tú eres la luz. Y lo más raro es que ya brillas un poquito... aunque no lo veas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#cuerpohumano",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "bioluminiscencia",
+  "luciérnaga",
+  "brillar",
+  "cuerpo humano"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI BRILLARAS?",
+  "emojis": [
+   "✨",
+   "🪲"
+  ]
+ },
+ "nota_veracidad": "Brillar como una luciérnaga es imaginario. Las luciérnagas producen luz con la reacción de la luciferina y la luciferasa, con un rendimiento cuántico de alrededor del 40 % según Ando et al. (2008) y casi sin calor ('luz fría'); una bombilla incandescente convierte en luz visible solo alrededor del 5-10 % de la energía. Martini y Haddock (2017) vieron que el 76 % de los animales observados en el océano profundo de Monterrey producen luz. Kobayashi et al. (2009) fotografiaron con cámaras ultrasensibles la emisión ultradébil del cuerpo humano, unas 1.000 veces más débil de lo que el ojo percibe, más intensa en la cara y con un ritmo diario (máximo hacia la tarde).",
+ "fuentes": [
+  "Kobayashi, M. et al. (2009), PLoS ONE 4(7): e6256",
+  "Ando, Y. et al. (2008), Nature Photonics 2",
+  "Martini, S. y Haddock, S. (2017), Scientific Reports 7: 45750"
+ ],
+ "claves": [
+  "luz fría",
+  "setenta y seis",
+  "mil veces",
+  "la cara",
+  "ya brillas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si brillaras en la oscuridad como una luciérnaga?",
+   "tipo": "pregunta",
+   "emojis": [
+    "✨",
+    "🪲"
+   ]
+  },
+  {
+   "texto": "Apagas la luz de tu cuarto y... ¡sorpresa! Tu piel se ilumina como una lamparita.",
+   "tipo": "emoji",
+   "emojis": [
+    "✨",
+    "😲"
+   ],
+   "rotulo": "¡Modo linterna!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y no te quemarías: la luz de las luciérnagas es luz fría, casi sin calor.",
+   "tipo": "versus",
+   "emojis": [
+    "🪲",
+    "💡"
+   ],
+   "rotulos": [
+    "Luciérnaga",
+    "Bombilla"
+   ],
+   "rotulo": "Luz fría"
+  },
+  {
+   "texto": "Una bombilla antigua gasta casi toda su energía en calentar. Tú serías mucho más eficiente.",
+   "tipo": "sello",
+   "emojis": [
+    "💡",
+    "🔥"
+   ],
+   "sello": "¡QUÉ CALOR!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Leer de noche sin pilas. Ir al baño de madrugada sin tropezar.",
+   "tipo": "lista",
+   "items": [
+    [
+     "📖",
+     "Leer"
+    ],
+    [
+     "🚽",
+     "Ir al baño"
+    ],
+    [
+     "🗺️",
+     "Sin perderte"
+    ]
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Lo malo: jugar al escondite sería imposible. ¡Te encontrarían a la primera!",
+   "tipo": "sello",
+   "emojis": [
+    "🙈",
+    "✨"
+   ],
+   "sello": "¡TE VI!",
+   "fondo": "bosque",
+   "personajes": [
+    "nino",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y muchos insectos, que van directos a la luz, vendrían a la fiesta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦟",
+    "🦋"
+   ],
+   "rotulo": "Fiesta de bichos",
+   "fondo": "bosque",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En el fondo del mar no llamarías la atención: allí, unas tres de cada cuatro criaturas brillan.",
+   "tipo": "numero",
+   "valor": "76",
+   "unidad": "% brillan",
+   "emojis": [
+    "🦑"
+   ],
+   "rotulo": "Mar de luces",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Pero aquí viene lo increíble: tú ya brillas. De verdad.",
+   "tipo": "sello",
+   "emojis": [
+    "🫵",
+    "✨"
+   ],
+   "sello": "¡EN SERIO!",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "Unas cámaras japonesas captaron la luz del cuerpo humano: brilla más la cara, pero es mil veces más débil de lo que ve el ojo.",
+   "tipo": "numero",
+   "valor": "1.000",
+   "unidad": "veces muy débil",
+   "emojis": [
+    "📸"
+   ],
+   "rotulo": "Brillo secreto",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿De qué color te gustaría brillar? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

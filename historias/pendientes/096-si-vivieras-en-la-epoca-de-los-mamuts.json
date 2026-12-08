@@ -1,0 +1,179 @@
+{
+ "id": "096-si-vivieras-en-la-epoca-de-los-mamuts",
+ "titulo": "¿Qué pasaría si vivieras en la época de los mamuts? 🦣",
+ "descripcion": "Frío, pelo por todas partes y animales de seis toneladas. Y un dato que no te vas a creer sobre las pirámides.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#animales",
+  "#mamuts",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "mamut",
+  "edad de hielo",
+  "prehistoria",
+  "pirámides"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿VIVIR CON MAMUTS?",
+  "emojis": [
+   "🦣",
+   "❄️"
+  ]
+ },
+ "nota_veracidad": "En el último máximo glacial, hace unos 20.000 años, el nivel del mar estaba unos 120 m más bajo y Siberia y Alaska estaban unidas por Beringia (NOAA). Un mamut lanudo adulto medía unos 3 m de altura en los hombros y pesaba unas 6 toneladas; sus colmillos podían superar los 4 m (Museo de Historia Natural de Londres). La cifra de comida diaria (unos 180 kg) es una estimación por comparación con elefantes actuales. La última población conocida vivió en la isla de Wrangel hasta hace unos 4.000 años (Vartanyan et al., 1993; Dehasque et al., 2024), cuando la Gran Pirámide de Guiza (hacia el 2560 a. C.) ya tenía siglos.",
+ "fuentes": [
+  "Vartanyan, S. et al. (1993), Nature 362",
+  "Dehasque, M. et al. (2024), Cell 187",
+  "Natural History Museum (Londres), 'Woolly mammoth'",
+  "NOAA, 'Last Glacial Maximum' / Beringia"
+ ],
+ "claves": [
+  "veinte mil",
+  "seis toneladas",
+  "ciento veinte metros",
+  "andando",
+  "pirámides"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si vivieras en la época de los mamuts?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦣",
+    "❄️"
+   ]
+  },
+  {
+   "texto": "Viajas veinte mil años atrás. ¡Qué frío! Media Europa está cubierta de hielo.",
+   "tipo": "fecha",
+   "anio": "18.000 a. C.",
+   "emojis": [
+    "❄️"
+   ],
+   "rotulo": "Edad de hielo",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y entonces aparece él: tres metros de alto y unas seis toneladas de pelo.",
+   "tipo": "numero",
+   "valor": "6",
+   "unidad": "toneladas",
+   "emojis": [
+    "🦣"
+   ],
+   "rotulo": "Mamut lanudo",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Sus colmillos podían medir más de cuatro metros. Más largos que un coche.",
+   "tipo": "versus",
+   "emojis": [
+    "🦣",
+    "🚗"
+   ],
+   "rotulos": [
+    "Colmillo",
+    "Coche"
+   ],
+   "rotulo": "¡Gana el mamut!"
+  },
+  {
+   "texto": "Y comería sin parar: se calcula que unos ciento ochenta kilos de plantas al día.",
+   "tipo": "numero",
+   "valor": "180",
+   "unidad": "kilos al día",
+   "emojis": [
+    "🌿"
+   ],
+   "rotulo": "Ensalada gigante",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Tu ropa sería de pieles, tu casa quizá una cabaña hecha con huesos de mamut.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🧥",
+     "Pieles"
+    ],
+    [
+     "🦴",
+     "Casa de huesos"
+    ],
+    [
+     "🔥",
+     "Hoguera"
+    ]
+   ],
+   "fondo": "nieve"
+  },
+  {
+   "texto": "El mar estaba unos ciento veinte metros más bajo. ¡Podrías ir andando de Siberia a Alaska!",
+   "tipo": "numero",
+   "valor": "120",
+   "unidad": "metros más bajo",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Puente de tierra",
+   "fondo": "playa",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y no estarías solo: había rinocerontes lanudos, leones de las cavernas y osos gigantes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦏",
+    "🦁"
+   ],
+   "rotulo": "Vecinos peludos",
+   "fondo": "campo",
+   "personajes": [
+    "oso"
+   ]
+  },
+  {
+   "texto": "Y el dato más loco: los últimos mamuts vivieron en una isla helada hasta hace unos cuatro mil años.",
+   "tipo": "fecha",
+   "anio": "2000 a. C.",
+   "emojis": [
+    "🦣"
+   ],
+   "rotulo": "Los últimos",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Para entonces, la Gran Pirámide de Egipto ya llevaba siglos construida. ¡Mamuts y pirámides a la vez!",
+   "tipo": "sello",
+   "emojis": [
+    "🦣",
+    "🔺"
+   ],
+   "sello": "¡A LA VEZ!",
+   "fondo": "egipto",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Te llevarías bien con un mamut? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

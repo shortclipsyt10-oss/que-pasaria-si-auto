@@ -1,0 +1,173 @@
+{
+ "id": "095-si-gritaras-en-el-espacio",
+ "titulo": "¿Y si gritaras con todas tus fuerzas en el espacio? 🗣️",
+ "descripcion": "Nadie te oiría... o casi nadie. Hay un truco con los cascos, y un agujero negro que 'canta'.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#espacio",
+  "#sonido",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sonido",
+  "espacio",
+  "vacío",
+  "agujero negro"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿GRITAR EN EL ESPACIO?",
+  "emojis": [
+   "🗣️",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "El sonido es una vibración que necesita un medio: en el aire viaja a unos 343 m/s y en el agua a unos 1.500 m/s; en el vacío casi perfecto del espacio no se transmite. Los astronautas se comunican por radio. Dentro de un casco te oirías a ti mismo porque hay aire y por conducción ósea. El sonido sí pasa por sólidos, así que al juntar dos cascos podría oírse algo de la voz del otro, apagado (es una simplificación; depende del casco). El cúmulo de Perseo tiene gas que transporta ondas de presión; NASA/Chandra (2022) convirtió esas ondas en sonido audible subiendo su tono 57 y 58 octavas, ya que la nota original está unas 57 octavas por debajo del do central.",
+ "fuentes": [
+  "NASA Chandra X-ray Center (2022), 'New NASA Black Hole Sonifications with a Remix'",
+  "NASA Glenn Research Center, 'Speed of Sound'",
+  "NASA, 'Can you hear sounds in space?' (NASA Space Place)"
+ ],
+ "claves": [
+  "trescientos cuarenta y tres",
+  "vacío",
+  "radio",
+  "cascos",
+  "cincuenta y siete octavas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si gritaras con todas tus fuerzas en el espacio?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🗣️",
+    "🚀"
+   ]
+  },
+  {
+   "texto": "Sales de la nave, coges aire dentro del casco y... ¡AAAAH!",
+   "tipo": "emoji",
+   "emojis": [
+    "🗣️",
+    "💥"
+   ],
+   "rotulo": "¡Con ganas!",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Tu amigo, a un metro, ve tu boca abierta. Pero no oye nada.",
+   "tipo": "sello",
+   "emojis": [
+    "🤷"
+   ],
+   "sello": "¡SILENCIO!",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta",
+    "astronauta"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El sonido es aire que vibra: corre a unos trescientos cuarenta y tres metros por segundo.",
+   "tipo": "numero",
+   "valor": "343",
+   "unidad": "metros por segundo",
+   "emojis": [
+    "🔊"
+   ],
+   "rotulo": "Velocidad del sonido",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero en el espacio no hay aire que empujar: es casi vacío total.",
+   "tipo": "versus",
+   "emojis": [
+    "🌍",
+    "🌌"
+   ],
+   "rotulos": [
+    "Con aire",
+    "Vacío"
+   ],
+   "rotulo": "Sin aire, sin sonido"
+  },
+  {
+   "texto": "Tú sí te oirías: dentro de tu casco hay aire, y tus huesos también llevan la voz.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🚀",
+    "🦴"
+   ],
+   "rotulo": "Solo para ti",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Por eso los astronautas hablan por radio. Las ondas de radio sí cruzan el vacío.",
+   "tipo": "emoji",
+   "emojis": [
+    "📻",
+    "📡"
+   ],
+   "rotulo": "¿Me oyes?",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Truco: si juntas tu casco con el de tu amigo, quizá oiga tu voz, muy apagada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪖",
+    "🤝"
+   ],
+   "rotulo": "Casco con casco",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta",
+    "astronauta"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Sorpresa: alrededor de algunos agujeros negros hay gas, y ahí sí viajan ondas.",
+   "tipo": "duda",
+   "emojis": [
+    "🕳️",
+    "🎵"
+   ],
+   "sello": "¿CANTA?",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "La NASA las convirtió en sonido: una nota cincuenta y siete octavas más grave que un piano.",
+   "tipo": "numero",
+   "valor": "57",
+   "unidad": "octavas más grave",
+   "emojis": [
+    "🎹"
+   ],
+   "rotulo": "La nota más grave",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Qué gritarías tú en el espacio? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

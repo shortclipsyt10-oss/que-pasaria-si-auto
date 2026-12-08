@@ -1,0 +1,176 @@
+{
+ "id": "093-si-vieras-andromeda-en-el-cielo",
+ "titulo": "¿Y si pudieras ver la galaxia Andrómeda entera en el cielo? 🌌",
+ "descripcion": "Existe, está ahí cada noche y es más grande que la Luna llena. Solo que no brilla lo bastante para verla así.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#espacio",
+  "#andromeda",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Andrómeda",
+  "galaxia",
+  "cielo nocturno",
+  "Vía Láctea"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿ANDRÓMEDA GIGANTE?",
+  "emojis": [
+   "🌌",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "La galaxia de Andrómeda (M31) está a unos 2,5 millones de años luz y ocupa en el cielo unos 3 grados, unas seis veces el diámetro de la Luna llena (NASA APOD, 'Moon over Andromeda'); a simple vista, en cielos oscuros, solo se ve su núcleo como una mancha tenue. NASA estima que tiene alrededor de un billón de estrellas. La luz que vemos salió hace unos 2,5 millones de años, cuando aparecían los primeros miembros del género Homo. NASA (2012, Hubble) predijo un choque con la Vía Láctea dentro de unos 4.500 millones de años; un estudio de Sawala et al. (2025) rebaja la probabilidad a cerca del 50 % en los próximos 10.000 millones de años, por eso se dice 'quizá'. En un choque de galaxias las estrellas casi nunca chocan entre sí por las enormes distancias.",
+ "fuentes": [
+  "NASA APOD (2013), 'Moon over Andromeda'",
+  "NASA (2012), 'NASA's Hubble Shows Milky Way is Destined for Head-on Collision'",
+  "Sawala, T. et al. (2025), Nature Astronomy",
+  "NASA Science, 'Andromeda Galaxy (M31)'"
+ ],
+ "claves": [
+  "seis lunas",
+  "un billón",
+  "dos millones y medio",
+  "primeros humanos",
+  "casi nunca chocan"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si pudieras ver la galaxia Andrómeda entera en el cielo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "🔭"
+   ],
+   "rotulo": "Vecina gigante",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Andrómeda es nuestra galaxia vecina. Está ahí cada noche, pero es tan tenue que casi nadie la ve.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "🙈"
+   ],
+   "rotulo": "Invisible... casi",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Si brillara más, sería enorme: ocuparía unas seis lunas llenas puestas en fila.",
+   "tipo": "numero",
+   "valor": "6",
+   "unidad": "lunas llenas de ancho",
+   "emojis": [
+    "🌕"
+   ],
+   "rotulo": "¡Gigante!",
+   "fondo": "noche",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Una espiral de luz más grande que la Luna. Todo el mundo saldría a mirarla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "😍"
+   ],
+   "rotulo": "El mejor cielo",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y dentro de esa mancha habría alrededor de un billón de estrellas.",
+   "tipo": "numero",
+   "valor": "1.000.000.000.000",
+   "unidad": "estrellas",
+   "emojis": [
+    "⭐"
+   ],
+   "rotulo": "Un billón",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Lo más loco: esa luz salió de allí hace unos dos millones y medio de años.",
+   "tipo": "numero",
+   "valor": "2.500.000",
+   "unidad": "años viajando",
+   "emojis": [
+    "💡"
+   ],
+   "rotulo": "Luz muy vieja",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Cuando empezó su viaje, en la Tierra aparecían los primeros humanos. ¡Mirarías el pasado!",
+   "tipo": "emoji",
+   "emojis": [
+    "🦴",
+    "⏳"
+   ],
+   "rotulo": "Ventana al pasado",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y quizá un día venga a visitarnos: algunos cálculos dicen que chocará con nuestra galaxia.",
+   "tipo": "duda",
+   "emojis": [
+    "🌌",
+    "💥"
+   ],
+   "sello": "¿CHOQUE?",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Tranquilo: faltan miles de millones de años, y aun así las estrellas casi nunca se tocarían. Hay muchísimo hueco.",
+   "tipo": "sello",
+   "emojis": [
+    "⭐",
+    "😌"
+   ],
+   "sello": "¡SIN GOLPES!",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Esta noche, con cielo muy oscuro, búscala: verás una manchita borrosa. ¡Ese es su centro!",
+   "tipo": "emoji",
+   "emojis": [
+    "🔭",
+    "✨"
+   ],
+   "rotulo": "Búscala hoy",
+   "fondo": "noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿La has visto alguna vez? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

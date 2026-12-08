@@ -1,0 +1,179 @@
+{
+ "id": "091-si-tuvieras-el-oido-de-un-murcielago",
+ "titulo": "¿Y si tuvieras el oído de un murciélago? 🦇",
+ "descripcion": "La noche no es silenciosa: está llena de gritos que no oyes. Con oído de murciélago lo descubrirías todo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#animales",
+  "#murcielagos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "murciélago",
+  "ecolocalización",
+  "ultrasonido",
+  "oído"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿OÍDO DE MURCIÉLAGO?",
+  "emojis": [
+   "🦇",
+   "👂"
+  ]
+ },
+ "nota_veracidad": "Las personas oímos hasta unos 20 kHz; muchos murciélagos emiten llamadas de ecolocalización entre unos 20 y más de 100 kHz. Surlykke y Kalko (2008) midieron llamadas de hasta unos 140 dB a 10 cm de la boca, comparables al ruido de un avión muy cerca. Durante la llamada contraen músculos del oído medio para atenuar su propio grito (Henson, 1965). Muchos ratones y roedores se comunican con ultrasonidos. Norman et al. (2021) enseñaron ecolocalización con chasquidos de lengua a personas ciegas y videntes en 10 semanas. 'Oír' así de golpe es una simplificación: también haría falta un cerebro entrenado para interpretarlo.",
+ "fuentes": [
+  "Surlykke, A. y Kalko, E. (2008), PLoS ONE 3(4): e2036",
+  "Henson, O. W. (1965), Journal of Physiology 180",
+  "Norman, L. J. et al. (2021), PLoS ONE 16(6): e0252330",
+  "Bat Conservation Trust, 'Echolocation'"
+ ],
+ "claves": [
+  "veinte mil",
+  "ciento cuarenta",
+  "avión",
+  "ratones",
+  "diez semanas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si tuvieras el oído de un murciélago?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦇",
+    "👂"
+   ]
+  },
+  {
+   "texto": "Esta noche sales al parque. Parece tranquilo... hasta que te pones tus nuevas orejas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦇",
+    "🌙"
+   ],
+   "rotulo": "Orejas nuevas",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Los humanos oímos sonidos de hasta unas veinte mil vibraciones por segundo. Los murciélagos gritan mucho más agudo.",
+   "tipo": "numero",
+   "valor": "20.000",
+   "unidad": "hercios: tu límite",
+   "emojis": [
+    "👂"
+   ],
+   "rotulo": "Tu techo",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "De repente, el cielo está lleno de chillidos: ¡son los murciélagos cazando!",
+   "tipo": "sello",
+   "emojis": [
+    "🦇",
+    "🦟"
+   ],
+   "sello": "¡IIIIIH!",
+   "fondo": "noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y gritan fuerte: hasta ciento cuarenta decibelios, como un avión despegando a tu lado.",
+   "tipo": "versus",
+   "emojis": [
+    "🦇",
+    "✈️"
+   ],
+   "rotulos": [
+    "Murciélago",
+    "Avión"
+   ],
+   "rotulo": "¡Empate!"
+  },
+  {
+   "texto": "¿Y cómo no se quedan sordos? Justo al gritar, aprietan unos músculos del oído. ¡Tapones incorporados!",
+   "tipo": "emoji",
+   "emojis": [
+    "🦇",
+    "🔇"
+   ],
+   "rotulo": "Tapones de serie",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Pero lo mejor es el eco: cada grito rebota y te dibuja un mapa de todo lo que hay delante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🔊"
+   ],
+   "rotulo": "Ver con sonido",
+   "fondo": "bosque",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En casa también descubrirías secretos: muchos ratones se hablan con ultrasonidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐭",
+    "💬"
+   ],
+   "rotulo": "Chismes de ratón",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo malo: oirías zumbidos agudos de aparatos que nadie más nota. ¡Bienvenida al insomnio!",
+   "tipo": "lista",
+   "items": [
+    [
+     "📺",
+     "Aparatos"
+    ],
+    [
+     "🐭",
+     "Ratones"
+    ],
+    [
+     "🦗",
+     "Insectos"
+    ]
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Y aquí viene lo increíble: en un estudio, personas aprendieron a orientarse con chasquidos de lengua en solo diez semanas.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "semanas",
+   "emojis": [
+    "👅"
+   ],
+   "rotulo": "¡Eco humano!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Qué sonido te gustaría oír? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
