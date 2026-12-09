@@ -1,0 +1,170 @@
+{
+ "id": "097-si-fueras-tan-lento-como-un-perezoso",
+ "titulo": "¿Y si fueras tan lento como un perezoso? 🦥",
+ "descripcion": "Un mes para hacer la digestión y una bajada al suelo a la semana. La vida a cámara lenta tiene sus ventajas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#perezoso",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "perezoso",
+  "animales",
+  "lento",
+  "digestión"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿LENTO COMO UN PEREZOSO?",
+  "emojis": [
+   "🦥",
+   "🐢"
+  ]
+ },
+ "nota_veracidad": "Los perezosos recorren de media unos 40 metros al día (Smithsonian's National Zoo; National Geographic). Digerir una comida puede llevarles semanas, hasta un mes en algunos casos, y bajan al suelo más o menos una vez a la semana para hacer sus necesidades (Pauli et al., 2014). En su pelo crecen algas que les dan un tono verdoso (Suutari et al., 2010). Pueden aguantar la respiración unos 40 minutos frenando el corazón (WWF). Llevar estas cifras a un humano es un juego narrativo.",
+ "fuentes": [
+  "Smithsonian's National Zoo, 'Two-toed sloth'",
+  "Pauli, J. N. et al. (2014), Proceedings of the Royal Society B 281",
+  "Suutari, M. et al. (2010), BMC Evolutionary Biology 10",
+  "WWF, 'Sloth facts'"
+ ],
+ "claves": [
+  "cuarenta metros",
+  "un mes",
+  "una vez a la semana",
+  "algas",
+  "cuarenta minutos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si fueras tan lento como un perezoso?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦥",
+    "🐢"
+   ]
+  },
+  {
+   "texto": "Suena el despertador. Tú tardas un minuto entero en estirar el brazo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰"
+   ],
+   "rotulo": "Modo lento",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Un perezoso recorre unos cuarenta metros al día. Ir al colegio te llevaría semanas.",
+   "tipo": "numero",
+   "valor": "40",
+   "unidad": "metros al día",
+   "emojis": [
+    "🦥"
+   ],
+   "rotulo": "Paso de tortuga",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Desayunas una hoja. Y tu barriga tarda hasta un mes en digerirla.",
+   "tipo": "numero",
+   "valor": "30",
+   "unidad": "días de digestión",
+   "emojis": [
+    "🍃"
+   ],
+   "rotulo": "Sin prisa",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Lo bueno: casi no gastas energía. Duermes, cuelgas y miras el paisaje.",
+   "tipo": "lista",
+   "items": [
+    [
+     "😴",
+     "Dormir"
+    ],
+    [
+     "🌳",
+     "Colgar"
+    ],
+    [
+     "👀",
+     "Mirar"
+    ]
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Solo bajas al suelo una vez a la semana. ¿Para qué? Para ir al baño.",
+   "tipo": "sello",
+   "emojis": [
+    "🚽"
+   ],
+   "sello": "¡1 VEZ!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Tan quieto estarías que en tu pelo crecerían algas. ¡Te volverías verde!",
+   "tipo": "emoji",
+   "emojis": [
+    "🦠",
+    "💚"
+   ],
+   "rotulo": "Pelo con jardín",
+   "fondo": "bosque",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y ese color te sirve de camuflaje: los depredadores ni te ven.",
+   "tipo": "versus",
+   "emojis": [
+    "🦅",
+    "🦥"
+   ],
+   "rotulos": [
+    "Águila",
+    "Tú"
+   ],
+   "rotulo": "¿Dónde estás?"
+  },
+  {
+   "texto": "Pero el dato más sorprendente: el perezoso nada bastante bien.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏊",
+    "🦥"
+   ],
+   "rotulo": "¡Nadador!",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Frena tanto el corazón que puede aguantar la respiración unos cuarenta minutos bajo el agua.",
+   "tipo": "numero",
+   "valor": "40",
+   "unidad": "minutos sin respirar",
+   "emojis": [
+    "🫁"
+   ],
+   "rotulo": "Récord lento",
+   "fondo": "mar"
+  },
+  {
+   "texto": "¿Cambiarías tu prisa por la calma de un perezoso? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

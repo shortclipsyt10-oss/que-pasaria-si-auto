@@ -1,0 +1,178 @@
+{
+ "id": "101-si-hubiera-auroras-sobre-tu-ciudad",
+ "titulo": "¿Qué pasaría si hubiera auroras sobre tu ciudad? 🌌",
+ "descripcion": "El cielo se vuelve verde y rojo encima de tu casa. Ya pasó en 1859, y la gente se levantó a desayunar a medianoche.",
+ "hashtags": [
+  "#quepasariasi",
+  "#auroras",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "aurora boreal",
+  "tormenta solar",
+  "Carrington",
+  "cielo"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿AURORAS EN TU CIUDAD?",
+  "emojis": [
+   "🌌",
+   "🏙️"
+  ]
+ },
+ "nota_veracidad": "Las auroras se forman a unos 100-300 km de altura cuando partículas del Sol chocan con el oxígeno (verde y rojo) y el nitrógeno (azul y morado) de la atmósfera (NASA; NOAA SWPC). Normalmente se ven cerca de los polos, pero en tormentas fuertes llegan mucho más lejos: en mayo de 2024 se vieron en España y México (NOAA). En el evento Carrington de 1859 se vieron cerca del ecuador; la prensa contó que en las Montañas Rocosas hubo quien se levantó a preparar el desayuno creyendo que amanecía, y que algunos telégrafos funcionaron sin baterías (Green y Boardsen, 2006). Que pasara cada noche en tu ciudad es imaginario.",
+ "fuentes": [
+  "NASA, 'What is an aurora?'",
+  "NOAA Space Weather Prediction Center, 'Aurora'",
+  "Green, J. L. y Boardsen, S. (2006), Advances in Space Research 38",
+  "NOAA (2024), 'May 2024 geomagnetic storm'"
+ ],
+ "claves": [
+  "cien kilómetros",
+  "verde",
+  "mil ochocientos cincuenta y nueve",
+  "desayunar",
+  "telégrafos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si una noche hubiera auroras sobre tu ciudad?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌌",
+    "🏙️"
+   ]
+  },
+  {
+   "texto": "Sales a la calle y el cielo es verde. Y se mueve como una cortina.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "💚"
+   ],
+   "rotulo": "¡Mira arriba!",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Son partículas del Sol que chocan con el aire a unos cien kilómetros de altura.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "km de altura",
+   "emojis": [
+    "☀️"
+   ],
+   "rotulo": "Viento solar",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Cada gas pinta un color: el oxígeno da verde y rojo, y el nitrógeno, azul y morado.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💚",
+     "Oxígeno: verde"
+    ],
+    [
+     "❤️",
+     "Oxígeno alto: rojo"
+    ],
+    [
+     "💜",
+     "Nitrógeno: morado"
+    ]
+   ],
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Suelen verse cerca de los polos. Pero con una tormenta solar gigante, llegan lejísimos.",
+   "tipo": "versus",
+   "emojis": [
+    "🐧",
+    "🏙️"
+   ],
+   "rotulos": [
+    "Polos",
+    "Tu ciudad"
+   ],
+   "rotulo": "¡Hoy también aquí!"
+  },
+  {
+   "texto": "Y esto ya pasó. En mil ochocientos cincuenta y nueve hubo auroras casi en el ecuador.",
+   "tipo": "fecha",
+   "anio": "1859",
+   "emojis": [
+    "🌌"
+   ],
+   "rotulo": "Tormenta Carrington",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Había tanta luz que algunos mineros se levantaron a desayunar. ¡Creían que ya era de día!",
+   "tipo": "sello",
+   "emojis": [
+    "🍳",
+    "☕"
+   ],
+   "sello": "¡A MEDIANOCHE!",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y lo más loco: algunos telégrafos funcionaban sin pilas, solo con la corriente de la tormenta.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "📠"
+   ],
+   "rotulo": "Telégrafo mágico",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "En dos mil veinticuatro se vieron en España y México. Muchos las descubrieron en el móvil.",
+   "tipo": "fecha",
+   "anio": "2024",
+   "emojis": [
+    "📱"
+   ],
+   "rotulo": "Ya ha vuelto",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En la próxima tormenta solar, mira arriba. Quizá tu ciudad se pinte de verde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "👀"
+   ],
+   "rotulo": "Atento al cielo",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Has visto alguna aurora? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

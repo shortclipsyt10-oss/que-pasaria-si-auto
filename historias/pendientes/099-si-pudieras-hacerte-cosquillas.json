@@ -1,0 +1,184 @@
+{
+ "id": "099-si-pudieras-hacerte-cosquillas",
+ "titulo": "¿Y si pudieras hacerte cosquillas a ti mismo? 🤣",
+ "descripcion": "Lo has intentado y no funciona. La culpa es de tu cerebro, que te espía. Y hay un truco con un robot.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cerebro",
+  "#cuerpohumano",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cosquillas",
+  "cerebro",
+  "cerebelo",
+  "risa"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿COSQUILLAS A TI MISMO?",
+  "emojis": [
+   "🤣",
+   "🧠"
+  ]
+ },
+ "nota_veracidad": "No podemos hacernos cosquillas porque el cerebelo predice el roce que vamos a sentir y atenúa la sensación (Blakemore, Wolpert y Frith, 1998 y 2000). Con un robot que añadía un retraso de unas décimas de segundo, el autocosquilleo se sentía más intenso (Blakemore, Frith y Wolpert, 1999). Las ratas emiten chillidos ultrasónicos de unos 50 kHz cuando se les hacen cosquillas (Panksepp y Burgdorf, 2000; Ishiyama y Brecht, 2016). Lo de 'poder hacerte cosquillas' es una situación imaginaria.",
+ "fuentes": [
+  "Blakemore, S.-J., Wolpert, D. y Frith, C. (1998), Nature Neuroscience 1",
+  "Blakemore, S.-J., Frith, C. y Wolpert, D. (1999), Journal of Cognitive Neuroscience 11",
+  "Ishiyama, S. y Brecht, M. (2016), Science 354",
+  "Panksepp, J. y Burgdorf, J. (2000), Behavioural Brain Research 115"
+ ],
+ "claves": [
+  "cerebelo",
+  "predice",
+  "robot",
+  "retraso",
+  "ratas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras hacerte cosquillas a ti mismo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🤣",
+    "🧠"
+   ]
+  },
+  {
+   "texto": "Pruébalo ahora: mueve los dedos en tu barriga. Nada. Ni una risa.",
+   "tipo": "sello",
+   "emojis": [
+    "🖐️",
+    "😐"
+   ],
+   "sello": "¡NADA!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "La culpa es de tu cerebro. Una parte llamada cerebelo predice cada movimiento que haces.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠",
+    "🔮"
+   ],
+   "rotulo": "El cerebelo",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Como sabe lo que vas a sentir, le baja el volumen. Sin sorpresa, no hay cosquillas.",
+   "tipo": "versus",
+   "emojis": [
+    "🤚",
+    "🤣"
+   ],
+   "rotulos": [
+    "Tu mano",
+    "Otra mano"
+   ],
+   "rotulo": "La sorpresa gana"
+  },
+  {
+   "texto": "Si pudieras engañarlo, vivirías en peligro: te reirías al rascarte o al ponerte los calcetines.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🧦",
+     "Calcetines"
+    ],
+    [
+     "👕",
+     "Camiseta"
+    ],
+    [
+     "🛁",
+     "Ducha"
+    ]
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y unos científicos lo intentaron de verdad. Con un robot.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤖"
+   ],
+   "rotulo": "Experimento real",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Tú movías una palanca y el robot te rozaba la mano, pero con un pequeño retraso.",
+   "tipo": "numero",
+   "valor": "0,2",
+   "unidad": "segundos de retraso",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "El truco",
+   "fondo": "laboratorio",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Resultado? Con el retraso, el cerebro se despistaba y el roce hacía más cosquillas.",
+   "tipo": "sello",
+   "emojis": [
+    "🤖",
+    "😆"
+   ],
+   "sello": "¡FUNCIONA!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y lo más sorprendente: a las ratas también les encantan las cosquillas. Se ríen en ultrasonido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "😂"
+   ],
+   "rotulo": "Risa secreta",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Hasta saltan de alegría y vuelven a buscar la mano que les hace cosquillas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "🖐️"
+   ],
+   "rotulo": "¡Otra vez!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Tienes muchas cosquillas? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

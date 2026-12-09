@@ -1,0 +1,167 @@
+{
+ "id": "098-si-viajaras-a-la-epoca-de-los-dinosaurios",
+ "titulo": "¿Qué pasaría si viajaras a la época de los dinosaurios? 🦖",
+ "descripcion": "Días más cortos, casi sin hierba y un vecino con el mordisco más fuerte de la historia. Y un dato sobre el tiempo que te va a romper la cabeza.",
+ "hashtags": [
+  "#quepasariasi",
+  "#dinosaurios",
+  "#historia",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "dinosaurios",
+  "tiranosaurio",
+  "cretácico",
+  "viaje en el tiempo"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿VIAJE CON DINOSAURIOS?",
+  "emojis": [
+   "🦖",
+   "⏳"
+  ]
+ },
+ "nota_veracidad": "Hace unos 70 millones de años el día duraba unas 23,5 horas y el año tenía unos 372 días (Winter et al., 2020, a partir de una concha fósil). La hierba ya existía pero era rara; las plantas con flor sí estaban extendidas. La fuerza de mordida del T. rex se estima entre 35.000 y 57.000 newtons (Bates y Falkingham, 2012). El Stegosaurus vivió hace unos 150 millones de años y el T. rex hace unos 68-66 millones, así que el T. rex está más cerca de nosotros que del Stegosaurus (Museo de Historia Natural de Londres). Viajar en el tiempo es, claro, imaginario.",
+ "fuentes": [
+  "Winter, N. J. de et al. (2020), Paleoceanography and Paleoclimatology 35",
+  "Bates, K. T. y Falkingham, P. L. (2012), Biology Letters 8",
+  "Natural History Museum (Londres), 'Stegosaurus' y 'Tyrannosaurus rex'",
+  "Prasad, V. et al. (2005), Science 310"
+ ],
+ "claves": [
+  "setenta millones",
+  "veintitrés horas",
+  "flores",
+  "mordisco",
+  "más cerca"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si viajaras a la época de los dinosaurios?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦖",
+    "⏳"
+   ]
+  },
+  {
+   "texto": "Entras en la máquina del tiempo y apareces setenta millones de años atrás.",
+   "tipo": "fecha",
+   "anio": "70.000.000 a. C.",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Cretácico",
+   "fondo": "volcan",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Primera sorpresa: tu reloj va mal. El día duraba unas veintitrés horas y media.",
+   "tipo": "numero",
+   "valor": "23,5",
+   "unidad": "horas por día",
+   "emojis": [
+    "⌚"
+   ],
+   "rotulo": "Días más cortos",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Y el año tenía unos trescientos setenta y dos días. ¡Siete días extra!",
+   "tipo": "numero",
+   "valor": "372",
+   "unidad": "días al año",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Calendario raro",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Buscas un prado para sentarte. Casi no hay hierba: era rarísima. Pero sí había flores.",
+   "tipo": "versus",
+   "emojis": [
+    "🌾",
+    "🌸"
+   ],
+   "rotulos": [
+    "Hierba",
+    "Flores"
+   ],
+   "rotulo": "Ganan las flores"
+  },
+  {
+   "texto": "Entonces el suelo tiembla. Es un tiranosaurio, de unas ocho toneladas.",
+   "tipo": "numero",
+   "valor": "8",
+   "unidad": "toneladas",
+   "emojis": [
+    "🦖"
+   ],
+   "rotulo": "T. rex",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Su mordisco era uno de los más fuertes de la historia: como si te pisaran tres coches.",
+   "tipo": "sello",
+   "emojis": [
+    "🦷",
+    "🚗"
+   ],
+   "sello": "¡ÑAM!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Mejor esconderte entre los pequeños mamíferos, del tamaño de una ardilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐿️"
+   ],
+   "rotulo": "Tus parientes",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Y el dato más loco: el tiranosaurio está más cerca de ti en el tiempo que del estegosaurio.",
+   "tipo": "versus",
+   "emojis": [
+    "🦕",
+    "🦖"
+   ],
+   "rotulos": [
+    "Estegosaurio",
+    "T. rex"
+   ],
+   "rotulo": "¡Más cerca de ti!"
+  },
+  {
+   "texto": "Entre ellos hay unos ochenta millones de años. Entre el tiranosaurio y tú, menos.",
+   "tipo": "sello",
+   "emojis": [
+    "🤯"
+   ],
+   "sello": "¡VERDAD!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Qué dinosaurio querrías ver? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

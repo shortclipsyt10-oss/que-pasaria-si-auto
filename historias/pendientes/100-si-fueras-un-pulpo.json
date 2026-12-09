@@ -1,0 +1,179 @@
+{
+ "id": "100-si-fueras-un-pulpo",
+ "titulo": "¿Y si fueras un pulpo? 🐙",
+ "descripcion": "Tres corazones, sangre azul y brazos que piensan solos. Ser pulpo sería rarísimo... y muy divertido.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#pulpo",
+  "#oceano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "pulpo",
+  "animales",
+  "océano",
+  "camuflaje"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿Y SI FUERAS UN PULPO?",
+  "emojis": [
+   "🐙",
+   "💙"
+  ]
+ },
+ "nota_veracidad": "El pulpo tiene tres corazones y sangre azul por la hemocianina, una proteína con cobre (Smithsonian Ocean). Unas dos terceras partes de sus unos 500 millones de neuronas están en los brazos, que pueden reaccionar por su cuenta (Hochner, 2012). Sus ventosas tienen receptores que 'saborean' al tocar (van Giesen et al., 2020). Cambia de color en fracciones de segundo y, sin huesos, puede pasar por agujeros casi del tamaño de su ojo o su pico (Monterey Bay Aquarium). Imaginar que tú eres un pulpo es, claro, un juego.",
+ "fuentes": [
+  "Smithsonian Ocean, 'Octopuses'",
+  "Hochner, B. (2012), Current Biology 22",
+  "van Giesen, L. et al. (2020), Cell 183",
+  "Monterey Bay Aquarium, 'Giant Pacific octopus'"
+ ],
+ "claves": [
+  "tres corazones",
+  "azul",
+  "brazos",
+  "saborear",
+  "sin huesos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si de repente te convirtieras en un pulpo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐙",
+    "🌊"
+   ]
+  },
+  {
+   "texto": "Te despiertas en el fondo del mar. Miras abajo y tienes ocho brazos.",
+   "tipo": "numero",
+   "valor": "8",
+   "unidad": "brazos",
+   "emojis": [
+    "🐙"
+   ],
+   "rotulo": "¡Buenos días!",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Y dentro de ti laten tres corazones a la vez.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "corazones",
+   "emojis": [
+    "🫀"
+   ],
+   "rotulo": "Triple latido",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Te haces un pequeño corte con una roca y... ¡tu sangre es azul! Lleva cobre en vez de hierro.",
+   "tipo": "versus",
+   "emojis": [
+    "❤️",
+    "💙"
+   ],
+   "rotulos": [
+    "Humano",
+    "Pulpo"
+   ],
+   "rotulo": "Sangre azul"
+  },
+  {
+   "texto": "Lo más raro: unas dos terceras partes de tus neuronas están en los brazos. Cada brazo piensa un poco solo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠",
+    "💪"
+   ],
+   "rotulo": "Brazos listos",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Tocas una roca y la saboreas. Tus ventosas notan el sabor.",
+   "tipo": "emoji",
+   "emojis": [
+    "👅",
+    "🪨"
+   ],
+   "rotulo": "Lengua en los brazos",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Se acerca un tiburón. En menos de un segundo cambias de color y te vuelves roca.",
+   "tipo": "sello",
+   "emojis": [
+    "🦈"
+   ],
+   "sello": "¡INVISIBLE!",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Y si te ve, te escapas por un agujero diminuto. Sin huesos, cabes casi por cualquier sitio.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🦴",
+     "Sin huesos"
+    ],
+    [
+     "🕳️",
+     "Agujero mini"
+    ],
+    [
+     "💨",
+     "Tinta"
+    ]
+   ],
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Y el remate: algunos pulpos abren tarros con tapa de rosca para sacar la comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫙",
+    "🦀"
+   ],
+   "rotulo": "Pulpo genio",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "Ocho brazos, tres corazones y un cerebro repartido. Serías el ser más raro del océano.",
+   "tipo": "sello",
+   "emojis": [
+    "🐙",
+    "🏆"
+   ],
+   "sello": "¡GENIO!",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "¿Qué harías con ocho brazos? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

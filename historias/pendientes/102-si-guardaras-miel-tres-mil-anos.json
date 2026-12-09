@@ -1,0 +1,179 @@
+{
+ "id": "102-si-guardaras-miel-tres-mil-anos",
+ "titulo": "¿Qué pasaría si guardaras un tarro de miel 3.000 años? 🍯",
+ "descripcion": "La leche dura días, el pan una semana... y la miel, milenios. Te contamos el truco de las abejas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#comida",
+  "#abejas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "miel",
+  "abejas",
+  "egipto",
+  "caducidad"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿MIEL DE 3.000 AÑOS?",
+  "emojis": [
+   "🍯",
+   "⏳"
+  ]
+ },
+ "nota_veracidad": "La miel tiene solo un 17-18 % de agua, es ácida (pH de alrededor de 3,9) y las abejas añaden una enzima, la glucosa oxidasa, que produce pequeñas cantidades de peróxido de hidrógeno; por eso casi ningún microbio puede crecer en ella (Smithsonian Magazine, 2013). En tumbas egipcias se han encontrado tarros de miel de miles de años; que siga siendo comestible se repite mucho y es plausible, pero nadie recomienda probarla. Con el tiempo cristaliza, lo cual es normal. Una abeja obrera produce en toda su vida alrededor de una doceava parte de una cucharadita (National Honey Board).",
+ "fuentes": [
+  "Smithsonian Magazine (2013), 'The Science Behind Honey's Eternal Shelf Life'",
+  "National Honey Board, 'Honey facts'",
+  "Codex Alimentarius, norma para la miel (CXS 12-1981)"
+ ],
+ "claves": [
+  "tres mil",
+  "agua",
+  "ácida",
+  "abejas",
+  "cucharadita"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si guardaras un tarro de miel durante tres mil años?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍯",
+    "⏳"
+   ]
+  },
+  {
+   "texto": "Dejas en la despensa miel, un yogur y pan. Y te vas muy lejos.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍯",
+     "Miel"
+    ],
+    [
+     "🥛",
+     "Yogur"
+    ],
+    [
+     "🍞",
+     "Pan"
+    ]
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "A la semana, el pan tiene moho. Al mes, el yogur es un experimento.",
+   "tipo": "sello",
+   "emojis": [
+    "🍞",
+    "🦠"
+   ],
+   "sello": "¡PUAJ!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Pero la miel... sigue ahí. Pasan cien años. Mil años. Tres mil años.",
+   "tipo": "numero",
+   "valor": "3.000",
+   "unidad": "años",
+   "emojis": [
+    "🍯"
+   ],
+   "rotulo": "Y sigue ahí",
+   "fondo": "casa"
+  },
+  {
+   "texto": "¿El truco? Tiene muy poca agua: solo un dieciocho por ciento. Los microbios se secan.",
+   "tipo": "numero",
+   "valor": "18",
+   "unidad": "% de agua",
+   "emojis": [
+    "💧"
+   ],
+   "rotulo": "Desierto dulce",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Además es ácida, y las abejas le añaden una enzima que fabrica un antiséptico natural.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐝",
+    "🧪"
+   ],
+   "rotulo": "Defensa de abeja",
+   "fondo": "bosque",
+   "personajes": [
+    "abeja"
+   ]
+  },
+  {
+   "texto": "Por eso en tumbas del antiguo Egipto se han encontrado tarros de miel de miles de años.",
+   "tipo": "fecha",
+   "anio": "1000 a. C.",
+   "emojis": [
+    "🏺"
+   ],
+   "rotulo": "Miel de faraón",
+   "fondo": "egipto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Dicen que aún se podría comer. Probablemente, aunque nadie se anima.",
+   "tipo": "duda",
+   "emojis": [
+    "🥄",
+    "🤔"
+   ],
+   "sello": "¿TE ATREVES?",
+   "fondo": "egipto",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Eso sí: con los años se pone dura y con cristales. Es normal, no está mala.",
+   "tipo": "versus",
+   "emojis": [
+    "🍯",
+    "🧊"
+   ],
+   "rotulos": [
+    "Líquida",
+    "Cristalizada"
+   ],
+   "rotulo": "Las dos valen"
+  },
+  {
+   "texto": "Y el dato más dulce: una abeja fabrica en toda su vida una doceava parte de cucharadita.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐝",
+    "🥄"
+   ],
+   "rotulo": "Trabajo de una vida",
+   "fondo": "bosque",
+   "personajes": [
+    "abeja"
+   ]
+  },
+  {
+   "texto": "¿Te comerías una miel de tres mil años? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
