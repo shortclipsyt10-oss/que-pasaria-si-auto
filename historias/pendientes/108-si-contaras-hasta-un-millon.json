@@ -1,0 +1,173 @@
+{
+ "id": "108-si-contaras-hasta-un-millon",
+ "titulo": "¿Qué pasaría si intentaras contar hasta un millón? 🔢",
+ "descripcion": "Uno, dos, tres... ¿cuánto se tarda en llegar al millón? Mucho más de lo que crees.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#numeros",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "millón",
+  "contar",
+  "matemáticas"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿CONTAR HASTA UN MILLÓN?",
+  "emojis": [
+   "🔢",
+   "⏳"
+  ]
+ },
+ "nota_veracidad": "Un millón de segundos son 11,6 días. Pero los números grandes se tardan en decir varios segundos cada uno (por ejemplo, 'setecientos ochenta y cuatro mil novecientos treinta y dos'), así que a ritmo normal y sin parar harían falta del orden de un mes o más; es una estimación aproximada. En 2007 un estadounidense contó hasta un millón en voz alta retransmitiéndolo por internet y tardó 89 días, contando muchas horas cada día (récord recogido por la prensa y Guinness World Records). En español, 'novecientos noventa y nueve mil novecientos noventa y nueve' tiene 22 sílabas.",
+ "fuentes": [
+  "Guinness World Records, 'Highest number counted to aloud'",
+  "Cálculo propio: 1.000.000 s = 11,57 días",
+  "Real Academia Española, 'Ortografía' (escritura de numerales)"
+ ],
+ "claves": [
+  "millón",
+  "días",
+  "segundos",
+  "ochenta y nueve",
+  "sílabas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si hoy empezaras a contar hasta un millón, en voz alta?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🔢",
+    "🗣️"
+   ]
+  },
+  {
+   "texto": "Uno, dos, tres... Los primeros números vuelan. Llegas a cien en poco más de un minuto.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "en un minuto",
+   "emojis": [
+    "😎"
+   ],
+   "rotulo": "¡Fácil!",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Si dijeras un número por segundo, sin parar, tardarías casi doce días.",
+   "tipo": "numero",
+   "valor": "11,6",
+   "unidad": "días",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "Un millón de segundos",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Pero hay trampa: los números crecen. Mira este: setecientos ochenta y cuatro mil novecientos treinta y dos.",
+   "tipo": "sello",
+   "emojis": [
+    "😵"
+   ],
+   "sello": "¡UFF!",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Cada número grande tarda varios segundos en decirse. El último tiene veintidós sílabas.",
+   "tipo": "numero",
+   "valor": "22",
+   "unidad": "sílabas",
+   "emojis": [
+    "🗣️"
+   ],
+   "rotulo": "999.999",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Sin dormir ni comer, haría falta más o menos un mes. Y eso es imposible.",
+   "tipo": "versus",
+   "emojis": [
+    "🛌",
+    "🔢"
+   ],
+   "rotulos": [
+    "Dormir",
+    "Contar"
+   ],
+   "rotulo": "Elige uno"
+  },
+  {
+   "texto": "Con pausas para dormir, comer y beber agua, la cosa se va a varios meses.",
+   "tipo": "lista",
+   "items": [
+    [
+     "😴",
+     "Dormir"
+    ],
+    [
+     "🍝",
+     "Comer"
+    ],
+    [
+     "💧",
+     "Beber"
+    ]
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Y alguien lo hizo de verdad. En 2007, un hombre contó hasta un millón retransmitiéndolo por internet.",
+   "tipo": "fecha",
+   "anio": "2007",
+   "emojis": [
+    "💻"
+   ],
+   "rotulo": "Reto real"
+  },
+  {
+   "texto": "Tardó ochenta y nueve días, contando muchas horas cada día.",
+   "tipo": "numero",
+   "valor": "89",
+   "unidad": "días",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Casi tres meses",
+   "fondo": "casa",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que la próxima vez que alguien diga 'un millón', ya sabes: es muchísimo.",
+   "tipo": "sello",
+   "emojis": [
+    "🏆",
+    "🎉"
+   ],
+   "sello": "¡1.000.000!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Hasta qué número has contado tú? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

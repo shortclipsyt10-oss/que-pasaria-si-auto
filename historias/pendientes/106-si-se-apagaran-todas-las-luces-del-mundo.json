@@ -1,0 +1,166 @@
+{
+ "id": "106-si-se-apagaran-todas-las-luces-del-mundo",
+ "titulo": "¿Qué pasaría si se apagaran todas las luces del mundo una noche? 🌌",
+ "descripcion": "Una sola noche sin farolas ni pantallas. Lo que aparecería en el cielo te dejaría con la boca abierta.",
+ "hashtags": [
+  "#quepasariasi",
+  "#estrellas",
+  "#espacio",
+  "#vialactea",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "contaminación lumínica",
+  "estrellas",
+  "vía láctea"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI SE APAGARA TODA LA LUZ?",
+  "emojis": [
+   "🌌",
+   "💡"
+  ]
+ },
+ "nota_veracidad": "Según el atlas de Falchi et al. (2016), más del 80 % de la población mundial vive bajo cielos con contaminación lumínica y más de un tercio de la humanidad no puede ver la Vía Láctea. En un cielo muy oscuro se ven a simple vista unas dos o tres mil estrellas a la vez; en una gran ciudad, unas pocas decenas. Lo de las llamadas al observatorio durante el apagón de Los Ángeles de 1994 es una anécdota muy citada, pero difícil de verificar al detalle, y así se cuenta. Las tortugas marinas recién nacidas se orientan hacia el horizonte más brillante y la luz artificial las despista (NOAA).",
+ "fuentes": [
+  "Falchi, F. et al. (2016), Science Advances 2",
+  "DarkSky International, 'Light pollution'",
+  "NOAA Fisheries, 'Sea turtles and artificial lighting'"
+ ],
+ "claves": [
+  "Vía Láctea",
+  "estrellas",
+  "ochenta",
+  "tortugas",
+  "apagón"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si una noche se apagaran todas las luces del mundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "💡"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Farolas, carteles y ventanas se apagan a la vez. Oscuridad total.",
+   "tipo": "sello",
+   "emojis": [
+    "💡"
+   ],
+   "sello": "¡CLIC!",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Al principio no ves nada. Pero en unos veinte minutos tus ojos se acostumbran.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "⏳"
+   ],
+   "rotulo": "Ojos de búho",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Miras arriba... y el cielo está lleno. Pasas de unas pocas decenas de estrellas a miles.",
+   "tipo": "versus",
+   "emojis": [
+    "🏙️",
+    "🌌"
+   ],
+   "rotulos": [
+    "Ciudad: decenas",
+    "Apagón: miles"
+   ],
+   "rotulo": "Cielo nuevo"
+  },
+  {
+   "texto": "Y cruzando el cielo aparece una nube plateada enorme: la Vía Láctea.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "✨"
+   ],
+   "rotulo": "¡Nuestra galaxia!",
+   "fondo": "noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Más del ochenta por ciento de la gente vive bajo cielos con luz artificial.",
+   "tipo": "numero",
+   "valor": "80",
+   "unidad": "%",
+   "emojis": [
+    "🏙️"
+   ],
+   "rotulo": "Cielos con luz",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "Y más de un tercio de la humanidad no ha visto nunca la Vía Láctea desde su casa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧑‍🤝‍🧑",
+    "🌌"
+   ],
+   "rotulo": "Nunca la vieron",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Se cuenta que en un apagón de Los Ángeles, en 1994, hubo quien llamó preguntando por esa nube rara.",
+   "tipo": "fecha",
+   "anio": "1994",
+   "emojis": [
+    "📞"
+   ],
+   "rotulo": "¿Qué es eso?"
+  },
+  {
+   "texto": "Las tortuguitas recién nacidas irían directas al mar, sin confundirse con las farolas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "🌊"
+   ],
+   "rotulo": "Rumbo correcto",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Una sola noche a oscuras y descubrirías que siempre has vivido bajo una galaxia.",
+   "tipo": "sello",
+   "emojis": [
+    "🌌",
+    "😍"
+   ],
+   "sello": "¡WOW!",
+   "fondo": "noche",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Has visto tú la Vía Láctea? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

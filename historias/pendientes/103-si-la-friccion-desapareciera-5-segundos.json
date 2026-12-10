@@ -1,0 +1,173 @@
+{
+ "id": "103-si-la-friccion-desapareciera-5-segundos",
+ "titulo": "¿Qué pasaría si la fricción desapareciera 5 segundos? 🧊",
+ "descripcion": "Sin fricción no puedes andar, ni frenar, ni atarte los cordones. Cinco segundos de caos resbaladizo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#fisica",
+  "#friccion",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "fricción",
+  "física",
+  "rozamiento"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿5 SEGUNDOS SIN FRICCIÓN?",
+  "emojis": [
+   "🧊",
+   "🛼"
+  ]
+ },
+ "nota_veracidad": "Real: andar, frenar, sujetar objetos, los nudos y los clavos dependen del rozamiento (fricción estática). Cálculo: sin fricción, un objeto en una superficie inclinada 1 grado acelera a g·sen(1°) ≈ 0,17 m/s² y en 5 s recorre unos 2 m (½·a·t²). Que los nudos se deshagan y los tejidos se aflojen es una simplificación especulativa: en 5 segundos solo empezaría a pasar. Escenario imposible; solo se elimina el rozamiento entre sólidos, no la resistencia del aire.",
+ "fuentes": [
+  "NASA Glenn Research Center, 'Friction' (Beginner's Guide to Aeronautics)",
+  "Hewitt, P. G., 'Conceptual Physics' (rozamiento estático y dinámico)",
+  "Munroe, R. (2014), 'What If?' (planteamientos de física absurda)"
+ ],
+ "claves": [
+  "fricción",
+  "resbalar",
+  "nudos",
+  "frenar",
+  "dos metros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la fricción desapareciera durante cinco segundos?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🧊"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primer segundo: das un paso y tu pie se va hacia atrás. Sin rozamiento, andar es imposible.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦶",
+    "💨"
+   ],
+   "rotulo": "¡Patinazo!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Todo el mundo acaba en el suelo, girando como en una pista de hielo gigante.",
+   "tipo": "sello",
+   "emojis": [
+    "🛼"
+   ],
+   "sello": "¡AL SUELO!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Los coches no pueden frenar. Las ruedas giran, pero el coche sigue recto como un disco de hockey.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "🏒"
+   ],
+   "rotulo": "Sin frenos",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "En tu casa, la mesa está inclinada solo un grado. El vaso empieza a deslizarse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "↘️"
+   ],
+   "rotulo": "Un gradito",
+   "fondo": "casa"
+  },
+  {
+   "texto": "En cinco segundos recorre unos dos metros... y se estrella al otro lado.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "metros",
+   "emojis": [
+    "🥛"
+   ],
+   "rotulo": "¡Adiós, vaso!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Los nudos aguantan gracias a la fricción. Tus cordones empiezan a soltarse solos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👟",
+    "🪢"
+   ],
+   "rotulo": "Cordones libres",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y los clavos y tornillos se sujetan por lo mismo. Las estanterías empiezan a temblar.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🔩",
+     "Tornillos sueltos"
+    ],
+    [
+     "📚",
+     "Libros al suelo"
+    ],
+    [
+     "🖼️",
+     "Cuadros fuera"
+    ]
+   ],
+   "fondo": "casa"
+  },
+  {
+   "texto": "Segundo cinco: vuelve la fricción. Todo se para de golpe, despeinado y descolocado.",
+   "tipo": "sello",
+   "emojis": [
+    "⏱️"
+   ],
+   "sello": "¡STOP!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Moraleja: esa fuerza que nadie ve es la que te deja caminar cada día.",
+   "tipo": "emoji",
+   "emojis": [
+    "👣",
+    "💪"
+   ],
+   "rotulo": "Gracias, fricción",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "¿Qué se te caería primero a ti? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

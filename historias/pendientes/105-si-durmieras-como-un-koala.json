@@ -1,0 +1,173 @@
+{
+ "id": "105-si-durmieras-como-un-koala",
+ "titulo": "¿Y si durmieras como un koala? 🐨",
+ "descripcion": "Hasta veinte horas de siesta al día y una dieta que casi nadie más puede comer. La vida koala es rara.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#koala",
+  "#dormir",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "koala",
+  "dormir",
+  "animales",
+  "eucalipto"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿Y SI DURMIERAS COMO UN KOALA?",
+  "emojis": [
+   "🐨",
+   "😴"
+  ]
+ },
+ "nota_veracidad": "Los koalas duermen o descansan entre 18 y 22 horas al día; las hojas de eucalipto son pobres en energía, fibrosas y con compuestos tóxicos para la mayoría de animales, y tardan mucho en digerirse (Australian Koala Foundation, Australian Museum). Comen del orden de medio kilo a un kilo de hojas al día. Sus huellas dactilares se parecen tanto a las humanas que cuesta distinguirlas al microscopio (Henneberg et al., 1996). Aplicarlo a una persona es un juego.",
+ "fuentes": [
+  "Australian Koala Foundation, 'Koala ecology'",
+  "Australian Museum, 'Koala'",
+  "Henneberg, M. et al. (1996), Nature 383"
+ ],
+ "claves": [
+  "veinte horas",
+  "eucalipto",
+  "huellas",
+  "dormir",
+  "koala"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si de repente vivieras como un koala?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐨",
+    "😴"
+   ]
+  },
+  {
+   "texto": "Suena el despertador. Lo apagas... y duermes otra vez. Y otra. Y otra.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "💤"
+   ],
+   "rotulo": "Cinco minutitos",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Un koala duerme o descansa hasta veintidós horas al día.",
+   "tipo": "numero",
+   "valor": "22",
+   "unidad": "horas",
+   "emojis": [
+    "😴"
+   ],
+   "rotulo": "Récord de siesta",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Te quedarían unas dos horas despierto. Ni para ir al cole ni para ver una película entera.",
+   "tipo": "versus",
+   "emojis": [
+    "🧑",
+    "🐨"
+   ],
+   "rotulos": [
+    "Tú: 16 h",
+    "Koala: 2 h"
+   ],
+   "rotulo": "Horas despierto"
+  },
+  {
+   "texto": "¿Y por qué tanto sueño? Por el menú: solo hojas de eucalipto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌿",
+    "🍃"
+   ],
+   "rotulo": "Menú único",
+   "fondo": "bosque",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Esas hojas tienen poquísima energía y son tóxicas para casi cualquier otro animal.",
+   "tipo": "sello",
+   "emojis": [
+    "🌿"
+   ],
+   "sello": "¡PUAJ!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Tu tripa tardaría muchísimo en digerirlas. Toda tu energía se iría en eso.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍃",
+     "Hojas duras"
+    ],
+    [
+     "🐢",
+     "Digestión lenta"
+    ],
+    [
+     "🔋",
+     "Batería baja"
+    ]
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Te comerías más de medio kilo de hojas al día. Ensalada eterna.",
+   "tipo": "numero",
+   "valor": "500",
+   "unidad": "gramos",
+   "emojis": [
+    "🥗"
+   ],
+   "rotulo": "Ensalada eterna",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Y el dato sorpresa: tus huellas dactilares no cambiarían. Las del koala se parecen muchísimo a las nuestras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖐️",
+    "🔍"
+   ],
+   "rotulo": "¿Humano o koala?",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Dormirías casi todo el día, abrazado a un árbol... y sin un solo deber.",
+   "tipo": "sello",
+   "emojis": [
+    "🌳",
+    "🐨"
+   ],
+   "sello": "¡ZZZ!",
+   "fondo": "bosque",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Te cambiarías por un koala? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

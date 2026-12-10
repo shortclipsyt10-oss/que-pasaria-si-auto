@@ -1,0 +1,169 @@
+{
+ "id": "104-si-comieras-como-un-colibri",
+ "titulo": "¿Y si comieras como un colibrí? 🐦",
+ "descripcion": "Comer cada pocos minutos, un corazón a mil por hora y dormir casi congelado. Ser colibrí agota.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#colibri",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "colibrí",
+  "animales",
+  "metabolismo"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿Y SI COMIERAS COMO UN COLIBRÍ?",
+  "emojis": [
+   "🐦",
+   "🌺"
+  ]
+ },
+ "nota_veracidad": "Los colibríes tienen el metabolismo más rápido de las aves: comen cada pocos minutos, pueden tomar al día del orden de la mitad de su peso o más en azúcar del néctar, su corazón supera las mil pulsaciones por minuto en algunas especies y el colibrí garganta de rubí bate las alas unas 50 veces por segundo (Smithsonian, Audubon). Por la noche entran en letargo; algunos colibríes andinos bajan su temperatura corporal hasta unos 3,3 °C (Wolf et al., 2020). Aplicarlo a una persona es una exageración divertida, no un cálculo exacto.",
+ "fuentes": [
+  "Smithsonian's National Zoo, 'Hummingbirds'",
+  "National Audubon Society, 'Ruby-throated Hummingbird'",
+  "Wolf, B. O. et al. (2020), Biology Letters 16"
+ ],
+ "claves": [
+  "colibrí",
+  "mil",
+  "azúcar",
+  "cada",
+  "letargo"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana tuvieras que comer como un colibrí?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐦",
+    "🌺"
+   ]
+  },
+  {
+   "texto": "Desayunas. Diez minutos después... ya tienes hambre otra vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥣",
+    "⏰"
+   ],
+   "rotulo": "¿Otra vez?",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Un colibrí come cada pocos minutos, todo el día, de flor en flor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌸",
+    "🌼",
+    "🌺"
+   ],
+   "rotulo": "Comer sin parar",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Al día puede tomar en azúcar cerca de la mitad de su peso. Para ti serían kilos y kilos de dulce.",
+   "tipo": "versus",
+   "emojis": [
+    "🐦",
+    "🍰"
+   ],
+   "rotulos": [
+    "Colibrí",
+    "Tú"
+   ],
+   "rotulo": "Hambre infinita"
+  },
+  {
+   "texto": "Es que tu cuerpo gastaría energía como un cohete. Tu corazón latiría a más de mil pulsaciones por minuto.",
+   "tipo": "numero",
+   "valor": "1.000",
+   "unidad": "latidos/minuto",
+   "emojis": [
+    "💓"
+   ],
+   "rotulo": "¡A tope!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Y si movieras los brazos como sus alas, los agitarías unas cincuenta veces cada segundo.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "aleteos/segundo",
+   "emojis": [
+    "🪽"
+   ],
+   "rotulo": "Zumbido",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Pero lo más loco llega de noche. Para no gastar, entrarías en letargo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "💤"
+   ],
+   "rotulo": "Modo ahorro",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Algunos colibríes de los Andes bajan su cuerpo hasta unos tres grados. Casi como una nevera.",
+   "tipo": "sello",
+   "emojis": [
+    "🥶"
+   ],
+   "sello": "¡3 °C!",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Por la mañana, te recalientas en unos minutos y vuelta a empezar: a buscar comida.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌅",
+     "Despertar"
+    ],
+    [
+     "🔥",
+     "Calentarse"
+    ],
+    [
+     "🌺",
+     "¡A comer!"
+    ]
+   ],
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Pesarías lo mismo que una moneda, pero comerías como un campeón.",
+   "tipo": "sello",
+   "emojis": [
+    "🪙",
+    "🏆"
+   ],
+   "sello": "¡CAMPEÓN!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "¿Aguantarías comiendo cada diez minutos? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

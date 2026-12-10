@@ -1,21 +1,19 @@
-# Aprendizajes (09/12/2026)
+# Aprendizajes (10/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 17 videos (001-017). 018 dinosaurios (17,3 h) ya tiene datos y cuenta como señal fuerte; 019 gravedad (15,6 h) aún marca 0 en la API.
-- Siguen siendo pocos datos (1.000-2.500 visitas por video). Casi todo llega el primer día: decide el arranque (título, miniatura y primera frase).
+- Con más de 24 h: 18 videos (001-018). 019 gravedad (17,2 h) ya tiene datos fuertes y cuenta como señal; 020 Luna (15,4 h) aún marca 0.
+- Siguen siendo pocos datos (900-2.500 visitas por video) y sin comentarios casi nunca. Casi todo llega el primer día.
 
 ## Qué funciona
-- **018 dinosaurios** (historia + animales, "¿Qué pasaría si…?"): 1.113 visitas en 17,3 h (64/h), el mejor arranque del canal junto a 017. Confirma la apuesta de historia con animales (sube la confianza en 096 mamuts).
-- **017 memoria de pez** (animal + "tú", "¿Y si…?"): 1.262 visitas a las 41 h y 1,8 % de likes, el mejor ratio reciente. El molde animal + "tú" sigue siendo el más fiable (015 hormiga, 1.376).
-- **014 anillos** (la Tierra con algo visual y bonito): 1.629, el que más suma de los recientes.
-- Cuerpo + "tú" + mito/curiosidad (003 dormir 2,1 % de likes; 013 chicle).
+- **019 gravedad 5 segundos** (física cotidiana + límite de tiempo con número en el título): 929 visitas en 17 h = 54/h, el mejor arranque del canal. Un fenómeno que todos sentimos "desaparece" un rato.
+- **Animal + "tú"** sigue siendo lo más fiable en likes: 017 pez (1,8 %), 015 hormiga (1.376 visitas), 012 Marte con "tú" (2,3 %).
+- **La Tierra con algo visual y bonito** (014 anillos: 1.629) aguanta bien con el tiempo.
 
 ## Qué funciona peor
-- **016 Venus** sigue frenado (1.050 a las 65 h, 1,0 % de likes): "vivir en [planeta]" rinde menos.
-- Espacio destructivo o lejano en tercera persona (006 Sol, 008 agujero negro: <5 visitas/h) y física de cálculo sin protagonista (010 moneda).
-- Comentarios casi nulos (7 en total); 018 tampoco tiene. Seguimos con finales en pregunta.
+- **018 dinosaurios** arrancó muy bien pero se frena (1.254 a las 41 h) y tiene el peor ratio de likes (0,6 %): historia en tercera persona engancha, pero no convence tanto.
+- "Vivir en [planeta]" (016 Venus) y espacio lejano/destructivo (006 Sol, 008 agujero negro) siguen abajo.
 
-## Qué hago distinto hoy (097-102)
-- 4 en la línea ganadora: perezoso (097, animal + "tú", "¿Y si…?"), viaje a la época de los dinosaurios (098, repite el tema de 018 pero en segunda persona y con dato sorpresa del tiempo), cosquillas (099, cuerpo + cerebro + experimento real), ser un pulpo (100, animal + "tú", título ultracorto).
-- 2 pruebas: auroras sobre tu ciudad (101, cielo bonito y cercano como 014, con historia real de 1859) y miel de 3.000 años (102, primera prueba de comida + historia).
-- Mañana: ver 018 con más de 24 h y 019 (gravedad, física con "tú"). Si 018 se mantiene, más historia + animales.
+## Qué hago distinto hoy (103-108)
+- 4 en la línea ganadora: fricción 5 segundos (103, copia el molde de 019), comer como un colibrí (104, animal + "tú"), dormir como un koala (105, animal + "tú"), apagón mundial con Vía Láctea (106, cielo bonito y cercano como 014/101).
+- 2 pruebas: ver el wifi (107, primera de tecnología cotidiana, remate de física) y contar hasta un millón (108, primera de matemáticas/números).
+- Mañana: ver si 019 mantiene el ritmo pasadas 24 h; si sí, más "X desaparece N segundos" con fenómenos cotidianos (sin repetir). Vigilar 020 Luna para confirmar si "vivir en" sigue flojo.

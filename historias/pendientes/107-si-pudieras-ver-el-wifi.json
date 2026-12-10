@@ -1,0 +1,168 @@
+{
+ "id": "107-si-pudieras-ver-el-wifi",
+ "titulo": "¿Qué pasaría si pudieras ver el wifi? 📶",
+ "descripcion": "Tu router brillaría como una lámpara y las paredes serían casi transparentes. Pero hay un problema enorme: tus ojos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#wifi",
+  "#fisica",
+  "#tecnologia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "wifi",
+  "ondas",
+  "física",
+  "luz"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿Y SI VIERAS EL WIFI?",
+  "emojis": [
+   "📶",
+   "👀"
+  ]
+ },
+ "nota_veracidad": "El wifi usa ondas de radio de 2,4 y 5 GHz, con longitudes de onda de unos 12,5 y 6 cm; la luz visible va de unos 400 a 700 nanómetros, así que las ondas del wifi son cientos de miles de veces más largas. Esas ondas atraviesan bastante bien paredes de yeso o madera. Los microondas usan una frecuencia parecida (2,45 GHz) y van blindados. Cálculo propio (límite de difracción, θ ≈ 1,22·λ/D): para ver ondas de 12,5 cm con la nitidez del ojo humano (~1 minuto de arco) haría falta una 'pupila' de unos 500 m. Ver el wifi es imposible; el resto es una simplificación.",
+ "fuentes": [
+  "NASA Science, 'Radio Waves' (Tour of the Electromagnetic Spectrum)",
+  "IEEE 802.11 (bandas de 2,4 y 5 GHz)",
+  "Hecht, E., 'Optics' (límite de difracción)"
+ ],
+ "claves": [
+  "wifi",
+  "ondas",
+  "paredes",
+  "quinientos metros",
+  "router"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si de repente pudieras ver el wifi?",
+   "tipo": "pregunta",
+   "emojis": [
+    "📶",
+    "👀"
+   ]
+  },
+  {
+   "texto": "Abres los ojos y tu router brilla como una lámpara de colores en mitad del salón.",
+   "tipo": "emoji",
+   "emojis": [
+    "📡",
+    "💡"
+   ],
+   "rotulo": "Lámpara wifi",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El wifi es luz, pero luz invisible: ondas de radio de unos doce centímetros.",
+   "tipo": "numero",
+   "valor": "12,5",
+   "unidad": "centímetros",
+   "emojis": [
+    "〰️"
+   ],
+   "rotulo": "Ondas largas",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Las ondas de la luz que ves son unas doscientas mil veces más cortas.",
+   "tipo": "versus",
+   "emojis": [
+    "🌈",
+    "📶"
+   ],
+   "rotulos": [
+    "Luz",
+    "Wifi"
+   ],
+   "rotulo": "Tamaño de onda"
+  },
+  {
+   "texto": "Como esas ondas atraviesan paredes, tu casa parecería de cristal. Verías brillar el móvil del vecino.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧱",
+    "📱"
+   ],
+   "rotulo": "Paredes de cristal",
+   "fondo": "casa",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y el microondas usa casi la misma frecuencia. Pero va bien blindado y apenas se escapa nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍕",
+    "🛡️"
+   ],
+   "rotulo": "Bien cerrado",
+   "fondo": "casa"
+  },
+  {
+   "texto": "En la calle, cada antena del móvil sería un faro gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗼",
+    "✨"
+   ],
+   "rotulo": "Ciudad de faros",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Pero hay un problema. Con ondas tan largas, unos ojos como los tuyos lo verían todo borroso.",
+   "tipo": "sello",
+   "emojis": [
+    "👀"
+   ],
+   "sello": "¡BORROSO!",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "Según la física de la luz, para verlo nítido tus ojos tendrían que medir unos quinientos metros.",
+   "tipo": "numero",
+   "valor": "500",
+   "unidad": "metros",
+   "emojis": [
+    "👁️"
+   ],
+   "rotulo": "Ojazos",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que verías el wifi, sí... como una mancha de luz con muy buena cobertura.",
+   "tipo": "sello",
+   "emojis": [
+    "📶",
+    "😂"
+   ],
+   "sello": "¡5 RAYITAS!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿De qué color te imaginas el wifi? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
