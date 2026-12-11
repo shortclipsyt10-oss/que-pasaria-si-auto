@@ -1,0 +1,167 @@
+{
+ "id": "110-si-la-luna-estuviera-a-la-mitad-de-distancia",
+ "titulo": "¿Qué pasaría si la Luna estuviera el doble de cerca? 🌕",
+ "descripcion": "Una Luna enorme, mareas gigantes y meses de diez días. Así cambiaría tu cielo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#luna",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "luna",
+  "mareas",
+  "espacio",
+  "astronomía"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿LUNA EL DOBLE DE CERCA?",
+  "emojis": [
+   "🌕",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "La Luna está de media a 384.400 km (NASA). A la mitad de distancia se vería con el doble de diámetro, cuatro veces más superficie en el cielo y, en luna llena, unas cuatro veces más brillante. La fuerza de marea depende del cubo de la distancia, así que sería unas ocho veces mayor; cuánto subirían las mareas en cada costa es una estimación simplificada. Por la tercera ley de Kepler su órbita duraría unos 9,7 días. La Luna se aleja hoy unos 3,8 cm al año (medidas láser de Apollo, NASA) y hace miles de millones de años estaba mucho más cerca. Se ignora qué pasaría con la estabilidad de la órbita en el cambio.",
+ "fuentes": [
+  "NASA Science, 'Moon: Facts'",
+  "NASA, 'Lunar Laser Ranging' (alejamiento de 3,8 cm/año)",
+  "Tercera ley de Kepler y ley de mareas (cálculo propio)"
+ ],
+ "claves": [
+  "Luna",
+  "doble",
+  "ocho",
+  "mareas",
+  "días"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana la Luna amaneciera el doble de cerca?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "😮"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Hoy está a unos trescientos ochenta y cuatro mil kilómetros. De repente, a la mitad.",
+   "tipo": "numero",
+   "valor": "192.000",
+   "unidad": "km",
+   "emojis": [
+    "🌕"
+   ],
+   "rotulo": "Mitad de distancia",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Sales a la calle y flipas: ocupa cuatro veces más cielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "🤩"
+   ],
+   "rotulo": "Luna XXL",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Las noches de luna llena serían unas cuatro veces más brillantes. Casi para leer en la calle.",
+   "tipo": "sello",
+   "emojis": [
+    "📖",
+    "🌕"
+   ],
+   "sello": "¡X4!",
+   "fondo": "bosque",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero lo serio llega con el mar. La fuerza de las mareas se multiplicaría por ocho.",
+   "tipo": "numero",
+   "valor": "8",
+   "unidad": "veces más marea",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "¡Marea!",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Según los cálculos, en algunas costas el agua subiría y bajaría muchos metros cada día.",
+   "tipo": "duda",
+   "emojis": [
+    "🏖️",
+    "🌊"
+   ],
+   "sello": "¿CUÁNTO?",
+   "fondo": "playa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Tu toalla de playa tendría que ir muy, muy lejos de la orilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "🏃"
+   ],
+   "rotulo": "Mejor más atrás",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Y los meses serían cortísimos: la Luna daría la vuelta en menos de diez días.",
+   "tipo": "numero",
+   "valor": "9,7",
+   "unidad": "días",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Mes exprés",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Los eclipses totales de Sol serían mucho más frecuentes y largos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌑",
+    "☀️"
+   ],
+   "rotulo": "Eclipse VIP",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Lo curioso: hace miles de millones de años sí estaba mucho más cerca. Y se aleja unos cuatro centímetros al año.",
+   "tipo": "numero",
+   "valor": "3,8",
+   "unidad": "cm al año",
+   "emojis": [
+    "🌕"
+   ],
+   "rotulo": "La Luna se va",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Te gustaría ver una Luna gigante? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

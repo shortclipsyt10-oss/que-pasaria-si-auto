@@ -1,0 +1,182 @@
+{
+ "id": "109-si-no-bebieras-agua-en-todo-el-dia",
+ "titulo": "¿Qué pasaría si no bebieras agua en todo un día? 💧",
+ "descripcion": "Ni un vaso, ni un sorbo. Esto es lo que hace tu cuerpo, hora a hora, para aguantar sin agua.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#agua",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "agua",
+  "cuerpo humano",
+  "sed",
+  "hidratación"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿UN DÍA SIN AGUA?",
+  "emojis": [
+   "💧",
+   "🚱"
+  ]
+ },
+ "nota_veracidad": "Un adulto pierde del orden de dos a dos litros y medio de agua al día por orina, sudor, respiración y heces; la EFSA (2010) fija una ingesta adecuada de 2 L/día para mujeres y 2,5 L para hombres, de la que alrededor de un 20 % llega con la comida. La sed aparece con pérdidas de en torno al 1-2 % del agua corporal, y con un 2 % se notan cansancio, dolor de cabeza y menos concentración (Popkin et al., 2010). Las cifras por horas son aproximadas y dependen del calor y la actividad. Un día sin beber en un adulto sano es incómodo pero no grave; el video no es un consejo médico.",
+ "fuentes": [
+  "EFSA (2010), Scientific Opinion on Dietary Reference Values for water, EFSA Journal 8(3)",
+  "Popkin, D'Anci y Rosenberg (2010), 'Water, hydration and health', Nutrition Reviews 68(8)",
+  "Péronnet et al. (2012), 'Pharmacokinetic analysis of absorption...', European Journal of Clinical Nutrition"
+ ],
+ "claves": [
+  "agua",
+  "litros",
+  "sed",
+  "riñones",
+  "vaso"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un día entero no bebieras ni una gota de agua?",
+   "tipo": "pregunta",
+   "emojis": [
+    "💧",
+    "🚱"
+   ]
+  },
+  {
+   "texto": "Siete de la mañana. Te saltas el vaso de agua. Tu cuerpo ni se entera... todavía.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "🚱"
+   ],
+   "rotulo": "Hora cero",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero pierdes agua sin parar: al respirar, sudar e ir al baño. Unos dos litros y medio al día.",
+   "tipo": "numero",
+   "valor": "2,5",
+   "unidad": "litros al día",
+   "emojis": [
+    "💦"
+   ],
+   "rotulo": "Fugas por todas partes",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Mediodía. Has perdido apenas un uno por ciento de tu agua y aparece la sed.",
+   "tipo": "sello",
+   "emojis": [
+    "👅"
+   ],
+   "sello": "¡SED!",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Tus riñones activan el modo ahorro: guardan agua y el pis sale más oscuro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫘",
+    "💛"
+   ],
+   "rotulo": "Modo ahorro",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Por la tarde llegas al dos por ciento. Te duele la cabeza y te cuesta concentrarte.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🤕",
+     "Dolor de cabeza"
+    ],
+    [
+     "😴",
+     "Cansancio"
+    ],
+    [
+     "🧠",
+     "Menos atención"
+    ]
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Menos mal que la comida te salva un poco: casi un quinto del agua llega con ella.",
+   "tipo": "versus",
+   "emojis": [
+    "🍉",
+    "🥤"
+   ],
+   "rotulos": [
+    "Comida",
+    "Bebida"
+   ],
+   "rotulo": "Agua escondida"
+  },
+  {
+   "texto": "Una sandía, por ejemplo, es más del noventa por ciento agua.",
+   "tipo": "numero",
+   "valor": "92",
+   "unidad": "% de agua",
+   "emojis": [
+    "🍉"
+   ],
+   "rotulo": "Fruta bebible",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Por la noche, por fin, un vaso. Y en pocos minutos el agua ya está entrando en tu sangre.",
+   "tipo": "sello",
+   "emojis": [
+    "🥛",
+    "😌"
+   ],
+   "sello": "¡AHHH!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Moraleja: tu cuerpo aguanta, pero se queja.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "👍"
+   ],
+   "rotulo": "Tú y el agua",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Cuántos vasos llevas hoy? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

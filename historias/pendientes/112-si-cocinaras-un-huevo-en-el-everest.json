@@ -1,0 +1,169 @@
+{
+ "id": "112-si-cocinaras-un-huevo-en-el-everest",
+ "titulo": "¿Qué pasaría si cocieras un huevo en la cima del Everest? 🥚",
+ "descripcion": "Allí arriba el agua hierve a unos setenta grados. Y eso le hace cosas raras a tu huevo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cocina",
+  "#everest",
+  "#fisica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "everest",
+  "huevo",
+  "agua hirviendo",
+  "presión"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿UN HUEVO EN EL EVEREST?",
+  "emojis": [
+   "🥚",
+   "🏔️"
+  ]
+ },
+ "nota_veracidad": "El Everest mide 8.849 m. En la cima la presión del aire es aproximadamente un tercio de la del nivel del mar y el agua hierve hacia los 70-71 °C (ecuación de Clausius-Clapeyron). La yema espesa hacia los 65-70 °C y la clara solo queda firme del todo por encima de unos 80 °C, porque su proteína principal (ovoalbúmina) cuaja a esa temperatura (Harold McGee, 'On Food and Cooking'). El resultado se parecería a un huevo cocido a baja temperatura, como el onsen tamago japonés; el tiempo exacto es una estimación. Las expediciones usan ollas a presión para cocinar en altura.",
+ "fuentes": [
+  "Harold McGee (2004), 'On Food and Cooking', Scribner",
+  "National Geographic, altura oficial del Everest 8.848,86 m (2020)",
+  "Tablas de presión de vapor del agua (Clausius-Clapeyron)"
+ ],
+ "claves": [
+  "setenta",
+  "hierve",
+  "clara",
+  "yema",
+  "presión"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si subieras al Everest solo para cocer un huevo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🥚",
+    "🏔️"
+   ]
+  },
+  {
+   "texto": "Llegas a la cima: ocho mil ochocientos cuarenta y nueve metros. Sacas tu cazo y tu huevo.",
+   "tipo": "numero",
+   "valor": "8.849",
+   "unidad": "metros",
+   "emojis": [
+    "🏔️"
+   ],
+   "rotulo": "Cocina con vistas",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Enciendes el hornillo y el agua empieza a hervir muy pronto. Demasiado pronto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "♨️"
+   ],
+   "rotulo": "¿Ya hierve?",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Metes el dedo con cuidado... y casi ni quema. Allí arriba hierve a unos setenta grados.",
+   "tipo": "versus",
+   "emojis": [
+    "🏖️",
+    "🏔️"
+   ],
+   "rotulos": [
+    "Mar: 100 °C",
+    "Everest: 70 °C"
+   ],
+   "rotulo": "Agua tibia hirviendo"
+  },
+  {
+   "texto": "¿Por qué? Hay un tercio del aire, y con menos presión el agua escapa en burbujas antes.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🫧"
+   ],
+   "rotulo": "Menos presión",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Pasan diez minutos. Sacas el huevo, lo abres y... sorpresa.",
+   "tipo": "sello",
+   "emojis": [
+    "🥚",
+    "😮"
+   ],
+   "sello": "¡SORPRESA!",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La yema está cremosa, pero la clara sigue blandita, como gelatina. Para cuajar del todo necesita unos ochenta grados.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🟡",
+     "Yema: cremosa"
+    ],
+    [
+     "⚪",
+     "Clara: blandita"
+    ],
+    [
+     "🌡️",
+     "Faltan 10 grados"
+    ]
+   ],
+   "fondo": "nieve"
+  },
+  {
+   "texto": "En Japón hacen huevos así a propósito, en aguas termales. Se llaman onsen tamago.",
+   "tipo": "emoji",
+   "emojis": [
+    "🇯🇵",
+    "♨️"
+   ],
+   "rotulo": "Huevo de balneario",
+   "fondo": "casa"
+  },
+  {
+   "texto": "¿Y la pasta? Tardaría muchísimo y quedaría pastosa. Por eso los alpinistas usan ollas a presión.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍝",
+    "🍲"
+   ],
+   "rotulo": "Truco de alpinista",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que en la cima del mundo, tu huevo duro... sale medio crudo.",
+   "tipo": "sello",
+   "emojis": [
+    "🥚",
+    "🏔️"
+   ],
+   "sello": "¡A MEDIAS!",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "¿Cómo te gusta a ti el huevo? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

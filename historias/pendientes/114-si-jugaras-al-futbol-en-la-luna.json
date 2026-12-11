@@ -1,0 +1,165 @@
+{
+ "id": "114-si-jugaras-al-futbol-en-la-luna",
+ "titulo": "¿Qué pasaría si jugaras un partido de fútbol en la Luna? ⚽",
+ "descripcion": "Balones que vuelan medio kilómetro, saltos de tres metros y cero efecto. El fútbol lunar sería otro deporte.",
+ "hashtags": [
+  "#quepasariasi",
+  "#futbol",
+  "#luna",
+  "#fisica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "fútbol",
+  "luna",
+  "gravedad",
+  "deporte"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿FÚTBOL EN LA LUNA?",
+  "emojis": [
+   "⚽",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "La gravedad lunar es de 1,62 m/s², un sexto de la terrestre (NASA). Sin aire, un balón chutado a 30 m/s con 45 grados llegaría a unos v²/g = 555 m, frente a unos 92 m en la Tierra sin rozamiento (en la práctica, con aire, mucho menos). Sin atmósfera no hay efecto Magnus, así que el balón no puede curvarse. Un salto de medio metro en la Tierra serían unos tres metros en la Luna, pero el traje espacial pesa y estorba mucho, así que en la práctica sería menos. En 1971, en el Apolo 14, Alan Shepard golpeó dos pelotas de golf en la Luna (NASA). Los cálculos son simplificados.",
+ "fuentes": [
+  "NASA Science, 'Moon: Facts' (gravedad 1,62 m/s²)",
+  "NASA, Apollo 14 Lunar Surface Journal (golf de Alan Shepard, 1971)",
+  "Física básica: alcance de un proyectil sin aire, v²/g"
+ ],
+ "claves": [
+  "Luna",
+  "seis",
+  "quinientos",
+  "efecto",
+  "golf"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si jugaras un partido de fútbol en la Luna?",
+   "tipo": "pregunta",
+   "emojis": [
+    "⚽",
+    "🌕"
+   ]
+  },
+  {
+   "texto": "Saltas al campo con tu traje de astronauta. Allí todo pesa seis veces menos.",
+   "tipo": "numero",
+   "valor": "1/6",
+   "unidad": "de gravedad",
+   "emojis": [
+    "🪶"
+   ],
+   "rotulo": "Ligero como nunca",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Primer chut, con toda tu fuerza. El balón sube, sube... y no baja.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚽",
+    "🚀"
+   ],
+   "rotulo": "¿Dónde está?",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Sin aire que lo frene, un buen chut podría recorrer más de quinientos metros. ¡Cinco campos de fútbol!",
+   "tipo": "numero",
+   "valor": "555",
+   "unidad": "metros",
+   "emojis": [
+    "⚽"
+   ],
+   "rotulo": "Golazo... lejano",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Los porteros saltarían unos tres metros. Lo malo es que el traje pesa y frena mucho.",
+   "tipo": "versus",
+   "emojis": [
+    "🧤",
+    "🧑‍🚀"
+   ],
+   "rotulos": [
+    "Salto: 3 m",
+    "Traje: pesado"
+   ],
+   "rotulo": "Portero lunar"
+  },
+  {
+   "texto": "Y olvídate de los tiros con efecto. Sin aire, el balón no puede curvarse. Siempre va recto.",
+   "tipo": "sello",
+   "emojis": [
+    "🌀",
+    "❌"
+   ],
+   "sello": "¡SIN EFECTO!",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Cada pase largo tardaría casi medio minuto en caer. El partido iría a cámara lenta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "⏳"
+   ],
+   "rotulo": "Cámara lenta",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta",
+    "astronauta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "¿El público? Mirando desde la Tierra. Literalmente.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "🌍"
+   ],
+   "rotulo": "Tribuna lejana",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y no es tan loco. En mil novecientos setenta y uno, un astronauta del Apolo catorce jugó al golf en la Luna.",
+   "tipo": "fecha",
+   "anio": "1971",
+   "emojis": [
+    "⛳"
+   ],
+   "rotulo": "Apolo 14"
+  },
+  {
+   "texto": "Así que el primer deporte lunar no fue el fútbol... fue el golf.",
+   "tipo": "sello",
+   "emojis": [
+    "🏌️",
+    "🌕"
+   ],
+   "sello": "¡HOYO!",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿En qué posición jugarías tú en la Luna? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

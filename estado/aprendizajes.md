@@ -1,19 +1,21 @@
-# Aprendizajes (10/12/2026)
+# Aprendizajes (11/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 18 videos (001-018). 019 gravedad (17,2 h) ya tiene datos fuertes y cuenta como señal; 020 Luna (15,4 h) aún marca 0.
-- Siguen siendo pocos datos (900-2.500 visitas por video) y sin comentarios casi nunca. Casi todo llega el primer día.
+- Con más de 24 h: 19 videos (001-019). 020 Luna (17,2 h) cuenta como señal de arranque; 021 océanos (15 h) aún marca 0.
+- Siguen siendo pocos datos (1.000-2.500 visitas por video), comentarios casi nulos. Casi todo llega el primer día y luego se frena.
 
 ## Qué funciona
-- **019 gravedad 5 segundos** (física cotidiana + límite de tiempo con número en el título): 929 visitas en 17 h = 54/h, el mejor arranque del canal. Un fenómeno que todos sentimos "desaparece" un rato.
-- **Animal + "tú"** sigue siendo lo más fiable en likes: 017 pez (1,8 %), 015 hormiga (1.376 visitas), 012 Marte con "tú" (2,3 %).
-- **La Tierra con algo visual y bonito** (014 anillos: 1.629) aguanta bien con el tiempo.
+- **Arranque**: 020 "vivir en la Luna" hizo 1.001 visitas en 17 h (58/h), aún mejor que 019 gravedad. Lo cercano y conocido (la Luna, la gravedad) entra muy bien el primer día. Corrige lo de ayer: "vivir en" no es flojo si el sitio es familiar (Luna sí, Venus no).
+- **Likes**: el cuerpo humano y "tú" siguen ganando: 012 Marte con "tú" (2,3 %), 003 dormir (2,1 %), 004 agujero (1,9 %), 017 pez (1,8 %).
+- Títulos cortos con "tú" en segunda persona y una situación concreta.
 
 ## Qué funciona peor
-- **018 dinosaurios** arrancó muy bien pero se frena (1.254 a las 41 h) y tiene el peor ratio de likes (0,6 %): historia en tercera persona engancha, pero no convence tanto.
-- "Vivir en [planeta]" (016 Venus) y espacio lejano/destructivo (006 Sol, 008 agujero negro) siguen abajo.
+- **019 gravedad** se frenó tras el primer día (929 a 17 h → 1.071 a 41 h): buen gancho, poca cola.
+- Likes bajos en 020 Luna (0,4 %), 018 dinosaurios (0,7 %) y 008 agujero negro (0,7 %): muchas visitas pero no convencen. Probablemente falta un remate sorprendente al final.
+- Espacio lejano/destructivo (006 Sol, 008 agujero negro, 016 Venus) sigue abajo en visitas.
 
-## Qué hago distinto hoy (103-108)
-- 4 en la línea ganadora: fricción 5 segundos (103, copia el molde de 019), comer como un colibrí (104, animal + "tú"), dormir como un koala (105, animal + "tú"), apagón mundial con Vía Láctea (106, cielo bonito y cercano como 014/101).
-- 2 pruebas: ver el wifi (107, primera de tecnología cotidiana, remate de física) y contar hasta un millón (108, primera de matemáticas/números).
-- Mañana: ver si 019 mantiene el ritmo pasadas 24 h; si sí, más "X desaparece N segundos" con fenómenos cotidianos (sin repetir). Vigilar 020 Luna para confirmar si "vivir en" sigue flojo.
+## Qué hago distinto hoy (109-114)
+- 4 en la línea ganadora: un día sin beber agua (109, cuerpo + "tú"), la Luna el doble de cerca (110, Luna cercana + Tierra visual), resistente como un tardígrado (111, animal + "tú"), crecer como una oruga (113, animal + "tú").
+- 2 pruebas: cocer un huevo en el Everest (112, primera de cocina + física) y fútbol en la Luna (114, primera de deporte).
+- Todos con un giro final claro (el tardígrado muere de calor en verano, el huevo sale medio crudo, el primer deporte lunar fue el golf) para intentar subir los likes.
+- Mañana: comparar likes de 020 y 021 con 24 h; ver si las mini-historias con giro final mejoran el ratio.

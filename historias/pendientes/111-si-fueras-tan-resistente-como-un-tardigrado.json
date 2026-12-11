@@ -1,0 +1,158 @@
+{
+ "id": "111-si-fueras-tan-resistente-como-un-tardigrado",
+ "titulo": "¿Y si fueras tan resistente como un tardígrado? 🐻",
+ "descripcion": "Sobrevivir al espacio, al frío casi absoluto y a treinta años congelado. Pero con un punto débil muy curioso.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#tardigrado",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tardígrado",
+  "osito de agua",
+  "animales",
+  "espacio"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿Y SI FUERAS UN TARDÍGRADO?",
+  "emojis": [
+   "🐻",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Los tardígrados miden en torno a medio milímetro. Secos, en estado de 'tonel', sobrevivieron diez días expuestos al vacío espacial en la misión FOTON-M3 de 2007 (Jönsson et al., 2008), aguantaron presiones de unos 600 MPa, unas seis mil atmósferas (Seki y Toyoshima, 1998) y temperaturas cercanas al cero absoluto durante poco tiempo. Unos tardígrados de musgo antártico revivieron tras 30,5 años congelados (Tsujimoto et al., 2016). En estado activo son mucho más frágiles: Neves et al. (2020) vieron que la mitad de los ejemplares activos no aguantaba 24 h a unos 37-38 °C. Aplicarlo a una persona es solo un juego.",
+ "fuentes": [
+  "Jönsson et al. (2008), 'Tardigrades survive exposure to space in low Earth orbit', Current Biology 18",
+  "Seki y Toyoshima (1998), Nature 395",
+  "Tsujimoto, Imura y Kanda (2016), Cryobiology 72",
+  "Neves et al. (2020), Scientific Reports 10"
+ ],
+ "claves": [
+  "tardígrado",
+  "espacio",
+  "treinta",
+  "seis mil",
+  "calor"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si fueras tan resistente como un tardígrado, el osito de agua?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐻",
+    "💧"
+   ]
+  },
+  {
+   "texto": "Es un bichito de medio milímetro, con ocho patitas, que vive en el musgo.",
+   "tipo": "numero",
+   "valor": "0,5",
+   "unidad": "mm",
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "Osito de agua",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Su truco: cuando le falta agua, se seca, se encoge como un barril y casi apaga su cuerpo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛢️",
+    "💤"
+   ],
+   "rotulo": "Modo barril",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Así te mandan al espacio, sin traje. En dos mil siete lo probaron con tardígrados de verdad: aguantaron diez días.",
+   "tipo": "fecha",
+   "anio": "2007",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Misión espacial"
+  },
+  {
+   "texto": "Te meten en el fondo del océano con seis mil atmósferas de presión. Nada.",
+   "tipo": "numero",
+   "valor": "6.000",
+   "unidad": "atmósferas",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Ni se inmuta",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Te congelan durante treinta años. Te descongelan... y a seguir comiendo musgo.",
+   "tipo": "numero",
+   "valor": "30",
+   "unidad": "años congelado",
+   "emojis": [
+    "🧊"
+   ],
+   "rotulo": "Como nuevo",
+   "fondo": "nieve",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Parecerías un superhéroe imparable.",
+   "tipo": "sello",
+   "emojis": [
+    "🦸",
+    "💪"
+   ],
+   "sello": "¡INVENCIBLE!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero hay trampa. Todo eso solo funciona en modo barril, seco y dormido.",
+   "tipo": "duda",
+   "emojis": [
+    "🛢️",
+    "🤔"
+   ],
+   "sello": "¡OJO!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Despierto, un estudio vio que muchos no aguantan un día a unos treinta y siete grados.",
+   "tipo": "versus",
+   "emojis": [
+    "🚀",
+    "☀️"
+   ],
+   "rotulos": [
+    "Espacio: bien",
+    "Verano: fatal"
+   ],
+   "rotulo": "Punto débil"
+  },
+  {
+   "texto": "O sea: sobrevivirías al espacio, pero un verano en la playa te dejaría hecho polvo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "🥵"
+   ],
+   "rotulo": "Ironía total",
+   "fondo": "playa"
+  },
+  {
+   "texto": "¿Qué superpoder de animal querrías tú? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

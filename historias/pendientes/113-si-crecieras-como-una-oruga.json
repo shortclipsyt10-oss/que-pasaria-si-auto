@@ -1,0 +1,174 @@
+{
+ "id": "113-si-crecieras-como-una-oruga",
+ "titulo": "¿Y si crecieras como una oruga? 🐛",
+ "descripcion": "Multiplicar tu peso por dos mil en dos semanas y luego disolverte por dentro. Así de loco es ser oruga.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#mariposa",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "oruga",
+  "mariposa monarca",
+  "animales",
+  "metamorfosis"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿Y SI CRECIERAS COMO UNA ORUGA?",
+  "emojis": [
+   "🐛",
+   "🦋"
+  ]
+ },
+ "nota_veracidad": "La oruga de la mariposa monarca multiplica su masa unas 2.000 veces durante su fase de larva, que dura en torno a dos semanas, y muda la piel cuatro veces (Monarch Lab, Universidad de Minnesota). Lo primero que come suele ser la cáscara de su huevo. Dentro de la crisálida gran parte de sus tejidos se descomponen y se reorganizan a partir de grupos de células llamados discos imaginales. Pasar esas cifras a un bebé humano (3,5 kg x 2.000 = 7.000 kg) es un juego de escala, no biología real.",
+ "fuentes": [
+  "Monarch Lab, University of Minnesota, 'Monarch Life Cycle'",
+  "Smithsonian, 'Butterfly metamorphosis'",
+  "Cálculo propio: 3,5 kg x 2.000 = 7.000 kg"
+ ],
+ "claves": [
+  "oruga",
+  "dos mil",
+  "semanas",
+  "piel",
+  "mariposa"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si crecieras igual de rápido que una oruga?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐛",
+    "📈"
+   ]
+  },
+  {
+   "texto": "Naces, y lo primero que te comes es... tu propio cascarón. Para empezar con energía.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥚",
+    "😋"
+   ],
+   "rotulo": "Primer bocado",
+   "fondo": "bosque",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Después, a comer hojas sin parar. Día y noche. Es tu único trabajo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌿",
+    "🍃"
+   ],
+   "rotulo": "Comer y comer",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Una oruga monarca multiplica su peso por dos mil en solo unas dos semanas.",
+   "tipo": "numero",
+   "valor": "2.000",
+   "unidad": "veces más peso",
+   "emojis": [
+    "🐛"
+   ],
+   "rotulo": "En dos semanas",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Si tú nacieras con tres kilos y medio, acabarías pesando siete toneladas. ¡Más que un elefante!",
+   "tipo": "versus",
+   "emojis": [
+    "👶",
+    "🐘"
+   ],
+   "rotulos": [
+    "3,5 kg",
+    "7.000 kg"
+   ],
+   "rotulo": "Estirón total"
+  },
+  {
+   "texto": "Tu ropa no aguantaría. Pero tranquilo: cambiarías de piel cuatro veces, como quien cambia de pijama.",
+   "tipo": "lista",
+   "items": [
+    [
+     "👕",
+     "Piel 1"
+    ],
+    [
+     "🧥",
+     "Piel 2"
+    ],
+    [
+     "🥼",
+     "Piel 3... y 4"
+    ]
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Y entonces, de golpe, dejas de comer. Te cuelgas y te envuelves en una crisálida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛌",
+    "🫘"
+   ],
+   "rotulo": "Hora de la siesta",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Dentro pasa lo más raro: gran parte de tu cuerpo se deshace y se vuelve a montar desde cero.",
+   "tipo": "sello",
+   "emojis": [
+    "🧪",
+    "🔄"
+   ],
+   "sello": "¡REINICIO!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Unos diez días después, sales con alas de colores.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦋",
+    "🌈"
+   ],
+   "rotulo": "Nueva versión",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y lo mejor: la mariposa ya no crece nada más. Todo el estirón fue de oruga.",
+   "tipo": "sello",
+   "emojis": [
+    "🦋",
+    "🏆"
+   ],
+   "sello": "¡TACHÁN!",
+   "fondo": "bosque",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Te atreverías a ser oruga? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
