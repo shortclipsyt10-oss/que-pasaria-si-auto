@@ -1,0 +1,155 @@
+{
+ "id": "120-si-nevara-en-el-sahara",
+ "titulo": "¿Qué pasaría si nevara en el Sáhara? ❄️",
+ "descripcion": "Parece imposible, pero ya ha pasado. Y el Sáhara esconde un pasado verde que nadie se imagina.",
+ "hashtags": [
+  "#quepasariasi",
+  "#sahara",
+  "#desierto",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sáhara",
+  "nieve",
+  "desierto",
+  "clima"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿NIEVE EN EL SÁHARA?",
+  "emojis": [
+   "🏜️",
+   "❄️"
+  ]
+ },
+ "nota_veracidad": "El Sáhara mide unos nueve millones de kilómetros cuadrados, una superficie parecida a la de Estados Unidos o China. En Ain Sefra (Argelia), en el borde norte del desierto, nevó en 1979, 2016 y 2018, entre otras ocasiones (NASA Earth Observatory publicó imágenes de 2018). Las noches del desierto pueden bajar de cero grados porque el aire seco y el cielo despejado dejan escapar el calor. Durante el Periodo Húmedo Africano, aproximadamente entre hace 11.000 y 5.000 años, gran parte del Sáhara tenía lagos y pastos (deMenocal y Tierney, 2012, Nature Education). El satélite CALIPSO de la NASA estimó que unos 27,7 millones de toneladas de polvo del Sáhara caen cada año sobre la cuenca del Amazonas (Yu et al., 2015, Geophysical Research Letters). Que nevara en todo el desierto es una suposición del juego.",
+ "fuentes": [
+  "NASA Earth Observatory, 'Snow in the Sahara' (2018)",
+  "Yu et al. (2015), 'The fertilizing role of African dust in the Amazon rainforest', Geophys. Res. Lett. 42",
+  "deMenocal y Tierney (2012), 'Green Sahara: African Humid Periods Paced by Earth's Orbital Changes', Nature Education Knowledge"
+ ],
+ "claves": [
+  "nueve",
+  "nevó",
+  "cero",
+  "verde",
+  "Amazonas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana amaneciera nevando en el desierto del Sáhara?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🏜️",
+    "❄️"
+   ]
+  },
+  {
+   "texto": "Es el desierto cálido más grande del mundo: unos nueve millones de kilómetros cuadrados.",
+   "tipo": "numero",
+   "valor": "9.000.000",
+   "unidad": "km²",
+   "emojis": [
+    "🏜️"
+   ],
+   "rotulo": "Tamaño Sáhara",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Los camellos mirarían el cielo sin entender nada. ¿Arena blanca y fría?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐪",
+    "❄️"
+   ],
+   "rotulo": "¿Qué es esto?",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo más loco: ya ha pasado. En Ain Sefra, Argelia, nevó en mil novecientos setenta y nueve.",
+   "tipo": "fecha",
+   "anio": "1979",
+   "emojis": [
+    "☃️"
+   ],
+   "rotulo": "Ain Sefra, Argelia"
+  },
+  {
+   "texto": "Y volvió a nevar después, con dunas naranjas cubiertas de blanco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "🌨️"
+   ],
+   "rotulo": "Dunas nevadas",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "De noche, el desierto puede bajar de cero grados. El aire seco no guarda el calor.",
+   "tipo": "versus",
+   "emojis": [
+    "🥵",
+    "🥶"
+   ],
+   "rotulos": [
+    "Día: 40 °C",
+    "Noche: bajo 0 °C"
+   ],
+   "rotulo": "Desierto de contrastes"
+  },
+  {
+   "texto": "Eso sí, la nieve duraría muy poco. Al salir el sol, adiós muñeco de nieve.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "💧"
+   ],
+   "rotulo": "Se derrite rápido",
+   "fondo": "desierto",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y aún más sorprendente: hace unos diez mil años, el Sáhara era verde, con lagos, hipopótamos y jirafas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦛",
+    "🦒"
+   ],
+   "rotulo": "El Sáhara verde",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Hoy, su polvo cruza el océano y cada año abona el Amazonas.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🌳"
+   ],
+   "rotulo": "Del desierto a la selva",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "O sea, que el mayor desierto ayuda a crecer a la mayor selva.",
+   "tipo": "sello",
+   "emojis": [
+    "🏜️",
+    "🌳"
+   ],
+   "sello": "¡EQUIPO!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "¿Irías a hacer un muñeco de nieve al Sáhara? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

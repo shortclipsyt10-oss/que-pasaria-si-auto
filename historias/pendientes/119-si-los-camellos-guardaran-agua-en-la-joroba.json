@@ -1,0 +1,162 @@
+{
+ "id": "119-si-los-camellos-guardaran-agua-en-la-joroba",
+ "titulo": "¿Y si la joroba del camello fuera de agua? 🐪",
+ "descripcion": "Es uno de los mitos más famosos del mundo animal. Lo que hay de verdad dentro de la joroba es aún mejor.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#mitos",
+  "#camello",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "camello",
+  "joroba",
+  "mitos",
+  "desierto"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿AGUA EN LA JOROBA?",
+  "emojis": [
+   "🐪",
+   "💧"
+  ]
+ },
+ "nota_veracidad": "La joroba de los camellos y dromedarios es sobre todo grasa (puede pesar decenas de kilos, según el tamaño del animal), no un depósito de agua. Al concentrar la grasa en un solo sitio, el resto del cuerpo se refrigera mejor. Un camello deshidratado puede beber unos cien litros en unos diez minutos (Encyclopaedia Britannica; algunas fuentes citan hasta unos 130 litros en trece minutos). Sus glóbulos rojos son ovalados y toleran grandes cambios de agua sin romperse. Puede pasar muchos días sin beber según el calor y la comida, y aguantar perder hasta un 25-30 % de su agua corporal (Schmidt-Nielsen, 1959). Que la oxidación de la grasa produzca agua es cierto, pero respirar para quemarla también la gasta, así que no es una 'reserva de agua' real.",
+ "fuentes": [
+  "Schmidt-Nielsen (1959), 'The physiology of the camel', Scientific American 201",
+  "Encyclopaedia Britannica, 'Camel'",
+  "Smithsonian's National Zoo, 'Bactrian camel' "
+ ],
+ "claves": [
+  "grasa",
+  "mito",
+  "cien",
+  "ovalados",
+  "diez"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la joroba del camello estuviera llena de agua, como dice el mito?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐪",
+    "💧"
+   ]
+  },
+  {
+   "texto": "Imagina caminar por el desierto con una cantimplora gigante en la espalda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐪",
+    "🚰"
+   ],
+   "rotulo": "La cantimplora viviente",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Al trotar, el agua haría chof, chof, chof. Mareo asegurado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "😵‍💫"
+   ],
+   "rotulo": "Joroba con olas",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Pero la verdad es otra. La joroba no tiene agua. Es grasa.",
+   "tipo": "sello",
+   "emojis": [
+    "🐪",
+    "💧"
+   ],
+   "sello": "¡MITO!"
+  },
+  {
+   "texto": "Y es un truco genial: con la grasa en un solo sitio, el resto del cuerpo se enfría mejor.",
+   "tipo": "versus",
+   "emojis": [
+    "🐪",
+    "🧥"
+   ],
+   "rotulos": [
+    "Grasa arriba",
+    "Sin abrigo"
+   ],
+   "rotulo": "Aire acondicionado natural"
+  },
+  {
+   "texto": "Si pasa muchos días sin comer, la joroba se queda blanda y se cae hacia un lado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐫",
+    "😴"
+   ],
+   "rotulo": "Joroba desinflada",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "¿Y el agua? Un camello con sed puede beber unos cien litros en diez minutos.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "litros",
+   "emojis": [
+    "🪣"
+   ],
+   "rotulo": "En diez minutos"
+  },
+  {
+   "texto": "Eso es como beberse una bañera casi llena de un tirón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛁",
+    "🐪"
+   ],
+   "rotulo": "Sed de camello",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Él lo aguanta gracias a sus glóbulos rojos ovalados, que se estiran sin romperse.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🔴",
+     "Glóbulos ovalados"
+    ],
+    [
+     "🧈",
+     "Joroba de grasa"
+    ],
+    [
+     "🥵",
+     "Cuerpo que aguanta el calor"
+    ]
+   ]
+  },
+  {
+   "texto": "Así que el secreto del camello no está en la espalda… está en la sangre.",
+   "tipo": "sello",
+   "emojis": [
+    "🐪",
+    "🩸"
+   ],
+   "sello": "¡SORPRESA!",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Qué otro mito ponemos a prueba? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

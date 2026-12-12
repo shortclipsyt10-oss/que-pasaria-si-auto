@@ -1,0 +1,166 @@
+{
+ "id": "118-si-miraras-la-tierra-desde-la-luna",
+ "titulo": "¿Qué pasaría si miraras la Tierra desde la Luna? 🌍",
+ "descripcion": "Una Tierra enorme que nunca sale ni se pone, y que también tiene fases. El cielo lunar es rarísimo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#luna",
+  "#espacio",
+  "#astronomia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "luna",
+  "tierra",
+  "fases",
+  "luz cenicienta"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿LA TIERRA DESDE LA LUNA?",
+  "emojis": [
+   "🌍",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "El diámetro de la Tierra es unas 3,7 veces el de la Luna, así que desde la Luna se ve casi cuatro veces más ancha y con unas trece veces más superficie que la Luna llena vista desde aquí. Como la Luna tiene rotación sincrónica, desde un mismo punto de la cara visible la Tierra se queda casi fija en el cielo (solo oscila un poco por la libración); desde la cara oculta no se ve nunca. La Tierra muestra fases opuestas a las de la Luna: cuando aquí hay luna nueva, allí hay 'Tierra llena'. La luz cenicienta es la luz del Sol reflejada por la Tierra que ilumina la parte oscura de la Luna; Leonardo da Vinci la explicó hacia 1510 en el Códice Leicester. El 'Amanecer de la Tierra' es la foto del Apolo 8 (1968), tomada desde la órbita lunar mientras la nave se movía.",
+ "fuentes": [
+  "NASA Science, 'Earth's Moon: Facts' y 'Earthshine'",
+  "NASA, 'Earthrise' (Apolo 8, 1968)",
+  "Codex Leicester, Leonardo da Vinci (c. 1510), explicación de la luz cenicienta"
+ ],
+ "claves": [
+  "cuatro",
+  "fija",
+  "fases",
+  "llena",
+  "cenicienta"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si estuvieras en la Luna y miraras hacia la Tierra?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌍",
+    "🔭"
+   ]
+  },
+  {
+   "texto": "Lo primero: es enorme. Casi cuatro veces más ancha que la Luna llena.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "veces más ancha",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Una Tierra gigante",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Esperas a que se ponga… y no se pone. La Tierra se queda casi quieta en el cielo.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "📌"
+   ],
+   "sello": "¡NO SE MUEVE!",
+   "fondo": "luna"
+  },
+  {
+   "texto": "La Luna siempre nos enseña la misma cara. Desde la cara oculta, no la verías nunca.",
+   "tipo": "versus",
+   "emojis": [
+    "🌍",
+    "🌑"
+   ],
+   "rotulos": [
+    "Cara visible",
+    "Cara oculta"
+   ],
+   "rotulo": "Depende de dónde estés"
+  },
+  {
+   "texto": "Eso sí, la Tierra gira: verías pasar los continentes cada día.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌎",
+    "🌏"
+   ],
+   "rotulo": "Un globo que gira",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y tiene fases, como la Luna. Tierra creciente, Tierra menguante…",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌒",
+     "Creciente"
+    ],
+    [
+     "🌓",
+     "Media"
+    ],
+    [
+     "🌕",
+     "Llena"
+    ]
+   ]
+  },
+  {
+   "texto": "Lo curioso: cuando aquí hay luna nueva, allí brilla una Tierra llena, muy brillante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "✨"
+   ],
+   "rotulo": "Tierra llena",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Tanto brilla, que ilumina la parte oscura de la Luna con un resplandor gris.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌒",
+    "🔦"
+   ],
+   "rotulo": "Luz cenicienta",
+   "fondo": "noche",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Se llama luz cenicienta. Leonardo da Vinci ya la explicó hace más de quinientos años.",
+   "tipo": "fecha",
+   "anio": "1510",
+   "emojis": [
+    "🎨"
+   ],
+   "rotulo": "Leonardo lo sabía"
+  },
+  {
+   "texto": "Si esta noche la ves, es luz de la Tierra rebotando de vuelta.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "🌕"
+   ],
+   "sello": "¡ES NUESTRA LUZ!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "¿Te irías a ver la Tierra llena? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

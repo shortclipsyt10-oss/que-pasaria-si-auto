@@ -1,21 +1,20 @@
-# Aprendizajes (11/12/2026)
+# Aprendizajes (12/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 19 videos (001-019). 020 Luna (17,2 h) cuenta como señal de arranque; 021 océanos (15 h) aún marca 0.
-- Siguen siendo pocos datos (1.000-2.500 visitas por video), comentarios casi nulos. Casi todo llega el primer día y luego se frena.
+- Con más de 24 h: 20 videos (001-020). 021 océanos (16,7 h) aún no cuenta, pero es la señal de arranque más fuerte hasta ahora: 1.383 visitas (83/h) y 13 likes (0,9 %).
+- Siguen siendo pocos datos (1.000-2.500 visitas por video) y casi sin comentarios. Casi todo llega el primer día.
 
 ## Qué funciona
-- **Arranque**: 020 "vivir en la Luna" hizo 1.001 visitas en 17 h (58/h), aún mejor que 019 gravedad. Lo cercano y conocido (la Luna, la gravedad) entra muy bien el primer día. Corrige lo de ayer: "vivir en" no es flojo si el sitio es familiar (Luna sí, Venus no).
-- **Likes**: el cuerpo humano y "tú" siguen ganando: 012 Marte con "tú" (2,3 %), 003 dormir (2,1 %), 004 agujero (1,9 %), 017 pez (1,8 %).
-- Títulos cortos con "tú" en segunda persona y una situación concreta.
+- **Arranque**: los temas cercanos y visuales de la Tierra (021 océanos, 020 Luna, 019 gravedad) entran muy rápido el primer día.
+- **Likes**: cuerpo humano / animal + "tú" sigue ganando: 012 Marte con "tú" (2,3 %), 003 dormir (2,1 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %).
+- Títulos cortos en segunda persona con una situación concreta ("¿Y si tuvieras…?").
 
 ## Qué funciona peor
-- **019 gravedad** se frenó tras el primer día (929 a 17 h → 1.071 a 41 h): buen gancho, poca cola.
-- Likes bajos en 020 Luna (0,4 %), 018 dinosaurios (0,7 %) y 008 agujero negro (0,7 %): muchas visitas pero no convencen. Probablemente falta un remate sorprendente al final.
-- Espacio lejano/destructivo (006 Sol, 008 agujero negro, 016 Venus) sigue abajo en visitas.
+- **020 Luna se ha frenado**: 1.001 visitas a 17 h → 1.005 a 41 h, y solo 4 likes (0,4 %). Gran gancho, cero cola y nada de likes: el guion probablemente era una lista de datos sin sorpresa final.
+- Likes bajos también en 018 dinosaurios y 008 agujero negro (0,7 %). Espacio lejano/destructivo (006, 008, 016) sigue abajo en visitas.
 
-## Qué hago distinto hoy (109-114)
-- 4 en la línea ganadora: un día sin beber agua (109, cuerpo + "tú"), la Luna el doble de cerca (110, Luna cercana + Tierra visual), resistente como un tardígrado (111, animal + "tú"), crecer como una oruga (113, animal + "tú").
-- 2 pruebas: cocer un huevo en el Everest (112, primera de cocina + física) y fútbol en la Luna (114, primera de deporte).
-- Todos con un giro final claro (el tardígrado muere de calor en verano, el huevo sale medio crudo, el primer deporte lunar fue el golf) para intentar subir los likes.
-- Mañana: comparar likes de 020 y 021 con 24 h; ver si las mini-historias con giro final mejoran el ratio.
+## Qué hago distinto hoy (115-120)
+- 4 en la línea ganadora (animal/cuerpo + "tú", con giro final): aguantar la respiración como un zifio (115, remate: tú también tienes reflejo de inmersión), ojos de búho (116, remate: lo útil es el cuello), vivir 200 años como una ballena (117, línea de tiempo personal + arpón del siglo XIX), mirar la Tierra desde la Luna (118, Luna cercana pero con un dato que puedes comprobar esta noche: la luz cenicienta).
+- 2 pruebas: primer "mito" animal (119, la joroba del camello) y primer tema de clima/geografía (120, nieve en el Sáhara).
+- Todos acaban en un giro que te conecta contigo o con algo que puedes ver, para intentar subir likes.
+- Mañana: medir 021 con 24 h y ver si 109-114 (giro final) mejoran el ratio de likes cuando se publiquen.

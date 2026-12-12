@@ -1,0 +1,167 @@
+{
+ "id": "116-si-tuvieras-los-ojos-de-un-buho",
+ "titulo": "¿Y si tuvieras los ojos de un búho? 🦉",
+ "descripcion": "Ojos del tamaño de naranjas, visión nocturna… y un pequeño problema: no podrías moverlos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#buho",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "búho",
+  "ojos",
+  "visión nocturna",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿OJOS DE BÚHO?",
+  "emojis": [
+   "🦉",
+   "👀"
+  ]
+ },
+ "nota_veracidad": "Los ojos de muchos búhos ocupan una gran parte del cráneo; la comparación habitual (Audubon, Cornell Lab) es que, en proporción, unos ojos humanos así serían del tamaño de pomelos o naranjas grandes. Sus ojos tienen forma de tubo, sujetos por anillos óseos llamados esclerales, y no pueden girar en la cuenca. Compensan girando la cabeza hasta unos 270 grados, gracias a catorce vértebras cervicales y adaptaciones de los vasos sanguíneos (de Kok-Mercado et al., 2013, Science; los humanos tenemos siete). Su retina tiene muchísimos bastones, lo que les da gran sensibilidad con poca luz; las cifras exactas de 'cuántas veces mejor' varían según especie y fuente, por eso no damos una. Aplicarlo a una persona es solo un juego.",
+ "fuentes": [
+  "de Kok-Mercado et al. (2013), 'Adaptations of the owl's cervical & cephalic arteries', Science 339 (Johns Hopkins)",
+  "Cornell Lab of Ornithology, 'All About Birds': ojos de los búhos",
+  "National Audubon Society, 'How Owls See' "
+ ],
+ "claves": [
+  "naranjas",
+  "tubo",
+  "doscientos",
+  "catorce",
+  "siete"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras con los ojos de un búho?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦉",
+    "👀"
+   ]
+  },
+  {
+   "texto": "Lo primero, el espejo. En proporción, tus ojos serían del tamaño de dos naranjas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍊",
+    "🍊"
+   ],
+   "rotulo": "Ojos XXL",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Por la noche, verías el bosque casi como de día. Su retina está hecha para la poca luz.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🌲"
+   ],
+   "rotulo": "Visión nocturna",
+   "fondo": "bosque",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero hay un problema. Los ojos del búho tienen forma de tubo y están fijos. No se mueven ni un milímetro.",
+   "tipo": "sello",
+   "emojis": [
+    "👁️",
+    "🔒"
+   ],
+   "sello": "¡FIJOS!"
+  },
+  {
+   "texto": "Para leer este texto tendrías que mover toda la cabeza. Arriba, abajo, izquierda…",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "😵‍💫"
+   ],
+   "rotulo": "Leer es un ejercicio",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Por eso el búho gira la cabeza hasta doscientos setenta grados. Casi una vuelta entera.",
+   "tipo": "numero",
+   "valor": "270",
+   "unidad": "grados",
+   "emojis": [
+    "🦉"
+   ],
+   "rotulo": "Cuello giratorio",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "¿Su secreto? Tiene catorce vértebras en el cuello. Tú solo tienes siete.",
+   "tipo": "versus",
+   "emojis": [
+    "🦉",
+    "🧍"
+   ],
+   "rotulos": [
+    "14 vértebras",
+    "7 vértebras"
+   ],
+   "rotulo": "Cuello contra cuello"
+  },
+  {
+   "texto": "Con tu cuello humano, vivirías mirando siempre al frente.",
+   "tipo": "emoji",
+   "emojis": [
+    "➡️",
+    "😐"
+   ],
+   "rotulo": "Siempre de frente",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Para mirar a tu compañero, tendrías que girarte entero, con silla y todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "🔄"
+   ],
+   "rotulo": "Giro completo",
+   "fondo": "casa",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Al final, lo más útil del búho no son los ojos… es el cuello.",
+   "tipo": "sello",
+   "emojis": [
+    "🦉",
+    "🏆"
+   ],
+   "sello": "¡CUELLO!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "¿Con qué animal cambiarías tus ojos? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

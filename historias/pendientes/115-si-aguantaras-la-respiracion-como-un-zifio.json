@@ -1,0 +1,172 @@
+{
+ "id": "115-si-aguantaras-la-respiracion-como-un-zifio",
+ "titulo": "¿Y si aguantaras la respiración como una ballena? 🐋",
+ "descripcion": "Más de tres horas bajo el agua sin respirar. Y el truco que lo hace posible… tú también lo tienes un poquito.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#ballenas",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ballena",
+  "zifio",
+  "respiración",
+  "apnea",
+  "cuerpo humano"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿3 HORAS SIN RESPIRAR?",
+  "emojis": [
+   "🐋",
+   "🫁"
+  ]
+ },
+ "nota_veracidad": "Una persona sin entrenar aguanta normalmente entre treinta segundos y un minuto y medio. El zifio de Cuvier tiene el récord de buceo de los mamíferos: una inmersión de 222 minutos registrada en 2017 (Quick et al., 2020, Journal of Experimental Biology) y bajadas de casi tres mil metros (Schorr et al., 2014, PLoS ONE). Los mamíferos buceadores guardan gran parte del oxígeno en la mioglobina de los músculos, con concentraciones muy superiores a las humanas, por eso su carne es casi negra. El reflejo de inmersión (bradicardia al mojar la cara con agua fría) existe en humanos, aunque es mucho más débil. Imaginar a una persona con estas capacidades es solo un juego.",
+ "fuentes": [
+  "Quick et al. (2020), 'Extreme diving in mammals: first estimates of behavioural aerobic dive limits in Cuvier's beaked whales', J. Exp. Biol. 223",
+  "Schorr et al. (2014), 'First long-term behavioral records from Cuvier's beaked whales', PLoS ONE 9",
+  "Godek y Freeman (2022), 'Physiology, Diving Reflex', StatPearls (NCBI)"
+ ],
+ "claves": [
+  "zifio",
+  "tres",
+  "mioglobina",
+  "corazón",
+  "reflejo"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras aguantar la respiración como una ballena?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐋",
+    "🫁"
+   ]
+  },
+  {
+   "texto": "Ahora mismo, tú aguantas más o menos un minuto. Luego tu cuerpo grita: ¡aire!",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "minuto",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "Tu récord normal",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El campeón no es la ballena azul. Es el zifio de Cuvier, una ballena casi desconocida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🏆"
+   ],
+   "rotulo": "El campeón secreto",
+   "fondo": "mar"
+  },
+  {
+   "texto": "En dos mil diecisiete midieron una inmersión suya de doscientos veintidós minutos. ¡Más de tres horas sin respirar!",
+   "tipo": "numero",
+   "valor": "222",
+   "unidad": "minutos",
+   "emojis": [
+    "🐋"
+   ],
+   "rotulo": "Récord de buceo",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Con ese pulmón, te tiras al agua después de desayunar… y sales a la hora de comer.",
+   "tipo": "versus",
+   "emojis": [
+    "🥐",
+    "🍝"
+   ],
+   "rotulos": [
+    "Entras",
+    "Sales"
+   ],
+   "rotulo": "Un solo chapuzón"
+  },
+  {
+   "texto": "Bajarías a casi tres kilómetros de profundidad, donde nunca llega la luz.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌑",
+    "🦑"
+   ],
+   "rotulo": "Oscuridad total",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ]
+  },
+  {
+   "texto": "¿El truco? Guardan el oxígeno en los músculos, en una proteína llamada mioglobina.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💪",
+     "Oxígeno en el músculo"
+    ],
+    [
+     "🫁",
+     "Pulmones pequeños"
+    ],
+    [
+     "🐢",
+     "Corazón lento"
+    ]
+   ]
+  },
+  {
+   "texto": "Tienen tanta, que su carne es casi negra.",
+   "tipo": "sello",
+   "emojis": [
+    "🥩",
+    "⚫"
+   ],
+   "sello": "¡NEGRA!"
+  },
+  {
+   "texto": "Y aquí viene lo bueno: tú también tienes un poquito de ese truco.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "🫵"
+   ],
+   "rotulo": "Atención",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Si metes la cara en agua fría, tu corazón late más despacio para ahorrar oxígeno. Se llama reflejo de inmersión.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫀",
+    "🧊"
+   ],
+   "rotulo": "Reflejo de inmersión",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así que, en el fondo, llevas una pequeña ballena dentro. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "117-si-vivieras-tanto-como-una-ballena-de-groenlandia",
+ "titulo": "¿Y si vivieras 200 años como una ballena? 🐋",
+ "descripcion": "Hay ballenas que nadaban en el siglo XIX y llegaron al XXI. ¿Qué habrías visto tú en doscientos años?",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#ballenas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ballena de Groenlandia",
+  "longevidad",
+  "tiburón de Groenlandia",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿200 AÑOS DE VIDA?",
+  "emojis": [
+   "🐋",
+   "🎂"
+  ]
+ },
+ "nota_veracidad": "La ballena de Groenlandia es el mamífero más longevo conocido: un ejemplar se estimó en unos 211 años mediante la racemización de aminoácidos del ojo (George et al., 1999, Canadian Journal of Zoology). En 2007 se encontró en una ballena cazada en Alaska una punta de arpón fabricada a finales del siglo XIX, prueba de que tenía más de cien años. El tiburón de Groenlandia se estimó en 392 ± 120 años con datación por radiocarbono del cristalino (Nielsen et al., 2016, Science); la cifra tiene mucha incertidumbre, por eso decimos 'unos cuatrocientos'. Las fechas de inventos son aproximadas y solo ilustran el paso del tiempo.",
+ "fuentes": [
+  "George et al. (1999), 'Age and growth estimates of bowhead whales via aspartic acid racemization', Can. J. Zool. 77",
+  "Nielsen et al. (2016), 'Eye lens radiocarbon reveals centuries of longevity in the Greenland shark', Science 353",
+  "NOAA Fisheries, 'Bowhead Whale' "
+ ],
+ "claves": [
+  "doscientos",
+  "arpón",
+  "tren",
+  "tiburón",
+  "cuatrocientos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si vivieras tanto como una ballena de Groenlandia? Unos doscientos años.",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐋",
+    "🎂"
+   ]
+  },
+  {
+   "texto": "Es el mamífero más longevo. Un ejemplar llegó, según los cálculos, a doscientos once años.",
+   "tipo": "numero",
+   "valor": "211",
+   "unidad": "años",
+   "emojis": [
+    "🐋"
+   ],
+   "rotulo": "Récord de los mamíferos",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Imagina que naces en mil ochocientos veinte. Para viajar, caballos y barcos de vela.",
+   "tipo": "fecha",
+   "anio": "1820",
+   "emojis": [
+    "🐴"
+   ],
+   "rotulo": "Tu nacimiento"
+  },
+  {
+   "texto": "De niño ves tu primer tren de vapor. ¡Qué ruido!",
+   "tipo": "emoji",
+   "emojis": [
+    "🚂",
+    "😲"
+   ],
+   "rotulo": "Tu primer tren",
+   "fondo": "campo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "A los sesenta y seis llega el primer coche. A los ochenta y tres, el primer avión.",
+   "tipo": "versus",
+   "emojis": [
+    "🚗",
+    "✈️"
+   ],
+   "rotulos": [
+    "Coche",
+    "Avión"
+   ],
+   "rotulo": "Y aún eres joven"
+  },
+  {
+   "texto": "A los ciento cuarenta y nueve, ves por la tele a alguien pisar la Luna.",
+   "tipo": "fecha",
+   "anio": "1969",
+   "emojis": [
+    "🌕"
+   ],
+   "rotulo": "Ya tienes 149 años",
+   "fondo": "casa",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Y hoy, con más de doscientos años, aprendes a usar el móvil. Bueno, lo intentas.",
+   "tipo": "emoji",
+   "emojis": [
+    "📱",
+    "🤔"
+   ],
+   "rotulo": "Tecnología nueva",
+   "fondo": "casa",
+   "personajes": [
+    "anciano",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Cómo sabemos que es real? En dos mil siete encontraron en una ballena una punta de arpón del siglo diecinueve.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🔱"
+   ],
+   "rotulo": "La prueba",
+   "fondo": "mar",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Llevaba más de cien años nadando con ella dentro, como un recuerdo.",
+   "tipo": "sello",
+   "emojis": [
+    "🐋",
+    "🕰️"
+   ],
+   "sello": "¡+100 AÑOS!"
+  },
+  {
+   "texto": "Pero ni siquiera es la campeona. El tiburón de Groenlandia podría vivir unos cuatrocientos años.",
+   "tipo": "numero",
+   "valor": "400",
+   "unidad": "años",
+   "emojis": [
+    "🦈"
+   ],
+   "rotulo": "El verdadero abuelo",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "¿Qué harías tú con doscientos años? Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
