@@ -1,0 +1,171 @@
+{
+ "id": "122-si-pudieras-regenerarte-como-un-ajolote",
+ "titulo": "¿Y si pudieras regenerarte como un ajolote? 🦎",
+ "descripcion": "Al ajolote le vuelven a crecer las patas, la cola y hasta trozos del corazón. Y tú tienes un órgano que hace algo parecido.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ajolote",
+  "#animales",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ajolote",
+  "regeneración",
+  "hígado",
+  "animales",
+  "cuerpo humano"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿TE VUELVE A CRECER?",
+  "emojis": [
+   "🦎",
+   "✨"
+  ]
+ },
+ "nota_veracidad": "El ajolote (Ambystoma mexicanum) puede regenerar patas completas, la cola, la médula espinal y partes del corazón, el cerebro y los ojos (Joven et al., 2019). Vive de forma natural en los canales de Xochimilco (México) y está en peligro crítico según la UICN. El hígado humano es el único órgano interno que recupera su masa tras perder gran parte; en donantes vivos se puede extirpar más de la mitad y recupera casi todo su volumen en semanas o pocos meses (Michalopoulos, 2007). Que una persona se regenere como un ajolote es solo un juego, y no está claro que eso alargara la vida.",
+ "fuentes": [
+  "Joven, Elewa y Simon (2019), 'Model systems for regeneration: salamanders', Development 146",
+  "Michalopoulos (2007), 'Liver regeneration', Journal of Cellular Physiology 213",
+  "UICN, Lista Roja: Ambystoma mexicanum (en peligro crítico)"
+ ],
+ "claves": [
+  "ajolote",
+  "pata",
+  "corazón",
+  "hígado",
+  "mitad"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras regenerarte como un ajolote?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦎",
+    "✨"
+   ]
+  },
+  {
+   "texto": "El ajolote es un anfibio mexicano que parece estar sonriendo siempre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦎",
+    "😊"
+   ],
+   "rotulo": "El ajolote",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Su superpoder: si pierde una pata, le vuelve a crecer entera. Con huesos, músculos y nervios.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🦴",
+     "Huesos"
+    ],
+    [
+     "💪",
+     "Músculos"
+    ],
+    [
+     "⚡",
+     "Nervios"
+    ]
+   ]
+  },
+  {
+   "texto": "Y no solo patas: también la cola, partes del corazón y hasta trozos del cerebro.",
+   "tipo": "sello",
+   "emojis": [
+    "🫀",
+    "🧠"
+   ],
+   "sello": "¡RECAMBIO!"
+  },
+  {
+   "texto": "Ahora imagina que tú pudieras. Un golpe jugando al fútbol… y en unas semanas, como nuevo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚽",
+    "🩹"
+   ],
+   "rotulo": "Modo ajolote",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Se te cae un diente de adulto… y te sale otro. Una y otra vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦷",
+    "🔁"
+   ],
+   "rotulo": "Dientes infinitos",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Vivirías para siempre? Probablemente no. Regenerarse no es lo mismo que no envejecer.",
+   "tipo": "duda",
+   "emojis": [
+    "👴"
+   ],
+   "sello": "¿ETERNO?"
+  },
+  {
+   "texto": "Pero aquí viene lo mejor: tú ya tienes un órgano que lo hace.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "🫵"
+   ],
+   "rotulo": "Atención",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Tu hígado. Aunque los médicos quiten más de la mitad, vuelve a crecer casi entero en unas semanas.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "%",
+   "emojis": [
+    "🩺"
+   ],
+   "rotulo": "Hígado que vuelve",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Por eso los científicos estudian al ajolote: quieren aprender su truco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "🦎"
+   ],
+   "rotulo": "El gran secreto",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que tu hígado es, literalmente, tu parte más ajolote. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "121-si-la-gravedad-fuera-el-doble",
+ "titulo": "¿Qué pasaría si la gravedad de la Tierra fuera el doble? 🏋️",
+ "descripcion": "Te despiertas pesando el doble y tu salto se queda en la mitad. Y lo más curioso: tú ya has visitado ese planeta.",
+ "hashtags": [
+  "#quepasariasi",
+  "#gravedad",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "gravedad",
+  "física",
+  "fuerza g",
+  "montaña rusa"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿GRAVEDAD DOBLE?",
+  "emojis": [
+   "🌍",
+   "🏋️"
+  ]
+ },
+ "nota_veracidad": "Con el doble de gravedad, el peso se duplica y la altura de un salto con el mismo impulso se reduce a la mitad (h = v²/2g). Subir la sangre a la cabeza exige más presión; los pilotos de caza usan trajes anti-g para aguantar varias g. La idea de que las montañas serían más bajas viene de que la altura máxima de una montaña es aproximadamente inversamente proporcional a la gravedad (Weisskopf, 1975), pero es una estimación simplificada. Las montañas rusas suelen dar picos de unas 3-4 g durante instantes (Pendrill, 2005). Que la gravedad cambie de golpe es solo un juego.",
+ "fuentes": [
+  "Weisskopf (1975), 'Of Atoms, Mountains, and Stars: A Study in Qualitative Physics', Science 187",
+  "Pendrill (2005), 'Rollercoaster loop shapes', Physics Education 40",
+  "NASA Glenn Research Center, 'Gravitational acceleration' (Beginner's Guide)"
+ ],
+ "claves": [
+  "doble",
+  "cien",
+  "mitad",
+  "montañas",
+  "rusa"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana la gravedad de la Tierra fuera el doble?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌍",
+    "🏋️"
+   ]
+  },
+  {
+   "texto": "Te despiertas y la cama cruje. Si pesabas cincuenta kilos, ahora pesas cien.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "kg",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Tu peso nuevo",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Levantarte es como cargar a otra persona a la espalda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎒",
+    "🥵"
+   ],
+   "rotulo": "Peso doble",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Tu corazón también lo nota: subir la sangre hasta la cabeza cuesta mucho más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫀",
+    "🧠"
+   ],
+   "rotulo": "Corazón a tope",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Y saltar? Con el mismo impulso, tu salto llegaría solo a la mitad de altura.",
+   "tipo": "versus",
+   "emojis": [
+    "🦘",
+    "🐌"
+   ],
+   "rotulos": [
+    "Antes",
+    "Ahora"
+   ],
+   "rotulo": "Tu salto"
+  },
+  {
+   "texto": "Si se te cae el vaso del desayuno, llega al suelo antes. No hay tiempo para atraparlo.",
+   "tipo": "sello",
+   "emojis": [
+    "🥛",
+    "💥"
+   ],
+   "sello": "¡CRASH!"
+  },
+  {
+   "texto": "Los pilotos de caza ya lo viven en los giros: sienten varias veces su peso.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "👨‍✈️"
+   ],
+   "rotulo": "Fuerzas g",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Según algunos cálculos, con el tiempo las montañas serían más bajas: la roca no aguantaría tanto peso.",
+   "tipo": "duda",
+   "emojis": [
+    "⛰️"
+   ],
+   "sello": "¿MÁS BAJAS?"
+  },
+  {
+   "texto": "Pero aquí viene lo curioso: tú ya has estado en ese planeta.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "🫵"
+   ],
+   "rotulo": "Atención",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En una montaña rusa, por un instante, puedes sentir tres o cuatro veces tu peso.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "g",
+   "emojis": [
+    "🎢"
+   ],
+   "rotulo": "Montaña rusa",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así que, cuando grites en la bajada, estás visitando un planeta gigante. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

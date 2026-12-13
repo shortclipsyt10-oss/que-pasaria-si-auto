@@ -1,0 +1,160 @@
+{
+ "id": "125-si-la-tierra-fuera-hueca",
+ "titulo": "¿Qué pasaría si la Tierra estuviera hueca por dentro? 🌍",
+ "descripcion": "Un astrónomo famoso lo creyó de verdad. Dentro flotarías… pero un hombre pesó la Tierra en un cobertizo y lo cambió todo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierrahueca",
+  "#mitos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tierra hueca",
+  "mitos",
+  "gravedad",
+  "núcleo",
+  "historia de la ciencia"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿TIERRA HUECA?",
+  "emojis": [
+   "🌍",
+   "🕳️"
+  ]
+ },
+ "nota_veracidad": "Edmond Halley propuso en 1692 una Tierra formada por capas concéntricas con espacios huecos, para explicar cambios del campo magnético. Según el teorema de la capa de Newton, dentro de una cáscara esférica uniforme la gravedad neta de la cáscara es cero, así que flotarías. Henry Cavendish midió en 1798 la densidad media de la Tierra (unas 5,5 veces la del agua) con una balanza de torsión y bolas de plomo, más del doble que las rocas de la superficie (unos 2,7). Las ondas sísmicas revelaron el núcleo; Inge Lehmann descubrió el núcleo interno sólido en 1936. Anzellini et al. (2013) estimaron unos 6.000 °C en el núcleo, comparable a la superficie del Sol (unos 5.500 °C). El interior hueco es un mito.",
+ "fuentes": [
+  "Halley (1692), 'An account of the cause of the change of the variation of the magnetical needle', Philosophical Transactions 16",
+  "Cavendish (1798), 'Experiments to determine the density of the Earth', Philosophical Transactions 88",
+  "Anzellini et al. (2013), 'Melting of iron at Earth's inner core boundary based on fast X-ray diffraction', Science 340"
+ ],
+ "claves": [
+  "Halley",
+  "flotas",
+  "Cavendish",
+  "densa",
+  "hierro"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra estuviera hueca por dentro?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌍",
+    "🕳️"
+   ]
+  },
+  {
+   "texto": "En mil seiscientos noventa y dos, el astrónomo Edmond Halley propuso una Tierra con capas huecas.",
+   "tipo": "fecha",
+   "anio": "1692",
+   "emojis": [
+    "🔭"
+   ],
+   "rotulo": "Edmond Halley",
+   "fondo": "pueblo",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Imagina que bajas por una cueva enorme hasta llegar al interior.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔦",
+    "🕳️"
+   ],
+   "rotulo": "Hacia dentro",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Sorpresa: allí dentro no hay arriba ni abajo. La gravedad de la cáscara se anula… y flotas.",
+   "tipo": "sello",
+   "emojis": [
+    "🧑‍🚀",
+    "🎈"
+   ],
+   "sello": "¡FLOTAS!"
+  },
+  {
+   "texto": "Lo demostró Isaac Newton: dentro de una esfera hueca, nada te atrae.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍎",
+    "📐"
+   ],
+   "rotulo": "Teorema de Newton",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero hay un problema: la Tierra pesa demasiado.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "⚖️"
+   ],
+   "sello": "¡PESA!"
+  },
+  {
+   "texto": "En mil setecientos noventa y ocho, Henry Cavendish la pesó con bolas de plomo en un cobertizo.",
+   "tipo": "fecha",
+   "anio": "1798",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Henry Cavendish",
+   "fondo": "casa",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Resultado: la Tierra es cinco veces y media más densa que el agua. Demasiado para estar hueca.",
+   "tipo": "numero",
+   "valor": "5,5",
+   "unidad": "veces el agua",
+   "emojis": [
+    "🪨"
+   ],
+   "rotulo": "Densidad de la Tierra"
+  },
+  {
+   "texto": "Y las ondas de los terremotos lo confirmaron: en el centro hay un núcleo de hierro.",
+   "tipo": "emoji",
+   "emojis": [
+    "📈",
+    "🔴"
+   ],
+   "rotulo": "Núcleo de hierro",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Tan caliente como la superficie del Sol: unos seis mil grados.",
+   "tipo": "numero",
+   "valor": "6.000",
+   "unidad": "°C",
+   "emojis": [
+    "🔥"
+   ],
+   "rotulo": "Centro de la Tierra",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "No hay un mundo escondido dentro… pero sí un corazón de hierro al rojo vivo. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

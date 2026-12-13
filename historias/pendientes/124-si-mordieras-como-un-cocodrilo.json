@@ -1,0 +1,161 @@
+{
+ "id": "124-si-mordieras-como-un-cocodrilo",
+ "titulo": "¿Qué pasaría si mordieras con la fuerza de un cocodrilo? 🐊",
+ "descripcion": "Más de mil seiscientos kilos de mordida. Pero el cocodrilo tiene un punto débil que te va a sorprender.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cocodrilo",
+  "#animales",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cocodrilo",
+  "mordida",
+  "dientes",
+  "animales",
+  "cuerpo humano"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿MORDIDA DE COCODRILO?",
+  "emojis": [
+   "🐊",
+   "🦷"
+  ]
+ },
+ "nota_veracidad": "Erickson et al. (2012) midieron en un cocodrilo marino una mordida de unos 16.400 newtons (unos 1.670 kg de fuerza), la mayor medida en un animal vivo. La fuerza máxima de mordida humana en las muelas suele estar entre unos 300 y 900 newtons según la persona (Koc et al., 2010); 'unos setenta kilos' es una aproximación. Los caimanes pueden reemplazar cada diente hasta unas 50 veces (Wu et al., 2013). Los músculos que abren la mandíbula de los cocodrilos son débiles, y por eso los manejadores sujetan la boca cerrada con cinta. Que tus dientes se rompieran es una suposición razonable, no un experimento.",
+ "fuentes": [
+  "Erickson et al. (2012), 'Insights into the ecology and evolutionary success of crocodilians revealed through bite-force and tooth-pressure experimentation', PLoS ONE 7",
+  "Wu et al. (2013), 'Specialized stem cell niche enables repetitive renewal of alligator teeth', PNAS 110",
+  "Koc, Dogan y Bek (2010), 'Bite force and influential factors on bite force measurements', European Journal of Dentistry 4"
+ ],
+ "claves": [
+  "setenta",
+  "mil",
+  "seiscientos",
+  "cincuenta",
+  "débiles"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mordieras con la fuerza de un cocodrilo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐊",
+    "🦷"
+   ]
+  },
+  {
+   "texto": "Ahora mismo, tus muelas aprietan con unos setenta kilos de fuerza. Nada mal.",
+   "tipo": "numero",
+   "valor": "70",
+   "unidad": "kg",
+   "emojis": [
+    "🦷"
+   ],
+   "rotulo": "Tu mordida",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El cocodrilo marino aprieta con más de mil seiscientos kilos. ¡Como tener un coche encima!",
+   "tipo": "numero",
+   "valor": "1.600",
+   "unidad": "kg",
+   "emojis": [
+    "🐊"
+   ],
+   "rotulo": "Cocodrilo marino",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Es la mordida más fuerte jamás medida en un animal vivo.",
+   "tipo": "sello",
+   "emojis": [
+    "🐊",
+    "🏆"
+   ],
+   "sello": "¡RÉCORD!"
+  },
+  {
+   "texto": "Con esa mandíbula, el desayuno cambia: partes nueces y cocos sin cascanueces.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥥",
+    "🌰"
+   ],
+   "rotulo": "Desayuno extremo",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "El problema: tus dientes. Probablemente se romperían antes que el coco.",
+   "tipo": "duda",
+   "emojis": [
+    "🦷",
+    "💥"
+   ],
+   "sello": "¿CRAC?"
+  },
+  {
+   "texto": "Su primo, el caimán, tiene la solución: cambia cada diente hasta unas cincuenta veces.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "veces",
+   "emojis": [
+    "🦷"
+   ],
+   "rotulo": "Dientes de recambio",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Tú solo tienes dos juegos: los de leche y los definitivos.",
+   "tipo": "versus",
+   "emojis": [
+    "🍼",
+    "🦷"
+   ],
+   "rotulos": [
+    "Leche",
+    "Definitivos"
+   ],
+   "rotulo": "Tus dientes"
+  },
+  {
+   "texto": "Y aquí viene lo más curioso: los músculos que abren su boca son muy débiles.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "🐊"
+   ],
+   "rotulo": "Punto débil",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Por eso los cuidadores le mantienen la boca cerrada con simple cinta adhesiva.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐊",
+    "🩹"
+   ],
+   "rotulo": "Cerrar es fácil",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Morder fuerte, sí. Abrir la boca con fuerza, ni de broma. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "123-si-fueras-en-coche-hasta-el-sol",
+ "titulo": "¿Qué pasaría si pudieras ir en coche hasta el Sol? 🚗",
+ "descripcion": "Depósito lleno, música y cien kilómetros por hora. Spoiler: no llegarías tú… y el Sol que ves ahora ya es del pasado.",
+ "hashtags": [
+  "#quepasariasi",
+  "#sol",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sol",
+  "viaje",
+  "distancia",
+  "espacio",
+  "luz"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿EN COCHE AL SOL?",
+  "emojis": [
+   "🚗",
+   "☀️"
+  ]
+ },
+ "nota_veracidad": "La distancia media Tierra-Sol es de unos 150 millones de km; a 100 km/h sin parar son 1,5 millones de horas, unos 171 años. La Luna está a 384.400 km de media: unos 160 días a 100 km/h. Con un consumo de 6 litros cada 100 km saldrían unos 9 millones de litros, unas tres piscinas olímpicas y media (2,5 millones de litros cada una). La sonda Parker Solar Probe de la NASA alcanzó unos 692.000 km/h en diciembre de 2024. La luz tarda unos 8 minutos y 20 segundos en llegar del Sol. Ir en coche por el espacio es, obviamente, imposible: es solo una forma de imaginar las distancias. Nunca hay que mirar el Sol directamente.",
+ "fuentes": [
+  "NASA Science, 'Sun: Facts' (distancia y tiempo de la luz)",
+  "NASA (2024), 'NASA's Parker Solar Probe makes history with closest pass to Sun'",
+  "NASA Science, 'Moon: Facts' (distancia media 384.400 km)"
+ ],
+ "claves": [
+  "Luna",
+  "ciento",
+  "setenta",
+  "ocho",
+  "pasado"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras ir en coche hasta el Sol?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🚗",
+    "☀️"
+   ]
+  },
+  {
+   "texto": "Llenas el depósito, pones música y arrancas a cien kilómetros por hora. Sin parar nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "🎶"
+   ],
+   "rotulo": "¡En marcha!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Primera parada: la Luna. Llegas después de unos ciento sesenta días al volante.",
+   "tipo": "numero",
+   "valor": "160",
+   "unidad": "días",
+   "emojis": [
+    "🌕"
+   ],
+   "rotulo": "Hasta la Luna",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Pero el Sol está muchísimo más lejos: a ciento cincuenta millones de kilómetros.",
+   "tipo": "numero",
+   "valor": "150.000.000",
+   "unidad": "km",
+   "emojis": [
+    "☀️"
+   ],
+   "rotulo": "Hasta el Sol",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Cuánto tardas? Ciento setenta y un años.",
+   "tipo": "numero",
+   "valor": "171",
+   "unidad": "años",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Tiempo de viaje",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Saldrías tú… y llegarían tus tataranietos, preguntando desde atrás: ¿falta mucho?",
+   "tipo": "emoji",
+   "emojis": [
+    "👶",
+    "❓"
+   ],
+   "rotulo": "¿Falta mucho?",
+   "fondo": "espacio",
+   "personajes": [
+    "anciano",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Gastarías unos nueve millones de litros de gasolina. Más de tres piscinas olímpicas.",
+   "tipo": "numero",
+   "valor": "9.000.000",
+   "unidad": "litros",
+   "emojis": [
+    "⛽"
+   ],
+   "rotulo": "Gasolina"
+  },
+  {
+   "texto": "La nave más rápida de la historia, la sonda Parker de la NASA, va a casi setecientos mil kilómetros por hora.",
+   "tipo": "versus",
+   "emojis": [
+    "🚗",
+    "🛰️"
+   ],
+   "rotulos": [
+    "100 km/h",
+    "692.000 km/h"
+   ],
+   "rotulo": "Coche contra sonda"
+  },
+  {
+   "texto": "Y la luz es aún más rápida: hace ese viaje en solo ocho minutos.",
+   "tipo": "numero",
+   "valor": "8",
+   "unidad": "minutos",
+   "emojis": [
+    "💡"
+   ],
+   "rotulo": "Viaje de la luz",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Eso significa algo curioso: el Sol que ves ahora es el de hace ocho minutos. Eso sí, nunca lo mires directamente.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "⏱️"
+   ],
+   "rotulo": "Luz del pasado",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que cada amanecer es una foto un poquito antigua. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

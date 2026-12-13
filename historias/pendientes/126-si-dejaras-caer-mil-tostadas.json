@@ -1,0 +1,160 @@
+{
+ "id": "126-si-dejaras-caer-mil-tostadas",
+ "titulo": "¿Qué pasaría si dejaras caer mil tostadas con mantequilla? 🍞",
+ "descripcion": "¿Mala suerte o física? Un científico lo estudió en serio y miles de escolares tiraron tostadas al suelo para comprobarlo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#leydemurphy",
+  "#fisica",
+  "#mitos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tostada",
+  "ley de Murphy",
+  "física",
+  "mitos",
+  "experimento"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿SIEMPRE CAE MAL?",
+  "emojis": [
+   "🍞",
+   "🧈"
+  ]
+ },
+ "nota_veracidad": "Robert Matthews publicó en 1995 un análisis en el European Journal of Physics: la tostada que resbala del borde de una mesa empieza a girar y, desde una altura típica de unos 75 cm, solo da media vuelta antes de tocar el suelo, así que suele caer con la mantequilla abajo; el peso de la mantequilla influye muy poco. Calculó que haría falta una mesa de unos tres metros para que diera una vuelta completa. En 2001 coordinó un experimento escolar en el Reino Unido con 9.821 caídas: alrededor del 62 % cayeron del lado de la mantequilla. El resultado depende de cómo cae la tostada; no es una ley exacta.",
+ "fuentes": [
+  "Matthews (1995), 'Tumbling toast, Murphy's Law and the fundamental constants', European Journal of Physics 16",
+  "Matthews (2001), 'Testing Murphy's Law: urban myths as a source of school science projects', School Science Review 83"
+ ],
+ "claves": [
+  "Murphy",
+  "giro",
+  "media",
+  "sesenta",
+  "tres"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si dejaras caer mil tostadas con mantequilla desde la mesa?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍞",
+    "🧈"
+   ]
+  },
+  {
+   "texto": "Es la ley de Murphy más famosa: la tostada siempre cae del lado de la mantequilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍞",
+    "😩"
+   ],
+   "rotulo": "Ley de Murphy",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Mala suerte? ¿O es que la mantequilla pesa más?",
+   "tipo": "duda",
+   "emojis": [
+    "🧈",
+    "⚖️"
+   ],
+   "sello": "¿MITO?"
+  },
+  {
+   "texto": "En mil novecientos noventa y cinco, el físico Robert Matthews lo estudió en serio.",
+   "tipo": "fecha",
+   "anio": "1995",
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "Robert Matthews",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La culpa no es del peso, es del giro. La tostada resbala por el borde y empieza a dar vueltas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍞",
+    "🔄"
+   ],
+   "rotulo": "Empieza a girar",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Desde una mesa normal, de unos setenta y cinco centímetros, solo le da tiempo a dar media vuelta.",
+   "tipo": "numero",
+   "valor": "75",
+   "unidad": "cm",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "Altura de la mesa",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Media vuelta… y la mantequilla mira al suelo.",
+   "tipo": "sello",
+   "emojis": [
+    "🍞",
+    "💥"
+   ],
+   "sello": "¡PLAF!"
+  },
+  {
+   "texto": "Luego lo probaron escolares de todo el Reino Unido: casi diez mil tostadas al suelo.",
+   "tipo": "numero",
+   "valor": "9.821",
+   "unidad": "tostadas",
+   "emojis": [
+    "🍞"
+   ],
+   "rotulo": "Gran experimento",
+   "fondo": "casa",
+   "personajes": [
+    "nino",
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Resultado: alrededor del sesenta y dos por ciento cayó del lado de la mantequilla.",
+   "tipo": "numero",
+   "valor": "62",
+   "unidad": "%",
+   "emojis": [
+    "🧈"
+   ],
+   "rotulo": "Lado mantequilla"
+  },
+  {
+   "texto": "¿La solución? Una mesa de unos tres metros. Así le daría tiempo a dar la vuelta completa.",
+   "tipo": "versus",
+   "emojis": [
+    "🪑",
+    "🦒"
+   ],
+   "rotulos": [
+    "75 cm",
+    "3 metros"
+   ],
+   "rotulo": "Mesa gigante"
+  },
+  {
+   "texto": "Así que no es mala suerte: es física con mantequilla. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
