@@ -1,0 +1,157 @@
+{
+ "id": "128-si-desaparecieran-los-murcielagos",
+ "titulo": "¿Qué pasaría si desaparecieran todos los murciélagos? 🦇",
+ "descripcion": "Parecen de película de miedo, pero son de los mejores aliados que tienes. Esto pasaría si se esfumaran mañana.",
+ "hashtags": [
+  "#quepasariasi",
+  "#murcielagos",
+  "#animales",
+  "#naturaleza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "murciélagos",
+  "desaparecieran",
+  "insectos",
+  "polinización",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿ADIÓS MURCIÉLAGOS?",
+  "emojis": [
+   "🦇",
+   "🦟"
+  ]
+ },
+ "nota_veracidad": "Hay más de 1.400 especies de murciélagos, alrededor de una de cada cinco especies de mamíferos. Boyles et al. (2011) estimaron que el control de plagas de los murciélagos ahorra a la agricultura de EE. UU. al menos 3.700 millones de dólares al año (el rango es muy amplio). Algunos murciélagos pequeños comen cientos de insectos en una noche de caza. Murciélagos nectarívoros polinizan agaves y el durián; los frugívoros dispersan semillas en bosques tropicales. Qué pasaría exactamente si desaparecieran todos es especulación: el resumen simplifica efectos que en la realidad serían graduales.",
+ "fuentes": [
+  "Boyles et al. (2011), 'Economic importance of bats in agriculture', Science 332",
+  "Kunz et al. (2011), 'Ecosystem services provided by bats', Annals of the New York Academy of Sciences 1223",
+  "Bat Conservation International, datos de especies"
+ ],
+ "claves": [
+  "murciélagos",
+  "insectos",
+  "agave",
+  "semillas",
+  "bosques"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los murciélagos del mundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🦇",
+    "❓"
+   ],
+   "rotulo": "¿Adiós murciélagos?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primero, la sorpresa: hay más de mil cuatrocientas especies. Uno de cada cinco tipos de mamífero es un murciélago.",
+   "tipo": "numero",
+   "valor": "1.400",
+   "unidad": "especies",
+   "emojis": [
+    "🦇"
+   ],
+   "rotulo": "Muchísimos",
+   "fondo": "noche"
+  },
+  {
+   "texto": "La primera noche sin ellos, los insectos tendrían una fiesta.",
+   "tipo": "sello",
+   "emojis": [
+    "🦟",
+    "🎉"
+   ],
+   "sello": "¡FIESTA!"
+  },
+  {
+   "texto": "Porque un solo murciélago pequeño puede cazar cientos de insectos en una noche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦇",
+    "🦟"
+   ],
+   "rotulo": "Cazador nocturno",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Las plagas atacarían los cultivos. Solo en Estados Unidos, su trabajo gratis vale miles de millones de dólares al año.",
+   "tipo": "numero",
+   "valor": "3.700.000.000",
+   "unidad": "dólares/año",
+   "emojis": [
+    "🌽"
+   ],
+   "rotulo": "Exterminador gratis",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Después, las flores. Algunos murciélagos polinizan el agave y el durián, una fruta asiática famosa por su olor.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌵",
+     "Agave"
+    ],
+    [
+     "🍈",
+     "Durián"
+    ],
+    [
+     "🌸",
+     "Flores nocturnas"
+    ]
+   ]
+  },
+  {
+   "texto": "Y en las selvas, los murciélagos frugívoros esparcen semillas mientras vuelan. Sin ellos, crecerían menos árboles nuevos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🌱"
+   ],
+   "rotulo": "Jardineros voladores",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Se acabaría el mundo? Probablemente no, pero sería un mundo con más picaduras y menos bosque.",
+   "tipo": "duda",
+   "emojis": [
+    "🌍"
+   ],
+   "sello": "¿CAOS?"
+  },
+  {
+   "texto": "Así que la próxima vez que veas uno al atardecer, no te asustes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌆",
+    "🦇"
+   ],
+   "rotulo": "Al atardecer",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Está haciendo su turno de noche por ti. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

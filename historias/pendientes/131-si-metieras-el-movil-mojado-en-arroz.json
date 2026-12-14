@@ -1,0 +1,166 @@
+{
+ "id": "131-si-metieras-el-movil-mojado-en-arroz",
+ "titulo": "¿Qué pasaría si metieras el móvil mojado en arroz? 📱",
+ "descripcion": "Es el truco que todo el mundo ha oído. Pero ¿funciona de verdad? La respuesta te va a sorprender.",
+ "hashtags": [
+  "#quepasariasi",
+  "#movil",
+  "#mitos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "móvil",
+  "arroz",
+  "mitos",
+  "tecnología",
+  "agua"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿EL ARROZ FUNCIONA?",
+  "emojis": [
+   "📱",
+   "🍚"
+  ]
+ },
+ "nota_veracidad": "Apple publicó en 2024 en su página de soporte que no se debe meter un iPhone mojado en una bolsa de arroz, porque pequeñas partículas de arroz pueden dañarlo; recomienda golpear suavemente con el conector hacia abajo y dejarlo secar en un lugar seco con algo de aire. Pruebas caseras y de algunas tiendas de reparación (por ejemplo, Gazelle en 2014) encontraron que el arroz no secaba mejor que dejar el móvil al aire, y que el gel de sílice funcionaba algo mejor. Muchos móviles actuales tienen resistencia al agua IP67 o IP68 (según el fabricante, hasta 1 a 6 metros durante 30 minutos), aunque esa protección se desgasta con el tiempo y no cubre el agua salada o con jabón.",
+ "fuentes": [
+  "Apple, soporte: 'Si ves una alerta de detección de líquido en tu iPhone' (2024)",
+  "Gazelle (2014), prueba de métodos para secar teléfonos",
+  "Comisión Electrotécnica Internacional, norma IEC 60529 (códigos IP)"
+ ],
+ "claves": [
+  "arroz",
+  "aire",
+  "polvo",
+  "sílice",
+  "IP68"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si metieras tu móvil mojado en un bol de arroz?",
+   "tipo": "pregunta",
+   "emojis": [
+    "📱",
+    "🍚"
+   ]
+  },
+  {
+   "texto": "Imagina: se te cae el móvil a la piscina. ¡Plaf!",
+   "tipo": "sello",
+   "emojis": [
+    "📱",
+    "💦"
+   ],
+   "sello": "¡PLAF!"
+  },
+  {
+   "texto": "Lo sacas corriendo y alguien grita: ¡rápido, mételo en arroz!",
+   "tipo": "emoji",
+   "emojis": [
+    "🍚",
+    "🏃"
+   ],
+   "rotulo": "El truco famoso",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "La idea parece lógica: el arroz seco absorbe agua.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍚",
+    "💧"
+   ],
+   "rotulo": "La teoría",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pero hay un problema: el arroz absorbe muy despacio, y el agua está escondida dentro del móvil.",
+   "tipo": "duda",
+   "emojis": [
+    "🍚",
+    "🐢"
+   ],
+   "sello": "¿FUNCIONA?"
+  },
+  {
+   "texto": "En varias pruebas, el arroz no secó mejor que dejar el móvil al aire.",
+   "tipo": "versus",
+   "emojis": [
+    "🍚",
+    "🌬️"
+   ],
+   "rotulos": [
+    "Arroz",
+    "Aire"
+   ],
+   "rotulo": "Empate"
+  },
+  {
+   "texto": "Y encima, el polvo de almidón y los granitos pueden colarse por el puerto de carga.",
+   "tipo": "sello",
+   "emojis": [
+    "🔌",
+    "🍚"
+   ],
+   "sello": "¡ATASCO!"
+  },
+  {
+   "texto": "De hecho, Apple publicó en dos mil veinticuatro: no metas el iPhone en arroz.",
+   "tipo": "fecha",
+   "anio": "2024",
+   "emojis": [
+    "📱"
+   ],
+   "rotulo": "Aviso oficial",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Lo que recomiendan: apágalo, golpéalo suave con el conector hacia abajo y déjalo secar en un sitio seco con aire.",
+   "tipo": "lista",
+   "items": [
+    [
+     "📴",
+     "Apágalo"
+    ],
+    [
+     "👇",
+     "Conector abajo"
+    ],
+    [
+     "🌬️",
+     "Al aire"
+    ]
+   ]
+  },
+  {
+   "texto": "Y la buena noticia: muchos móviles de hoy aguantan sumergidos un rato. Aunque esa protección se desgasta con los años.",
+   "tipo": "emoji",
+   "emojis": [
+    "📱",
+    "🛡️"
+   ],
+   "rotulo": "Resistencia al agua",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así que el arroz, mejor para la paella. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

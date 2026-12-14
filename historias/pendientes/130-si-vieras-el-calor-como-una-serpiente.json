@@ -1,0 +1,169 @@
+{
+ "id": "130-si-vieras-el-calor-como-una-serpiente",
+ "titulo": "¿Y si pudieras ver el calor como una serpiente? 🐍",
+ "descripcion": "Algunas serpientes 'ven' el calor de sus presas en plena oscuridad. Así sería tu vida con ese superpoder.",
+ "hashtags": [
+  "#quepasariasi",
+  "#serpientes",
+  "#animales",
+  "#infrarrojo",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "serpiente",
+  "infrarrojo",
+  "calor",
+  "visión",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿VER EL CALOR?",
+  "emojis": [
+   "🐍",
+   "🌡️"
+  ]
+ },
+ "nota_veracidad": "Las víboras de foseta (como las serpientes de cascabel), las pitones y las boas tienen órganos sensibles al infrarrojo con los que detectan el calor de sus presas. Bullock y Diecke (1956) midieron que la foseta de una serpiente de cascabel reacciona a cambios de unas milésimas de grado; Gracheva et al. (2010) identificaron el canal TRPA1 como el sensor. Su cerebro combina esa señal con la vista. La piel humana también nota el calor radiante (infrarrojo), aunque sin formar una imagen. Ver como una serpiente es solo un juego: no sabemos exactamente cómo lo percibe ella.",
+ "fuentes": [
+  "Bullock y Diecke (1956), 'Properties of an infra-red receptor', Journal of Physiology 134",
+  "Gracheva et al. (2010), 'Molecular basis of infrared detection by snakes', Nature 464",
+  "Newman y Hartline (1982), 'The infrared vision of snakes', Scientific American"
+ ],
+ "claves": [
+  "calor",
+  "oscuridad",
+  "infrarrojo",
+  "milésimas",
+  "piel"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras ver el calor como una serpiente?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐍",
+    "🌡️"
+   ]
+  },
+  {
+   "texto": "Algunas serpientes, como la de cascabel, tienen dos agujeritos en la cara que detectan el calor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐍",
+    "👃"
+   ],
+   "rotulo": "Sensores de calor",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Son tan sensibles que notan cambios de unas milésimas de grado. Así cazan ratones en plena oscuridad.",
+   "tipo": "numero",
+   "valor": "0,003",
+   "unidad": "°C",
+   "emojis": [
+    "🐭"
+   ],
+   "rotulo": "Supersensibles",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Ahora imagina que tú pudieras. Apagas la luz… y tu gato brilla como una bombilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "💡"
+   ],
+   "rotulo": "Gato brillante",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Tu vaso de leche fría sería una mancha oscura. La taza de chocolate, un faro.",
+   "tipo": "versus",
+   "emojis": [
+    "🥛",
+    "☕"
+   ],
+   "rotulos": [
+    "Frío y oscuro",
+    "Caliente y brillante"
+   ],
+   "rotulo": "Modo calor"
+  },
+  {
+   "texto": "Verías las huellas tibias de tus pies en el suelo durante unos segundos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👣",
+    "✨"
+   ],
+   "rotulo": "Huellas que brillan",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y sabrías quién se acaba de levantar del sofá. ¡Nadie podría robar tu sitio!",
+   "tipo": "sello",
+   "emojis": [
+    "🛋️",
+    "🕵️"
+   ],
+   "sello": "¡PILLADO!"
+  },
+  {
+   "texto": "Lo malo: con el sol del verano, todo brillaría tanto que te deslumbraría.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "😵"
+   ],
+   "rotulo": "Demasiado brillo",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pero aquí está el giro: tú ya tienes un sensor de calor. Tu piel.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "🫵"
+   ],
+   "rotulo": "Atención",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cuando notas el calor de una hoguera sin tocarla, estás sintiendo infrarrojos, como la serpiente.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "🤲"
+   ],
+   "rotulo": "Tu sensor secreto",
+   "fondo": "bosque",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Solo que tú lo sientes y ella lo ve. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,23 +1,21 @@
-# Aprendizajes (13/12/2026)
+# Aprendizajes (14/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 21 videos (001-021). 022 velocidad de la luz (17 h) aún no cuenta, pero arranca como el mejor hasta ahora: 1.048 visitas (62/h) y 6 likes (0,6 %).
-- 023 hibernar sale con 0 visitas a 15 h: probablemente aún no se había procesado/contado; revisar mañana.
+- Con más de 24 h: 22 videos (001-022). 023 hibernar (17 h) aún no cuenta, pero arranca muy fuerte: 1.104 visitas (63/h), el mejor primer día hasta ahora. 024 Muralla China sale con 0 visitas a 16 h (igual que le pasó a 023 ayer: probablemente aún sin contar).
 - Siguen siendo pocos datos (1.000-2.500 visitas por video) y casi sin comentarios.
 
 ## Qué funciona
-- **Arranque**: las preguntas "icónicas" de física/Tierra que todo el mundo se ha hecho (022 velocidad de la luz, 021 océanos, 019 gravedad) entran muy rápido el primer día.
-- **Cola**: 021 océanos sí sigue creciendo (1.383 → 1.481 visitas a 41 h; 14 likes, 0,9 %), a diferencia de 020 Luna.
-- **Likes**: cuerpo humano / animal + "tú" sigue ganando: 012 Marte con "tú" (2,3 %), 003 dormir (2,1 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %). 019 gravedad tiene buen ratio (1,2 %).
+- **Visitas totales**: los "¿qué pasaría si desaparecieran…?" siguen arriba con el tiempo (007 mosquitos 2.549, el máximo; 009 humanos 2.003), junto a las preguntas clásicas de Tierra/física (001 saltar, 005 dejar de girar).
+- **Likes**: cuerpo humano / animal + "tú": 012 Marte (2,3 %), 003 dormir (2,1 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %). Y 023 (animal + "tú") es el mejor arranque.
 
 ## Qué funciona peor
-- 020 Luna sigue estancada (1.008 visitas, 0,4 % likes). 022 arranca fuerte pero con pocos likes (0,6 %): el gancho icónico trae visitas, pero hace falta un giro que conecte contigo para que den like.
-- Espacio lejano/destructivo (006, 008, 016) sigue abajo en visitas; 018 dinosaurios y 008 agujero negro, bajos en likes.
+- 022 velocidad de la luz confirma el patrón: gran primer día y luego se para en seco (1.048 → 1.057 visitas en 24 h; 0,6 % likes). Lo icónico/abstracto sin conexión personal no tiene cola.
+- Espacio lejano o "vivir en otro astro" sigue abajo: 020 Luna (0,4 % likes), 008 agujero negro, 016 Venus. 018 dinosaurios, bajo en likes.
 
-## Qué hago distinto hoy (121-126)
-- Combino las dos cosas que funcionan: gancho icónico de física + giro final hacia "tú".
-  - 121 gravedad doble (física de la Tierra; remate: ya la sientes en la montaña rusa).
-  - 123 ir en coche hasta el Sol (espacio cercano y cotidiano; remate: el Sol que ves es de hace ocho minutos).
-  - 122 regenerarte como un ajolote y 124 morder como un cocodrilo (animal + tú, con giro: tu hígado / el punto débil del cocodrilo).
-- 2 pruebas: primer mito con historia de la ciencia (125 Tierra hueca: Halley, Newton, Cavendish) y primer mito cotidiano de cocina (126 tostadas y ley de Murphy).
-- Mañana: medir 022 y 023 con 24 h y comparar likes de los guiones con giro final (109 en adelante) cuando se publiquen.
+## Qué hago distinto hoy (127-132)
+- 4 en la línea ganadora:
+  - Animal + "tú" con giro final hacia tu cuerpo: 127 estómago de vaca (tu intestino también fermenta fibra) y 130 ver el calor como una serpiente (tu piel ya nota infrarrojos).
+  - Otro "desaparecieran": 128 murciélagos.
+  - Espacio cercano y cotidiano en vez de lejano: 129 meteorito en tu jardín (remate: micrometeoritos en tu tejado).
+- 2 pruebas: primer mito tecnológico cotidiano (131 móvil mojado en arroz) y primer tema de geografía/lugar real (132 Atacama, donde casi nunca llueve).
+- Mañana: medir 023 y 024 con 24 h y ver si "desaparecieran" mantiene su ventaja.

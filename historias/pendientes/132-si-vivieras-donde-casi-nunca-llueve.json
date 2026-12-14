@@ -1,0 +1,173 @@
+{
+ "id": "132-si-vivieras-donde-casi-nunca-llueve",
+ "titulo": "¿Y si vivieras donde casi nunca llueve? 🏜️",
+ "descripcion": "En el desierto de Atacama hay sitios donde la lluvia es casi un mito. Así sería tu vida allí, y lo que pasa cuando por fin llueve.",
+ "hashtags": [
+  "#quepasariasi",
+  "#atacama",
+  "#desierto",
+  "#geografia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Atacama",
+  "desierto",
+  "lluvia",
+  "Chile",
+  "Marte"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿SIN LLUVIA?",
+  "emojis": [
+   "🏜️",
+   "☀️"
+  ]
+ },
+ "nota_veracidad": "El desierto de Atacama (Chile) es el desierto no polar más seco del mundo; en Arica la media es de menos de un milímetro de lluvia al año y en algunas estaciones apenas se ha registrado lluvia en décadas. Los Valles Secos de la Antártida son aún más secos, por eso el título habla de 'casi nunca'. La NASA y otros equipos usan el Atacama para probar instrumentos y robots para Marte (Navarro-González et al., 2003). El cielo seco y despejado es la razón de que haya grandes observatorios como ALMA y el VLT de la ESO. El 'desierto florido' aparece en el sur del Atacama en algunos años con lluvias excepcionales, por ejemplo en 2015 y 2017.",
+ "fuentes": [
+  "Navarro-González et al. (2003), 'Mars-like soils in the Atacama Desert, Chile, and the dry limit of microbial life', Science 302",
+  "ESO, observatorios de Paranal y ALMA",
+  "Dirección Meteorológica de Chile, climatología de Arica",
+  "NASA, proyecto ARADS (Atacama Rover Astrobiology Drilling Studies)"
+ ],
+ "claves": [
+  "Atacama",
+  "milímetro",
+  "Marte",
+  "estrellas",
+  "florido"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si vivieras en un sitio donde casi nunca llueve?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🏜️",
+    "☔"
+   ]
+  },
+  {
+   "texto": "Ese sitio existe: el desierto de Atacama, en Chile. El desierto cálido más seco del planeta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "🇨🇱"
+   ],
+   "rotulo": "Desierto de Atacama",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "En la ciudad de Arica cae menos de un milímetro de lluvia al año. Menos que un vaso de agua derramado.",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "mm al año",
+   "emojis": [
+    "💧"
+   ],
+   "rotulo": "Lluvia en Arica",
+   "fondo": "desierto",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Tu paraguas cogería polvo durante años. Literalmente.",
+   "tipo": "sello",
+   "emojis": [
+    "☂️",
+    "🕸️"
+   ],
+   "sello": "¡OLVIDADO!"
+  },
+  {
+   "texto": "Algunas zonas son tan secas que la NASA prueba allí robots para Marte.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤖",
+    "🔴"
+   ],
+   "rotulo": "Ensayo para Marte",
+   "fondo": "marte",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero de noche tendrías el mejor premio: uno de los cielos más claros del mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "🔭"
+   ],
+   "rotulo": "Cielo perfecto",
+   "fondo": "noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Por eso allí hay enormes telescopios, como ALMA, mirando el universo.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🔭",
+     "Telescopios"
+    ],
+    [
+     "⭐",
+     "Estrellas"
+    ],
+    [
+     "🌌",
+     "Galaxias"
+    ]
+   ]
+  },
+  {
+   "texto": "¿Y si un día lloviera de verdad? Ahí viene lo más bonito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "😮"
+   ],
+   "rotulo": "Lluvia rarísima",
+   "fondo": "cielo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Las semillas dormidas en la arena despiertan, y el desierto se cubre de flores. Lo llaman el desierto florido.",
+   "tipo": "sello",
+   "emojis": [
+    "🌸",
+    "🌺"
+   ],
+   "sello": "¡FLORES!"
+  },
+  {
+   "texto": "Ha pasado en años como dos mil quince, y la gente viaja solo para verlo.",
+   "tipo": "fecha",
+   "anio": "2015",
+   "emojis": [
+    "🌸"
+   ],
+   "rotulo": "Desierto florido",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Así que hasta el desierto más seco guarda una sorpresa. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "129-si-cayera-un-meteorito-en-tu-jardin",
+ "titulo": "¿Qué pasaría si cayera un meteorito en tu jardín? ☄️",
+ "descripcion": "Cada año caen miles de meteoritos a la Tierra. ¿Llegaría ardiendo? ¿Podrías tocarlo? Y lo mejor: puede que ya tengas trozos del espacio en casa.",
+ "hashtags": [
+  "#quepasariasi",
+  "#meteorito",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "meteorito",
+  "espacio",
+  "polvo espacial",
+  "micrometeoritos"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿UN METEORITO EN CASA?",
+  "emojis": [
+   "☄️",
+   "🏡"
+  ]
+ },
+ "nota_veracidad": "Evatt et al. (2020) estimaron unas 17.000 caídas de meteoritos de más de 50 gramos al año en toda la Tierra; la mayoría acaban en el mar. Los meteoritos pequeños frenan en la atmósfera hasta caer en caída libre a unos cientos de km/h, y como el calor solo funde la capa externa unos segundos, suelen llegar templados o fríos (Sociedad Americana de Meteoros, NASA). Muchos atraen un imán porque llevan hierro y níquel. Rojas et al. (2021) estiman unas 5.200 toneladas al año de micrometeoritos que llegan al suelo; Genge et al. (2017) encontraron micrometeoritos en tejados de ciudades. Que caiga uno justo en tu jardín es muy improbable.",
+ "fuentes": [
+  "Evatt et al. (2020), 'The spatial flux of Earth's meteorite falls', Geology 48",
+  "Rojas et al. (2021), Earth and Planetary Science Letters 560",
+  "Genge et al. (2017), 'An urban collection of modern-day large micrometeorites', Geology 45",
+  "NASA y American Meteor Society, preguntas frecuentes sobre meteoritos"
+ ],
+ "claves": [
+  "diecisiete mil",
+  "templado",
+  "imán",
+  "polvo",
+  "tejado"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si cayera un meteorito en tu jardín?",
+   "tipo": "pregunta",
+   "emojis": [
+    "☄️",
+    "🏡"
+   ]
+  },
+  {
+   "texto": "Primero, no es tan raro como crees: cada año caen unos diecisiete mil meteoritos a la Tierra.",
+   "tipo": "numero",
+   "valor": "17.000",
+   "unidad": "al año",
+   "emojis": [
+    "☄️"
+   ],
+   "rotulo": "Meteoritos que caen",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Casi todos caen al mar o donde no vive nadie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🏜️"
+   ],
+   "rotulo": "Casi siempre lejos",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "El tuyo entraría a miles de kilómetros por hora, brillando como una bola de fuego.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "☄️"
+   ],
+   "rotulo": "¡Bola de fuego!",
+   "fondo": "cielo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero el aire lo frena muchísimo. ¡Plof! Un agujerito en el césped.",
+   "tipo": "sello",
+   "emojis": [
+    "🕳️",
+    "🌱"
+   ],
+   "sello": "¡PLOF!"
+  },
+  {
+   "texto": "¿Estaría ardiendo? Sorpresa: casi siempre llega templado o incluso frío.",
+   "tipo": "versus",
+   "emojis": [
+    "🔥",
+    "🧊"
+   ],
+   "rotulos": [
+    "Lo que crees",
+    "Lo que pasa"
+   ],
+   "rotulo": "¿Quema?"
+  },
+  {
+   "texto": "Para saber si es de verdad: es pesado, tiene una costra negra y muchas veces atrae un imán.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🏋️",
+     "Pesa mucho"
+    ],
+    [
+     "⚫",
+     "Costra negra"
+    ],
+    [
+     "🧲",
+     "Atrae imanes"
+    ]
+   ]
+  },
+  {
+   "texto": "Los científicos estarían encantados: es una roca más antigua que la Tierra misma.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪨",
+    "🔬"
+   ],
+   "rotulo": "Roca de 4.500 millones de años",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y lo mejor: ya te caen trozos del espacio. Miles de toneladas de polvo espacial al año.",
+   "tipo": "numero",
+   "valor": "5.200",
+   "unidad": "toneladas/año",
+   "emojis": [
+    "✨"
+   ],
+   "rotulo": "Polvo espacial",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Unos científicos encontraron diminutos micrometeoritos en los tejados de las ciudades.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "🔍"
+   ],
+   "rotulo": "En tu tejado",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que tu tejado ya es un museo del espacio. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

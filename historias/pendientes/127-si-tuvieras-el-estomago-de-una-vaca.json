@@ -1,0 +1,169 @@
+{
+ "id": "127-si-tuvieras-el-estomago-de-una-vaca",
+ "titulo": "¿Y si tuvieras el estómago de una vaca? 🐄",
+ "descripcion": "Cuatro compartimentos, ocho horas masticando y comer hierba del parque. Y resulta que tu cuerpo ya hace algo parecido.",
+ "hashtags": [
+  "#quepasariasi",
+  "#vaca",
+  "#animales",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "vaca",
+  "rumiantes",
+  "estómago",
+  "digestión",
+  "cuerpo humano"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿COMER HIERBA?",
+  "emojis": [
+   "🐄",
+   "🌿"
+  ]
+ },
+ "nota_veracidad": "El estómago de la vaca tiene cuatro compartimentos (rumen, retículo, omaso y abomaso); el rumen de una vaca adulta puede contener más de cien litros. Las vacas pasan unas ocho horas al día rumiando (el rango habitual es de 6 a 10 h) y producen más de cien litros de saliva al día. Los microbios del rumen digieren la celulosa, que nosotros no podemos digerir, y producen metano que la vaca expulsa sobre todo eructando. Las bacterias del colon humano también fermentan parte de la fibra y producen ácidos grasos de cadena corta, aunque a una escala mucho menor. Que una persona tenga estómago de vaca es solo un juego.",
+ "fuentes": [
+  "Van Soest (1994), 'Nutritional Ecology of the Ruminant', Cornell University Press",
+  "Gerber et al. (2013), 'Tackling climate change through livestock', FAO",
+  "den Besten et al. (2013), 'The role of short-chain fatty acids...', Journal of Lipid Research 54"
+ ],
+ "claves": [
+  "cuatro",
+  "hierba",
+  "rumiar",
+  "eructos",
+  "fibra"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tuvieras el estómago de una vaca?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐄",
+    "🌿"
+   ]
+  },
+  {
+   "texto": "Primera sorpresa: no tendrías un estómago. Tendrías cuatro compartimentos, uno detrás de otro.",
+   "tipo": "numero",
+   "valor": "4",
+   "unidad": "compartimentos",
+   "emojis": [
+    "🐄"
+   ],
+   "rotulo": "Estómago por partes",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El primero, el rumen, es enorme: en una vaca caben más de cien litros. Como una bañera llena.",
+   "tipo": "numero",
+   "valor": "100",
+   "unidad": "litros",
+   "emojis": [
+    "🛁"
+   ],
+   "rotulo": "El rumen",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Dentro viven billones de microbios que hacen lo que tú no puedes: digerir la hierba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦠",
+    "🌿"
+   ],
+   "rotulo": "Tus nuevos ayudantes",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que el césped del parque se convertiría en tu bufé libre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🍽️"
+   ],
+   "rotulo": "Bufé gratis",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero hay truco: tendrías que volver a masticar lo que ya tragaste. Unas ocho horas al día.",
+   "tipo": "numero",
+   "valor": "8",
+   "unidad": "horas",
+   "emojis": [
+    "😬"
+   ],
+   "rotulo": "Rumiando",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y fabricarías más de cien litros de saliva al día para ayudar a la digestión.",
+   "tipo": "sello",
+   "emojis": [
+    "💧",
+    "🤤"
+   ],
+   "sello": "¡SALIVA!"
+  },
+  {
+   "texto": "Lo peor: esos microbios producen gas. Pasarías el día soltando eructos.",
+   "tipo": "sello",
+   "emojis": [
+    "💨",
+    "😳"
+   ],
+   "sello": "¡BUUURP!"
+  },
+  {
+   "texto": "Pero aquí viene el giro: tú ya tienes un pequeño ayudante así.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮",
+    "🫵"
+   ],
+   "rotulo": "Atención",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Las bacterias de tu intestino también fermentan parte de la fibra de las verduras. Solo que mucho menos.",
+   "tipo": "versus",
+   "emojis": [
+    "🐄",
+    "🧍"
+   ],
+   "rotulos": [
+    "Mucha hierba",
+    "Un poco de fibra"
+   ],
+   "rotulo": "Rumen vs. intestino"
+  },
+  {
+   "texto": "Así que, en el fondo, tienes un pelín de vaca. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
