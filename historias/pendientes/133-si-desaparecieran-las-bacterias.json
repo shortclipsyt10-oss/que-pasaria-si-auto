@@ -1,0 +1,172 @@
+{
+ "id": "133-si-desaparecieran-las-bacterias",
+ "titulo": "¿Qué pasaría si desaparecieran todas las bacterias? 🦠",
+ "descripcion": "Llevas billones de ellas encima y casi nunca piensas en ellas. Esto pasaría si mañana se esfumaran todas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#bacterias",
+  "#ciencia",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "bacterias",
+  "microbios",
+  "microbiota",
+  "cuerpo humano",
+  "ecología"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SIN BACTERIAS?",
+  "emojis": [
+   "🦠",
+   "😱"
+  ]
+ },
+ "nota_veracidad": "Sender, Fuchs y Milo (2016) estiman unos 38 billones (3,8·10^13) de bacterias en un adulto de referencia, del mismo orden que sus ~30 billones de células humanas. Yogur, queso y encurtidos se elaboran con bacterias lácticas; buena parte de los gases intestinales los producen bacterias del colon. Los rumiantes dependen de microbios del rumen para digerir la celulosa, y la fijación biológica del nitrógeno y gran parte de la descomposición las hacen bacterias (junto con hongos y arqueas). El plazo de 'alrededor de un año' para que la comida escasee es una estimación especulativa de Gilbert y Neufeld (2014), que sostienen que los humanos sobreviviríamos un tiempo pero las cadenas alimentarias colapsarían. Es un experimento mental: las bacterias no pueden desaparecer de golpe.",
+ "fuentes": [
+  "Gilbert, J. A. y Neufeld, J. D. (2014), 'Life in a World without Microbes', PLoS Biology 12(12): e1002020",
+  "Sender, R., Fuchs, S. y Milo, R. (2016), 'Revised Estimates for the Number of Human and Bacteria Cells in the Body', PLoS Biology 14(8)",
+  "Russell, J. B. y Rychlik, J. L. (2001), 'Factors that alter rumen microbial ecology', Science 292"
+ ],
+ "claves": [
+  "bacterias",
+  "billones",
+  "vacas",
+  "nitrógeno",
+  "compañeras"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todas las bacterias del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦠",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Solo en tu cuerpo viven unos treinta y ocho billones. Más que tus propias células.",
+   "tipo": "numero",
+   "valor": "38.000.000.000.000",
+   "unidad": "bacterias en ti",
+   "emojis": [
+    "🦠"
+   ],
+   "rotulo": "Tus inquilinas",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Primer efecto, a la hora de cenar: adiós al yogur, al queso y a los pepinillos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧀",
+    "🥒"
+   ],
+   "rotulo": "Cena triste",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y también adiós a muchos de tus gases. Los fabrican ellas.",
+   "tipo": "sello",
+   "emojis": [
+    "💨"
+   ],
+   "sello": "¡SILENCIO!"
+  },
+  {
+   "texto": "Suena bien, ¿verdad? Pero las vacas no podrían digerir la hierba sin sus bacterias.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🌾"
+   ],
+   "rotulo": "Vacas sin ayuda",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Las hojas caídas dejarían de pudrirse, y los bosques se llenarían de montañas de restos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍂",
+    "🪵"
+   ],
+   "rotulo": "Nada se pudre",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y las plantas se quedarían sin el nitrógeno que las bacterias atrapan del aire.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌱",
+     "Plantas"
+    ],
+    [
+     "🌬️",
+     "Nitrógeno"
+    ],
+    [
+     "🦠",
+     "Bacterias"
+    ]
+   ]
+  },
+  {
+   "texto": "Según un estudio, en más o menos un año la comida empezaría a escasear en todo el planeta.",
+   "tipo": "duda",
+   "emojis": [
+    "🍞",
+    "🌍"
+   ],
+   "sello": "SEGÚN CÁLCULOS"
+  },
+  {
+   "texto": "La Tierra entera echaría de menos a sus diminutas trabajadoras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦠",
+    "💔"
+   ],
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "Así que esas bichitas invisibles no son tus enemigas: son tus compañeras de piso.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "🦠"
+   ],
+   "rotulo": "Compañeras de piso",
+   "fondo": "casa",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dales las gracias hoy. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

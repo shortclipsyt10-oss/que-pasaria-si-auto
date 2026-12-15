@@ -1,0 +1,157 @@
+{
+ "id": "136-si-la-tierra-girara-17-veces-mas-rapido",
+ "titulo": "¿Qué pasaría si la Tierra girara 17 veces más rápido? 🌍",
+ "descripcion": "Días de hora y media y gente flotando en el ecuador. Esto pasaría si nuestro planeta acelerara su giro.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "rotación de la Tierra",
+  "ecuador",
+  "órbita",
+  "gravedad",
+  "duración del día"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿TIERRA TURBO?",
+  "emojis": [
+   "🌍",
+   "💫"
+  ]
+ },
+ "nota_veracidad": "El ecuador gira hoy a unos 1.670 km/h. Si el día durara unos 84 minutos (T = 2π·√(R/g)), la velocidad del ecuador sería ~28.000 km/h, la velocidad orbital a ras de suelo, y el peso efectivo allí sería cero: unas 17 veces más rápido que ahora. Es un cálculo simplificado que supone una Tierra rígida y esférica: en realidad el planeta se achataría muchísimo y se volvería inestable antes de llegar a ese giro, y los océanos se desplazarían hacia el ecuador. El alargamiento actual del día por las mareas de la Luna es de unos 2 milisegundos por siglo (Stephenson et al., 2016, hablan de ~1,8 ms/siglo de media en los últimos 2.700 años).",
+ "fuentes": [
+  "NASA, 'Earth Fact Sheet' (radio ecuatorial y periodo de rotación)",
+  "Stephenson, F. R. et al. (2016), 'Measurement of the Earth's rotation: 720 BC to AD 2015', Proceedings of the Royal Society A 472",
+  "Munroe, R. (2014), 'What If?', capítulo sobre la rotación terrestre"
+ ],
+ "claves": [
+  "diecisiete",
+  "ecuador",
+  "flotarías",
+  "órbita",
+  "milisegundos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra girara diecisiete veces más rápido?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "💫"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Hoy el ecuador ya va a unos mil seiscientos setenta kilómetros por hora. Y ni lo notas.",
+   "tipo": "numero",
+   "valor": "1.670",
+   "unidad": "km/h",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Velocidad actual",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Diecisiete veces más rápido serían unos veintiocho mil kilómetros por hora.",
+   "tipo": "numero",
+   "valor": "28.000",
+   "unidad": "km/h",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Modo turbo"
+  },
+  {
+   "texto": "Un día entero duraría una hora y veinticuatro minutos. Desayuno, cena y noche, en lo que dura una película.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌅",
+    "🌙",
+    "🎬"
+   ],
+   "rotulo": "Día de 84 minutos",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Y en el ecuador pasaría algo increíble: ¡no pesarías nada!",
+   "tipo": "sello",
+   "emojis": [
+    "🎈",
+    "🙃"
+   ],
+   "sello": "¡A FLOTAR!"
+  },
+  {
+   "texto": "Esa es justo la velocidad de un satélite. Estarías en órbita... sin haber despegado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛰️"
+   ],
+   "rotulo": "En órbita gratis",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Los océanos correrían hacia el ecuador y formarían un cinturón de agua gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Cinturón de agua",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Ojo: es un cálculo simplificado. Mucho antes, la Tierra se aplastaría como una pelota de plastilina.",
+   "tipo": "duda",
+   "emojis": [
+    "🌍"
+   ],
+   "sello": "SIMPLIFICADO"
+  },
+  {
+   "texto": "Vamos, que el planeta acabaría bien mareado.",
+   "tipo": "sello",
+   "emojis": [
+    "💫"
+   ],
+   "fondo": "tierra",
+   "animo": "miedo",
+   "sello": "¡MAREO!"
+  },
+  {
+   "texto": "Por suerte, pasa lo contrario: la Luna frena la Tierra y el día se alarga unos dos milisegundos por siglo.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "milisegundos por siglo",
+   "emojis": [
+    "🌙"
+   ],
+   "rotulo": "Cada vez más lenta",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Así que tranquilo: los días se alargan, no se acortan. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

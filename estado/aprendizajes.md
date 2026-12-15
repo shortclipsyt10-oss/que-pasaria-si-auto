@@ -1,21 +1,22 @@
-# Aprendizajes (14/12/2026)
+# Aprendizajes (15/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 22 videos (001-022). 023 hibernar (17 h) aún no cuenta, pero arranca muy fuerte: 1.104 visitas (63/h), el mejor primer día hasta ahora. 024 Muralla China sale con 0 visitas a 16 h (igual que le pasó a 023 ayer: probablemente aún sin contar).
-- Siguen siendo pocos datos (1.000-2.500 visitas por video) y casi sin comentarios.
+- Con más de 24 h: 23 videos (001-023). 024 Muralla China (17 h) aún no cuenta: arranca con 1.150 visitas (67/h) y 1,0 % de likes. 025 pelo, 0 visitas a 15 h (normal: el contador va con retraso).
+- Siguen siendo pocos datos (1.000-2.550 visitas por video) y casi sin comentarios (5 en total).
 
 ## Qué funciona
-- **Visitas totales**: los "¿qué pasaría si desaparecieran…?" siguen arriba con el tiempo (007 mosquitos 2.549, el máximo; 009 humanos 2.003), junto a las preguntas clásicas de Tierra/física (001 saltar, 005 dejar de girar).
-- **Likes**: cuerpo humano / animal + "tú": 012 Marte (2,3 %), 003 dormir (2,1 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %). Y 023 (animal + "tú") es el mejor arranque.
+- **Cola larga**: "desaparecieran"/"vaciar" siguen arriba con el tiempo: 007 mosquitos 2.551, 009 humanos 2.003, 021 océanos 1.543 (el mejor de los recientes). También las preguntas clásicas de Tierra/física: 001 saltar (2.200), 005 dejar de girar (2.115), 014 anillos (1.629).
+- **Likes**: cuerpo humano + "tú": 003 dormir (2,1 %), 012 Marte (2,3 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %).
 
 ## Qué funciona peor
-- 022 velocidad de la luz confirma el patrón: gran primer día y luego se para en seco (1.048 → 1.057 visitas en 24 h; 0,6 % likes). Lo icónico/abstracto sin conexión personal no tiene cola.
-- Espacio lejano o "vivir en otro astro" sigue abajo: 020 Luna (0,4 % likes), 008 agujero negro, 016 Venus. 018 dinosaurios, bajo en likes.
+- Patrón claro: casi todos hacen ~1.000 visitas el primer día y luego solo crecen los que tienen gancho personal o "desaparecer". 023 hibernar se paró en seco (1.104 → 1.105 en 24 h, 0,6 % likes), igual que 022 velocidad de la luz (0,6 %).
+- Espacio lejano / vivir en otro astro, abajo: 020 Luna (0,4 %), 008 agujero negro (0,7 %), 016 Venus. 018 dinosaurios, 0,6 %.
 
-## Qué hago distinto hoy (127-132)
+## Qué hago distinto hoy (133-138)
 - 4 en la línea ganadora:
-  - Animal + "tú" con giro final hacia tu cuerpo: 127 estómago de vaca (tu intestino también fermenta fibra) y 130 ver el calor como una serpiente (tu piel ya nota infrarrojos).
-  - Otro "desaparecieran": 128 murciélagos.
-  - Espacio cercano y cotidiano en vez de lejano: 129 meteorito en tu jardín (remate: micrometeoritos en tu tejado).
-- 2 pruebas: primer mito tecnológico cotidiano (131 móvil mojado en arroz) y primer tema de geografía/lugar real (132 Atacama, donde casi nunca llueve).
-- Mañana: medir 023 y 024 con 24 h y ver si "desaparecieran" mantiene su ventaja.
+  - "Desaparecieran" + cuerpo: 133 bacterias (empieza por las que viven en ti).
+  - Cuerpo + "tú" con física sencilla: 134 el doble de alto (ley del cuadrado-cubo).
+  - Animal + "tú", pero con giro hacia tu cuerpo (no solo "como un X"): 135 branquias (remate: tus arcos branquiales de embrión).
+  - Tierra/física clásica de la familia de 005: 136 la Tierra girando 17 veces más rápido.
+- 2 pruebas: 137 toda el agua de la Tierra en una bola (comparación visual de tamaño, sin "tú") y 138 la habitación más silenciosa del mundo (primer tema de sonido/lugar-récord).
+- Mañana: ver 024 con 24 h (historia/mito) y si 025 pelo (cuerpo + "tú") tiene cola o se para como 023.

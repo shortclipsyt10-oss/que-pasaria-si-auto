@@ -1,0 +1,158 @@
+{
+ "id": "137-si-juntaras-toda-el-agua-de-la-tierra",
+ "titulo": "¿Y si juntaras toda el agua de la Tierra en una sola bola? 💧",
+ "descripcion": "Mares, ríos, nubes y hielo en una gota gigante. Su tamaño real te va a sorprender.",
+ "hashtags": [
+  "#quepasariasi",
+  "#agua",
+  "#planetatierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "agua",
+  "planeta azul",
+  "USGS",
+  "océanos",
+  "agua dulce"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "TODA EL AGUA",
+  "emojis": [
+   "💧",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Según el USGS, en la Tierra hay unos 1.386 millones de km³ de agua; en forma de esfera mediría unos 1.385 km de diámetro. El agua dulce líquida de lagos y ríos (~93.100 km³) formaría una esfera de unos 56 km. La Luna mide 3.474 km de diámetro. La distancia en línea recta Madrid-Roma es de unos 1.360 km. Cruzar 56 km en coche en menos de una hora supone circular a velocidad de autovía. Es una imagen para comparar volúmenes: la bola no podría existir así en la realidad.",
+ "fuentes": [
+  "USGS Water Science School, 'How Much Water is There on Earth?' (Perlman, Evans y Cook, 2016)",
+  "Shiklomanov, I. (1993), 'World fresh water resources', en Gleick, P. H. (ed.), Water in Crisis, Oxford University Press",
+  "NASA, 'Moon Fact Sheet'"
+ ],
+ "claves": [
+  "bola",
+  "kilómetros",
+  "Luna",
+  "cincuenta y seis",
+  "gota"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si juntaras toda el agua de la Tierra en una sola bola?",
+   "tipo": "pregunta",
+   "emojis": [
+    "💧",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Mares, ríos, nubes, hielo y hasta el agua de tu cuerpo. Todo en una gota gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "☁️",
+    "🧊"
+   ],
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Son unos mil trescientos ochenta y seis millones de kilómetros cúbicos. Muchísima agua.",
+   "tipo": "numero",
+   "valor": "1.386.000.000",
+   "unidad": "km cúbicos",
+   "emojis": [
+    "💧"
+   ],
+   "rotulo": "Toda el agua",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Y la bola... sería sorprendentemente pequeña.",
+   "tipo": "sello",
+   "emojis": [
+    "🔵"
+   ],
+   "sello": "¿YA ESTÁ?"
+  },
+  {
+   "texto": "Mediría unos mil trescientos ochenta y cinco kilómetros de ancho.",
+   "tipo": "numero",
+   "valor": "1.385",
+   "unidad": "km de ancho",
+   "emojis": [
+    "🔵"
+   ],
+   "rotulo": "La gran gota",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Ni la mitad de ancha que la Luna.",
+   "tipo": "versus",
+   "emojis": [
+    "🔵",
+    "🌕"
+   ],
+   "rotulos": [
+    "Agua: 1.385 km",
+    "Luna: 3.474 km"
+   ],
+   "rotulo": "Agua contra Luna"
+  },
+  {
+   "texto": "Más o menos la distancia en línea recta entre Madrid y Roma.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "📍"
+   ],
+   "rotulo": "Madrid - Roma",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y si solo juntas el agua dulce de lagos y ríos, la bola mediría unos cincuenta y seis kilómetros.",
+   "tipo": "numero",
+   "valor": "56",
+   "unidad": "km de ancho",
+   "emojis": [
+    "🏞️"
+   ],
+   "rotulo": "Lagos y ríos",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Eso lo cruzas en coche por autovía en menos de una hora.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "⏱️"
+   ],
+   "rotulo": "Menos de una hora",
+   "fondo": "campo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que el planeta azul es una roca con una capa de agua finísima.",
+   "tipo": "sello",
+   "emojis": [
+    "💧"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa",
+   "sello": "¡FINÍSIMA!"
+  },
+  {
+   "texto": "Cuida cada gota. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

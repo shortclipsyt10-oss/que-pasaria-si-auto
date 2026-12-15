@@ -1,0 +1,171 @@
+{
+ "id": "135-si-respiraras-con-branquias",
+ "titulo": "¿Y si respiraras con branquias, como un pez? 🐟",
+ "descripcion": "Respirar bajo el agua suena a superpoder. Pero las cuentas del oxígeno tienen trampa, y el final te va a sorprender.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#peces",
+  "#cuerpohumano",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "branquias",
+  "peces",
+  "oxígeno",
+  "respirar bajo el agua",
+  "embrión"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿BRANQUIAS?",
+  "emojis": [
+   "🐟",
+   "🫁"
+  ]
+ },
+ "nota_veracidad": "El agua a unos 20 °C disuelve unos 8-9 mg de oxígeno por litro, frente a unos 280-300 mg por litro de aire: unas 30 veces menos. Una persona en reposo consume unos 250 ml de oxígeno por minuto (~350 mg). Aunque las branquias sacaran el 80 % del oxígeno, como las de algunos peces, harían falta unos 50 litros de agua por minuto; la comparación con la bañera (~150 l) es redondeada. Es una estimación propia para una persona en reposo; haciendo ejercicio serían varias veces más. Fuera del agua, los filamentos branquiales se pegan entre sí y pierden casi toda su superficie útil. Los arcos faríngeos (o branquiales) del embrión humano dan lugar a la mandíbula, los huesecillos del oído y cartílagos de la garganta, pero nunca funcionan como branquias.",
+ "fuentes": [
+  "USGS Water Science School, 'Dissolved Oxygen and Water'",
+  "Schmidt-Nielsen, K. (1997), 'Animal Physiology: Adaptation and Environment', Cambridge University Press",
+  "Moore, K. L. y Persaud, T. V. N., 'The Developing Human', capítulo sobre el aparato faríngeo"
+ ],
+ "claves": [
+  "branquias",
+  "oxígeno",
+  "cincuenta",
+  "bañera",
+  "embrión"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si respiraras con branquias, como un pez?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐟",
+    "🫁"
+   ]
+  },
+  {
+   "texto": "Primer día en la playa: te zambulles y respiras bajo el agua tan tranquila.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐠",
+    "🫧"
+   ],
+   "rotulo": "Modo pez",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero hay un problema: el agua lleva unas treinta veces menos oxígeno que el aire.",
+   "tipo": "numero",
+   "valor": "30",
+   "unidad": "veces menos oxígeno",
+   "emojis": [
+    "💧"
+   ],
+   "rotulo": "Agua contra aire",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Para no ahogarte, tendrías que pasar por tus branquias unos cincuenta litros de agua cada minuto.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "litros por minuto",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Solo para no ahogarte",
+   "fondo": "bajo_agua",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Es como filtrar una bañera llena cada tres minutos. Sin parar nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛁",
+    "⏱️"
+   ],
+   "rotulo": "Una bañera cada 3 min",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los peces lo consiguen porque son de sangre fría y gastan muchísima menos energía que tú.",
+   "tipo": "versus",
+   "emojis": [
+    "🐟",
+    "🧍"
+   ],
+   "rotulos": [
+    "Sangre fría",
+    "Sangre caliente"
+   ],
+   "rotulo": "¿Quién gasta más?"
+  },
+  {
+   "texto": "Por eso las ballenas y los delfines, de sangre caliente, suben a respirar aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🐬"
+   ],
+   "rotulo": "Respiran aire",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Y al salir del agua, tus branquias se aplastarían como un pañuelo mojado. No te servirían de nada.",
+   "tipo": "sello",
+   "emojis": [
+    "🐟",
+    "💦"
+   ],
+   "sello": "¡PLAF!"
+  },
+  {
+   "texto": "Lo más curioso: tú ya tuviste algo parecido. De embrión, tenías unos pliegues en el cuello llamados arcos branquiales.",
+   "tipo": "emoji",
+   "emojis": [
+    "👶"
+   ],
+   "rotulo": "Arcos branquiales",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Hoy forman tu mandíbula, los huesecillos del oído y parte de tu garganta.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🦴",
+     "Mandíbula"
+    ],
+    [
+     "👂",
+     "Oído"
+    ],
+    [
+     "🗣️",
+     "Garganta"
+    ]
+   ]
+  },
+  {
+   "texto": "Un poquito de pez sí que llevas dentro. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

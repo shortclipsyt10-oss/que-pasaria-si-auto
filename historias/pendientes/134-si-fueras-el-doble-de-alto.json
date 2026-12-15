@@ -1,0 +1,168 @@
+{
+ "id": "134-si-fueras-el-doble-de-alto",
+ "titulo": "¿Y si mañana te despertaras el doble de alto? 📏",
+ "descripcion": "Medir más de tres metros parece genial... hasta que haces cuentas. La física de los gigantes, explicada en un minuto.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "gigante",
+  "altura",
+  "ley del cuadrado-cubo",
+  "Haldane",
+  "huesos"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿EL DOBLE DE ALTO?",
+  "emojis": [
+   "📏",
+   "😮"
+  ]
+ },
+ "nota_veracidad": "Es la ley del cuadrado-cubo: si todas las medidas se duplican, el volumen y el peso se multiplican por 8 y la sección de los huesos por 4, así que la presión sobre ellos se duplica (Haldane, 1926; Galileo ya lo planteó en 1638). 'Casi cinco veces más comida' sale de la ley de Kleiber (metabolismo ∝ masa^0,75: 8^0,75 ≈ 4,8), que es una regla aproximada entre especies, no exacta para una persona. Perder menos calor se debe a que la superficie crece menos que el volumen. Que correr sea 'más arriesgado' es cualitativo: los huesos tienen un margen de seguridad, pero se reduciría a la mitad.",
+ "fuentes": [
+  "Haldane, J. B. S. (1926), 'On Being the Right Size', Harper's Magazine",
+  "Galilei, G. (1638), 'Discorsi e dimostrazioni matematiche intorno a due nuove scienze'",
+  "Kleiber, M. (1932), 'Body size and metabolism', Hilgardia 6"
+ ],
+ "claves": [
+  "doble",
+  "ocho",
+  "huesos",
+  "comida",
+  "tamaño"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras el doble de alto?",
+   "tipo": "pregunta",
+   "emojis": [
+    "📏",
+    "🛏️"
+   ]
+  },
+  {
+   "texto": "Si medías un metro setenta, ahora medirías tres metros cuarenta.",
+   "tipo": "numero",
+   "valor": "3,40",
+   "unidad": "metros",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "Nueva altura",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Primer problema del día: la puerta. Cabeza contra el marco.",
+   "tipo": "sello",
+   "emojis": [
+    "🚪",
+    "🤕"
+   ],
+   "sello": "¡PUM!"
+  },
+  {
+   "texto": "Pero lo raro es el peso. Al crecer en todas direcciones, no pesarías el doble, sino ocho veces más.",
+   "tipo": "numero",
+   "valor": "8",
+   "unidad": "veces más peso",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Sorpresa en la báscula",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Y tus huesos solo serían cuatro veces más gruesos. Cada uno soportaría el doble de presión.",
+   "tipo": "versus",
+   "emojis": [
+    "🦴",
+    "🏋️"
+   ],
+   "rotulos": [
+    "Huesos x4",
+    "Peso x8"
+   ],
+   "rotulo": "Cuadrado contra cubo"
+  },
+  {
+   "texto": "Correr y saltar sería más arriesgado. Por eso los gigantes de verdad, como los elefantes, tienen patas tan gordas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘"
+   ],
+   "rotulo": "Patas de gigante",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Además tendrías un hambre enorme: casi cinco veces más comida al día.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍕",
+    "🍝",
+    "🍔"
+   ],
+   "rotulo": "Hambre x5",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Lo bueno: pasarías menos frío, porque los cuerpos grandes pierden menos calor.",
+   "tipo": "emoji",
+   "emojis": [
+    "☃️"
+   ],
+   "rotulo": "Menos frío",
+   "fondo": "nieve",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y verías cualquier concierto desde la mejor fila.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎸",
+    "🎤"
+   ],
+   "rotulo": "Vista VIP",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "El biólogo Haldane lo explicó en mil novecientos veintiséis: cada animal tiene su tamaño justo.",
+   "tipo": "fecha",
+   "anio": "1926",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "El tamaño justo",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Así que tu tamaño es perfecto. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "138-si-entraras-en-la-habitacion-mas-silenciosa",
+ "titulo": "¿Qué pasaría si entraras en la habitación más silenciosa del mundo? 🤫",
+ "descripcion": "Un sitio tan silencioso que empiezas a oír tu propio cuerpo. Esto es lo que sentirías dentro.",
+ "hashtags": [
+  "#quepasariasi",
+  "#silencio",
+  "#sonido",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cámara anecoica",
+  "silencio",
+  "decibelios",
+  "oído",
+  "récord"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "SILENCIO TOTAL",
+  "emojis": [
+   "🤫",
+   "👂"
+  ]
+ },
+ "nota_veracidad": "La cámara anecoica del edificio 87 de Microsoft en Redmond (EE. UU.) obtuvo en 2015 el récord Guinness de lugar más silencioso, con −20,6 dBA de ruido de fondo; 0 dB es aproximadamente el umbral de audición humana. En cámaras así los visitantes cuentan que oyen su corazón, la respiración, la digestión o las articulaciones, y a veces un pitido suave (acúfeno leve que normalmente queda tapado). El ligero desequilibrio se explica porque sin ecos se pierden pistas acústicas del entorno; no le pasa a todo el mundo. La idea de que 'nadie aguanta más de 45 minutos' se repite mucho (a partir de una cámara de Orfield Laboratories), pero no es un récord verificado, y se presenta como leyenda.",
+ "fuentes": [
+  "Guinness World Records (2015), 'Quietest place on Earth' (Microsoft, Redmond)",
+  "Microsoft News (2015), 'Microsoft lab sets new record for the world's quietest place'",
+  "Heller, M. F. y Bergman, M. (1953), 'Tinnitus aurium in normally hearing persons', Annals of Otology, Rhinology & Laryngology 62"
+ ],
+ "claves": [
+  "silenciosa",
+  "decibelios",
+  "corazón",
+  "ecos",
+  "leyenda"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si entraras en la habitación más silenciosa del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🤫",
+    "👂"
+   ]
+  },
+  {
+   "texto": "Existe: es una sala de pruebas en Estados Unidos, con paredes llenas de cuñas de espuma que se tragan todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔇",
+    "🧽"
+   ],
+   "rotulo": "Cámara anecoica",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Su ruido es de unos menos veinte decibelios. Más bajo de lo que tu oído puede detectar.",
+   "tipo": "numero",
+   "valor": "-20",
+   "unidad": "decibelios",
+   "emojis": [
+    "🔇"
+   ],
+   "rotulo": "Récord mundial",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Entras y, al principio, paz total. Ni coches, ni vecinos, ni nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "😌"
+   ],
+   "rotulo": "Paz total",
+   "fondo": "laboratorio",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero a los pocos minutos empiezas a oír... a ti.",
+   "tipo": "sello",
+   "emojis": [
+    "❤️"
+   ],
+   "sello": "¡TUM TUM!"
+  },
+  {
+   "texto": "Tu corazón latiendo, tu barriga rugiendo y hasta tus rodillas crujiendo.",
+   "tipo": "lista",
+   "items": [
+    [
+     "❤️",
+     "Corazón"
+    ],
+    [
+     "🍽️",
+     "Barriga"
+    ],
+    [
+     "🦵",
+     "Rodillas"
+    ]
+   ]
+  },
+  {
+   "texto": "Mucha gente oye además un pitido suave dentro de los oídos, que siempre estuvo ahí, tapado por el ruido.",
+   "tipo": "emoji",
+   "emojis": [
+    "👂",
+    "🎵"
+   ],
+   "rotulo": "El pitido escondido",
+   "fondo": "laboratorio",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y puede que te marees un poco: tu cerebro usa los ecos para orientarse, y aquí no hay ninguno.",
+   "tipo": "emoji",
+   "emojis": [
+    "😵‍💫"
+   ],
+   "rotulo": "Sin ecos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Se cuenta que casi nadie aguanta más de una hora dentro. Pero eso es más leyenda que récord.",
+   "tipo": "duda",
+   "emojis": [
+    "⏰"
+   ],
+   "sello": "¿LEYENDA?"
+  },
+  {
+   "texto": "Así que el silencio total no existe para ti: tu cuerpo siempre está tocando música.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥁",
+    "🎶"
+   ],
+   "rotulo": "Tu orquesta",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Escúchalo esta noche. Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
