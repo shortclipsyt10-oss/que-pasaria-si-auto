@@ -1,0 +1,161 @@
+{
+ "id": "142-si-desaparecieran-los-gatos",
+ "titulo": "¿Qué pasaría si desaparecieran todos los gatos del mundo? 🐈",
+ "descripcion": "Ni un gato en el sofá, ni uno en internet. El mundo cambiaría más de lo que crees, y no siempre como esperas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#gatos",
+  "#animales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "gatos",
+  "animales",
+  "pájaros",
+  "ratas",
+  "mascotas"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿Y SI NO HUBIERA GATOS?",
+  "emojis": [
+   "🐈",
+   "❓"
+  ]
+ },
+ "nota_veracidad": "Se suele estimar que hay unos 600 millones de gatos domésticos y callejeros en el mundo (cifra aproximada). Loss, Will y Marra (2013) estimaron que los gatos que andan sueltos matan entre 1.300 y 4.000 millones de aves al año solo en EE. UU. Doherty et al. (2016) relacionan a los gatos introducidos con la extinción de al menos 63 especies, sobre todo en islas. Parsons et al. (2018) observaron en Nueva York que los gatos casi nunca cazaban ratas adultas. La convivencia con humanos empezó hace unos 9.500 años (enterramiento de Chipre, Vigne et al. 2004). Las consecuencias en ratones y en el ánimo de la gente son especulativas.",
+ "fuentes": [
+  "Loss, Will y Marra (2013), 'The impact of free-ranging domestic cats on wildlife of the United States', Nature Communications 4",
+  "Doherty et al. (2016), 'Invasive predators and global biodiversity loss', PNAS 113",
+  "Parsons et al. (2018), 'Temporal and Space-Use Changes by Rats in Response to Predation by Feral Cats in an Urban Ecosystem', Frontiers in Ecology and Evolution 6",
+  "Vigne et al. (2004), 'Early taming of the cat in Cyprus', Science 304"
+ ],
+ "claves": [
+  "gatos",
+  "pájaros",
+  "ratas",
+  "islas",
+  "miau"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los gatos del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐈",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Unos seiscientos millones de gatos, de casa y de la calle.",
+   "tipo": "numero",
+   "valor": "600.000.000",
+   "unidad": "gatos",
+   "emojis": [
+    "🐈"
+   ],
+   "rotulo": "Gatos en el mundo"
+  },
+  {
+   "texto": "Te despiertas y nadie te pisa la cara para pedir comida. Tu teclado, por fin, libre.",
+   "tipo": "emoji",
+   "emojis": [
+    "⌨️",
+    "😮"
+   ],
+   "rotulo": "Silencio en casa",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Internet se quedaría sin protagonistas nuevos.",
+   "tipo": "emoji",
+   "emojis": [
+    "📱",
+    "😿"
+   ],
+   "rotulo": "Internet de luto",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero los pájaros harían fiesta. Según un estudio, solo en Estados Unidos los gatos cazan miles de millones de aves al año.",
+   "tipo": "sello",
+   "emojis": [
+    "🐦",
+    "🎉"
+   ],
+   "sello": "¡FIESTA!"
+  },
+  {
+   "texto": "En muchas islas, los gatos llegados en barco ayudaron a extinguir especies únicas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🦎"
+   ],
+   "rotulo": "Islas aliviadas",
+   "fondo": "playa"
+  },
+  {
+   "texto": "¿Y las ratas? Un estudio en Nueva York vio que los gatos casi nunca se atreven con una rata grande.",
+   "tipo": "versus",
+   "emojis": [
+    "🐈",
+    "🐀"
+   ],
+   "rotulos": [
+    "Gato",
+    "Rata"
+   ],
+   "rotulo": "Gana la rata"
+  },
+  {
+   "texto": "Los ratones, probablemente, sí aumentarían en graneros y campos.",
+   "tipo": "duda",
+   "emojis": [
+    "🐁"
+   ],
+   "sello": "¿MÁS RATONES?"
+  },
+  {
+   "texto": "Y perderíamos un amigo muy antiguo: llevamos unos nueve mil quinientos años viviendo con ellos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🏺"
+   ],
+   "rotulo": "Amigos desde siempre",
+   "fondo": "egipto",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Así que, si tienes gato, dale hoy un poco más de atún. Se lo ha ganado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "😺"
+   ],
+   "rotulo": "Premio",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "id": "141-si-pudieras-hacer-la-fotosintesis",
+ "titulo": "¿Qué pasaría si pudieras comer luz del Sol como una planta? 🌱",
+ "descripcion": "Tomar el sol y no tener que comer nunca más. Suena genial... hasta que haces las cuentas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#plantas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "fotosíntesis",
+  "cuerpo humano",
+  "sol",
+  "calorías",
+  "plantas"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI COMIERAS LUZ?",
+  "emojis": [
+   "☀️",
+   "🌱"
+  ]
+ },
+ "nota_veracidad": "Cálculo propio aproximado: la piel de un adulto mide unos 2 m², y solo cerca de 1 m² mira al Sol a la vez. Un día soleado aporta unos 5 kWh por m². Las plantas convierten en energía química en torno al 1 % de la luz en el campo (el máximo teórico ronda el 4,6 % en plantas C3, según Zhu, Long y Ort 2008). Al 1 %: unos 0,05 kWh ≈ 43 kcal al día, menos de medio plátano (unas 90-105 kcal). Para 2.000 kcal harían falta unos 45 m² de piel al sol. Es una simplificación: ignora nubes, sombra y la energía para mantener los cloroplastos. Las babosas marinas Elysia roban cloroplastos de las algas (cleptoplastia), aunque cuánto se alimentan de ellos sigue en debate.",
+ "fuentes": [
+  "Zhu, Long y Ort (2008), 'What is the maximum efficiency with which photosynthesis can convert solar energy into biomass?', Current Opinion in Biotechnology 19",
+  "NREL, datos de irradiación solar (kWh/m²/día)",
+  "Rumpho et al. (2008), 'Horizontal gene transfer of the algal nuclear gene psbO to the photosynthetic sea slug Elysia chlorotica', PNAS 105"
+ ],
+ "claves": [
+  "fotosíntesis",
+  "verde",
+  "calorías",
+  "plátano",
+  "metros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tu piel pudiera alimentarse de la luz del Sol, como una planta?",
+   "tipo": "pregunta",
+   "emojis": [
+    "☀️",
+    "🌱"
+   ]
+  },
+  {
+   "texto": "Primera sorpresa: te pondrías verde, por la clorofila.",
+   "tipo": "emoji",
+   "emojis": [
+    "💚",
+    "🧑"
+   ],
+   "rotulo": "Modo planta",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Te tumbas en la playa y piensas: adiós a cocinar, ahora como sol.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "😎"
+   ],
+   "rotulo": "Comiendo sol",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pero haz cuentas: solo un metro cuadrado de tu piel mira al Sol a la vez.",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "metro cuadrado",
+   "emojis": [
+    "📐"
+   ],
+   "rotulo": "Tu panel solar"
+  },
+  {
+   "texto": "Y las plantas aprovechan solo un uno por ciento de la luz.",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "%",
+   "emojis": [
+    "🌿"
+   ],
+   "rotulo": "Eficiencia"
+  },
+  {
+   "texto": "Resultado: un día entero al sol te daría unas cuarenta calorías. Menos de medio plátano.",
+   "tipo": "versus",
+   "emojis": [
+    "☀️",
+    "🍌"
+   ],
+   "rotulos": [
+    "Un día de sol",
+    "Medio plátano"
+   ],
+   "rotulo": "Empate triste"
+  },
+  {
+   "texto": "Para comer de verdad necesitarías unos cuarenta y cinco metros cuadrados de piel. Como el suelo de un piso pequeño.",
+   "tipo": "sello",
+   "emojis": [
+    "🏠"
+   ],
+   "sello": "¡ENORME!"
+  },
+  {
+   "texto": "Por eso las plantas tienen tantas hojas y no corren por ahí.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🍃"
+   ],
+   "rotulo": "Vivir quieto",
+   "fondo": "bosque",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Algo parecido existe: una babosa marina que roba las piezas verdes de las algas que se come.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐌",
+    "🌊"
+   ],
+   "rotulo": "La babosa solar",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Así que, de momento, mejor sigue comiendo. Y deja el sol para las plantas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍝",
+    "🌻"
+   ],
+   "rotulo": "Mejor comer",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

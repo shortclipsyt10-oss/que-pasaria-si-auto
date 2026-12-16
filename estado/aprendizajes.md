@@ -1,22 +1,24 @@
-# Aprendizajes (15/12/2026)
+# Aprendizajes (16/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 23 videos (001-023). 024 Muralla China (17 h) aún no cuenta: arranca con 1.150 visitas (67/h) y 1,0 % de likes. 025 pelo, 0 visitas a 15 h (normal: el contador va con retraso).
-- Siguen siendo pocos datos (1.000-2.550 visitas por video) y casi sin comentarios (5 en total).
+- Con más de 24 h: 24 videos (001-024). 025 pelo (16 h) aún no cuenta, pero arranca igual que todos: 1.209 visitas y 0,5 % de likes. 026 plátanos, 0 a 15 h (retraso normal del contador).
+- Siguen siendo pocos datos (1.000-2.550 visitas por video) y casi sin comentarios (6 en total).
 
 ## Qué funciona
-- **Cola larga**: "desaparecieran"/"vaciar" siguen arriba con el tiempo: 007 mosquitos 2.551, 009 humanos 2.003, 021 océanos 1.543 (el mejor de los recientes). También las preguntas clásicas de Tierra/física: 001 saltar (2.200), 005 dejar de girar (2.115), 014 anillos (1.629).
-- **Likes**: cuerpo humano + "tú": 003 dormir (2,1 %), 012 Marte (2,3 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %).
+- **"Desaparecieran" sigue siendo lo mejor a largo plazo**: 007 mosquitos 2.551 (líder), 009 humanos 2.006, 021 océanos 1.548 (sigue creciendo, 13,8 visitas/h a 112 h).
+- **Tierra/física clásica**: 001 saltar 2.200, 005 dejar de girar 2.115, 002 Luna 1.876, 014 anillos 1.630.
+- **Cuerpo + "tú"** gana en likes: 003 dormir (2.254 visitas, 2,1 %), 012 Marte (2,3 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %).
 
 ## Qué funciona peor
-- Patrón claro: casi todos hacen ~1.000 visitas el primer día y luego solo crecen los que tienen gancho personal o "desaparecer". 023 hibernar se paró en seco (1.104 → 1.105 en 24 h, 0,6 % likes), igual que 022 velocidad de la luz (0,6 %).
-- Espacio lejano / vivir en otro astro, abajo: 020 Luna (0,4 %), 008 agujero negro (0,7 %), 016 Venus. 018 dinosaurios, 0,6 %.
+- Casi todos hacen ~1.000-1.200 el primer día y después solo crecen los de "desaparecer" y Tierra clásica.
+- 024 Muralla China (mito/historia, título sin "qué pasaría si") se paró en seco: 1.150 a 17 h → 1.151 a 40 h. Igual que 023 hibernar (1.109) y 022 velocidad de la luz (0,6 % likes).
+- "Vivir en otro astro" y espacio lejano, abajo: 020 Luna (0,4 %), 016 Venus, 008 agujero negro (0,7 %).
 
-## Qué hago distinto hoy (133-138)
+## Qué hago distinto hoy (139-144)
 - 4 en la línea ganadora:
-  - "Desaparecieran" + cuerpo: 133 bacterias (empieza por las que viven en ti).
-  - Cuerpo + "tú" con física sencilla: 134 el doble de alto (ley del cuadrado-cubo).
-  - Animal + "tú", pero con giro hacia tu cuerpo (no solo "como un X"): 135 branquias (remate: tus arcos branquiales de embrión).
-  - Tierra/física clásica de la familia de 005: 136 la Tierra girando 17 veces más rápido.
-- 2 pruebas: 137 toda el agua de la Tierra en una bola (comparación visual de tamaño, sin "tú") y 138 la habitación más silenciosa del mundo (primer tema de sonido/lugar-récord).
-- Mañana: ver 024 con 24 h (historia/mito) y si 025 pelo (cuerpo + "tú") tiene cola o se para como 023.
+  - "Desaparecieran" + Tierra: 139 volcanes (giro: son la calefacción del planeta).
+  - "Desaparecieran" + animal cercano: 142 gatos (con sorpresa: casi no cazan ratas).
+  - Tierra clásica: 140 la Tierra sin escudo magnético (remate tranquilizador: ya se ha invertido muchas veces).
+  - Cuerpo + "tú" con cuentas sencillas: 141 hacer la fotosíntesis (un día de sol = medio plátano).
+- 2 pruebas: 143 el Sol del tamaño de una naranja (escala visual del espacio, sin "vivir en") y 144 solo cinco sentidos (mito, pero con "tú" y título "¿Qué pasaría si...?", a diferencia de 024).
+- Mañana: ver si 025 pelo tiene cola o se para, y cómo arrancan 026 plátanos y 027 parpadear.

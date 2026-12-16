@@ -1,0 +1,168 @@
+{
+ "id": "139-si-desaparecieran-los-volcanes",
+ "titulo": "¿Qué pasaría si desaparecieran todos los volcanes? 🌋",
+ "descripcion": "Parecen el peligro número uno del planeta, pero sin ellos la Tierra tendría un problema enorme. Esta es la historia.",
+ "hashtags": [
+  "#quepasariasi",
+  "#volcanes",
+  "#tierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "volcanes",
+  "tierra",
+  "dióxido de carbono",
+  "clima",
+  "islas"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿Y SI NO HUBIERA VOLCANES?",
+  "emojis": [
+   "🌋",
+   "🥶"
+  ]
+ },
+ "nota_veracidad": "Cada año entran en erupción entre unos 50 y 70 volcanes (Smithsonian, Global Volcanism Program). Los volcanes y dorsales emiten del orden de 0,3 a 0,4 gigatoneladas de CO2 al año, mientras la meteorización de las rocas lo va retirando del aire (ciclo carbonato-silicato). Sin ese aporte, el CO2 iría bajando y la Tierra se enfriaría; la escala de 'cientos de miles de años' es una estimación aproximada del ritmo de ese ciclo, no una cifra exacta, y el resultado final (Tierra muy helada) es una simplificación. Las islas Canarias, Hawái o Islandia son de origen volcánico. La desgasificación volcánica temprana aportó buena parte de la atmósfera y del agua. El calor interno de la Tierra no desaparecería: es una situación imaginaria.",
+ "fuentes": [
+  "Smithsonian Institution, Global Volcanism Program, 'Volcanoes of the World'",
+  "Burton, Sawyer y Granieri (2013), 'Deep Carbon Emissions from Volcanoes', Reviews in Mineralogy & Geochemistry 75",
+  "Walker, Hays y Kasting (1981), 'A negative feedback mechanism for the long-term stabilization of Earth's surface temperature', J. Geophys. Res. 86"
+ ],
+ "claves": [
+  "volcanes",
+  "calefacción",
+  "dióxido",
+  "islas",
+  "helada"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los volcanes del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌋",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Al principio, buenas noticias: cada año entran en erupción unos sesenta volcanes. Ahora, ninguno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌋"
+   ],
+   "rotulo": "Cero erupciones",
+   "fondo": "volcan",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Los aviones ya no esquivan nubes de ceniza.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "😴"
+   ],
+   "rotulo": "Cielo limpio",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Pero los volcanes hacen algo que casi nadie sabe: son la calefacción del planeta.",
+   "tipo": "sello",
+   "emojis": [
+    "🔥",
+    "🌍"
+   ],
+   "sello": "¡SORPRESA!"
+  },
+  {
+   "texto": "Sueltan dióxido de carbono, que atrapa el calor. Y las rocas, poco a poco, lo quitan del aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🪨"
+   ],
+   "rotulo": "Entra y sale",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Sin volcanes, solo quedaría la parte de quitar.",
+   "tipo": "versus",
+   "emojis": [
+    "🌋",
+    "🪨"
+   ],
+   "rotulos": [
+    "Pone gas",
+    "Quita gas"
+   ],
+   "rotulo": "Se rompe el equilibrio"
+  },
+  {
+   "texto": "Según cálculos aproximados, en unos cientos de miles de años la Tierra se iría enfriando sin parar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "❄️"
+   ],
+   "rotulo": "Tierra helada",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y tampoco nacerían islas nuevas. Canarias, Hawái o Islandia salieron del fuego.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🏝️",
+     "Canarias"
+    ],
+    [
+     "🌺",
+     "Hawái"
+    ],
+    [
+     "🧊",
+     "Islandia"
+    ]
+   ]
+  },
+  {
+   "texto": "Es más: buena parte del aire y del agua del planeta salió, hace miles de millones de años, por los volcanes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "💨"
+   ],
+   "rotulo": "Regalo de los volcanes",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que la próxima vez que veas uno, piensa que es la estufa del planeta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌋",
+    "❤️"
+   ],
+   "rotulo": "Gracias, volcán",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

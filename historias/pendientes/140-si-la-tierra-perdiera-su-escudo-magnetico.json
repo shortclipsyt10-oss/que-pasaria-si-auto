@@ -1,0 +1,151 @@
+{
+ "id": "140-si-la-tierra-perdiera-su-escudo-magnetico",
+ "titulo": "¿Qué pasaría si la Tierra perdiera su escudo magnético? 🧲",
+ "descripcion": "Un escudo invisible nos rodea desde hace miles de millones de años. ¿Qué pasaría si se apagara de golpe?",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "campo magnético",
+  "tierra",
+  "brújula",
+  "auroras",
+  "viento solar",
+  "marte"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI SE APAGA EL ESCUDO?",
+  "emojis": [
+   "🧲",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "El campo magnético terrestre se genera por el movimiento del hierro líquido del núcleo externo y desvía buena parte del viento solar. Sin él, la atmósfera seguiría protegiéndonos de casi toda la radiación en superficie; los satélites y astronautas sí recibirían más. Muchos animales (aves, tortugas marinas, salmones) usan el campo magnético como una de sus pistas para orientarse. Marte perdió su campo global hace unos 4.000 millones de años y la misión MAVEN de la NASA midió cómo el viento solar le arranca atmósfera; que la Tierra perdiera la suya tardaría muchísimo (cientos de millones de años o más) y hay debate científico sobre cuánto protege realmente el campo. El campo se ha invertido muchas veces: la última gran inversión fue hace unos 780.000 años y la vida siguió.",
+ "fuentes": [
+  "NASA (2015), 'NASA Mission Reveals Speed of Solar Wind Stripping Martian Atmosphere' (MAVEN)",
+  "USGS Geomagnetism Program, 'Introduction to Geomagnetism'",
+  "Lohmann y Lohmann (2019), 'Magnetic maps in animal navigation', Journal of Comparative Physiology A 205"
+ ],
+ "claves": [
+  "escudo",
+  "magnético",
+  "brújulas",
+  "Marte",
+  "inversión"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra perdiera de golpe su escudo magnético?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🧲",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Lo fabrica el hierro líquido que gira en el centro de la Tierra, a miles de kilómetros bajo tus pies.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧲"
+   ],
+   "rotulo": "Escudo invisible",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Primer segundo: las brújulas del mundo se vuelven locas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧭",
+    "😵‍💫"
+   ],
+   "rotulo": "Brújulas locas",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Tortugas marinas, salmones y muchas aves usan ese imán para orientarse. Tendrían que fiarse del Sol y las estrellas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐢",
+    "🐟",
+    "🐦"
+   ],
+   "rotulo": "¿Por dónde era?",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Arriba, los satélites y los astronautas recibirían muchas más partículas del Sol.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛰️",
+    "☀️"
+   ],
+   "rotulo": "Viento solar",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Pero aquí abajo, el aire seguiría haciendo de paraguas.",
+   "tipo": "sello",
+   "emojis": [
+    "☂️"
+   ],
+   "sello": "¡A SALVO!"
+  },
+  {
+   "texto": "Marte perdió su escudo hace unos cuatro mil millones de años, y el viento solar le fue arrancando el aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔴",
+    "💨"
+   ],
+   "rotulo": "Lo que le pasó a Marte",
+   "fondo": "marte"
+  },
+  {
+   "texto": "A la Tierra le costaría, probablemente, cientos de millones de años. Y aún se discute cuánto nos protege.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿TANTO?"
+  },
+  {
+   "texto": "Lo curioso: el escudo ya se ha dado la vuelta muchas veces. La última, hace setecientos ochenta mil años.",
+   "tipo": "numero",
+   "valor": "780.000",
+   "unidad": "años",
+   "emojis": [
+    "🔄"
+   ],
+   "rotulo": "Última inversión"
+  },
+  {
+   "texto": "Y la vida siguió como si nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "💪",
+    "🌍"
+   ],
+   "rotulo": "Sigue girando",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

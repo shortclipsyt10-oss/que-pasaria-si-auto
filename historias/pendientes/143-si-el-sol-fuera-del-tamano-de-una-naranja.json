@@ -1,0 +1,157 @@
+{
+ "id": "143-si-el-sol-fuera-del-tamano-de-una-naranja",
+ "titulo": "¿Y si el Sol fuera del tamaño de una naranja? Así de vacío está el espacio 🍊",
+ "descripcion": "Encogemos el sistema solar hasta que el Sol cabe en tu mano. Lo difícil es encontrar todo lo demás.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#sistemasolar",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sol",
+  "sistema solar",
+  "escala",
+  "planetas",
+  "estrellas"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "EL SOL, UNA NARANJA",
+  "emojis": [
+   "🍊",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Escala aplicada: Sol de 10 cm de diámetro (el Sol real mide unos 1,39 millones de km), es decir, unas 14.000 millones de veces más pequeño. A esa escala la Tierra mide 0,9 mm y está a unos 10,8 m; la Luna, 0,25 mm a 2,8 cm de la Tierra; Júpiter, 1 cm a unos 56 m; Neptuno, a unos 320 m. Próxima Centauri (4,24 años luz) quedaría a unos 2.900 km. Cálculo propio con datos de NASA; los planetas no están en fila y las distancias son medias.",
+ "fuentes": [
+  "NASA, 'Sun: Facts' y 'Planetary Fact Sheet' (NSSDCA)",
+  "NASA, 'Proxima Centauri b' (distancia 4,24 años luz)",
+  "Exploratorium, 'Build a Solar System' (calculadora de escala)"
+ ],
+ "claves": [
+  "naranja",
+  "sal",
+  "pasos",
+  "vacío",
+  "kilómetros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si encogiéramos el Sol hasta que fuera del tamaño de una naranja?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍊",
+    "☀️"
+   ]
+  },
+  {
+   "texto": "Pones la naranja-Sol en el suelo de un parque. Ahora, a buscar la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍊"
+   ],
+   "rotulo": "El Sol en tu mano",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La Tierra sería un granito de sal de menos de un milímetro.",
+   "tipo": "versus",
+   "emojis": [
+    "🍊",
+    "🧂"
+   ],
+   "rotulos": [
+    "Sol",
+    "Tierra"
+   ],
+   "rotulo": "Gigante contra grano"
+  },
+  {
+   "texto": "Y estaría a unos once metros. Unos quince pasos largos.",
+   "tipo": "numero",
+   "valor": "11",
+   "unidad": "metros",
+   "emojis": [
+    "👣"
+   ],
+   "rotulo": "Distancia al Sol"
+  },
+  {
+   "texto": "La Luna, una motita de polvo a tres centímetros de la Tierra. Todos los astronautas que llegaron a ella viajaron menos que el ancho de tu dedo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "🚀"
+   ],
+   "rotulo": "Viaje a la Luna",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Júpiter, el gigante, sería una canica de un centímetro... a más de cincuenta metros de la naranja.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔵",
+    "🍊"
+   ],
+   "rotulo": "Canica lejana",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Y Neptuno, a unos trescientos veinte metros. Ya ni ves la naranja.",
+   "tipo": "numero",
+   "valor": "320",
+   "unidad": "metros",
+   "emojis": [
+    "🪐"
+   ],
+   "rotulo": "Hasta Neptuno"
+  },
+  {
+   "texto": "Ahora la gran pregunta: ¿dónde estaría la siguiente estrella, otra naranja?",
+   "tipo": "sello",
+   "emojis": [
+    "⭐",
+    "❓"
+   ],
+   "sello": "¿DÓNDE?"
+  },
+  {
+   "texto": "A unos dos mil novecientos kilómetros. Como ir de Lisboa a Varsovia para encontrar la siguiente fruta.",
+   "tipo": "numero",
+   "valor": "2.900",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🍊"
+   ],
+   "rotulo": "La estrella más cercana"
+  },
+  {
+   "texto": "Por eso el espacio se llama así: es casi todo hueco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌"
+   ],
+   "rotulo": "Casi todo vacío",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "id": "144-si-solo-tuvieras-cinco-sentidos",
+ "titulo": "¿Qué pasaría si de verdad solo tuvieras cinco sentidos? 👁️",
+ "descripcion": "Nos enseñaron que son cinco: vista, oído, olfato, gusto y tacto. Pero si solo tuvieras esos, no podrías ni caminar.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#mitos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sentidos",
+  "cuerpo humano",
+  "equilibrio",
+  "propiocepción",
+  "mitos"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SOLO CINCO SENTIDOS?",
+  "emojis": [
+   "👁️",
+   "👂"
+  ]
+ },
+ "nota_veracidad": "La lista de cinco sentidos viene de Aristóteles (De Anima). La neurociencia reconoce además, entre otros, el equilibrio (sistema vestibular del oído interno), la propiocepción (posición del cuerpo), la termocepción, la nocicepción y la interocepción (hambre, sed, latido). Cuántos sentidos hay depende de cómo se cuenten: las cifras más citadas van de unos 9 a más de 20. La temperatura y el dolor a veces se agrupan en el 'tacto', aunque usan receptores distintos. Las consecuencias descritas son una simplificación de lo que se observa en personas que pierden alguno de estos sentidos.",
+ "fuentes": [
+  "Aristóteles, 'Acerca del alma' (De Anima), libro II",
+  "Purves et al. (2018), 'Neuroscience', 6.ª ed., Oxford University Press",
+  "Proske y Gandevia (2012), 'The proprioceptive senses', Physiological Reviews 92"
+ ],
+ "claves": [
+  "cinco",
+  "equilibrio",
+  "propiocepción",
+  "nariz",
+  "sentidos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si de verdad solo tuvieras cinco sentidos, como en el cole?",
+   "tipo": "pregunta",
+   "emojis": [
+    "👁️",
+    "👂"
+   ]
+  },
+  {
+   "texto": "Vista, oído, olfato, gusto y tacto. La lista es de Aristóteles, de hace más de dos mil años.",
+   "tipo": "fecha",
+   "anio": "350 a. C.",
+   "emojis": [
+    "📜"
+   ],
+   "rotulo": "La lista de Aristóteles"
+  },
+  {
+   "texto": "Te levantas de la cama y... al suelo. Te falta el equilibrio, que vive dentro de tu oído.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌀",
+    "😵"
+   ],
+   "rotulo": "Sin equilibrio",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Cierras los ojos e intentas tocarte la nariz. Imposible: no sabrías dónde está tu propia mano.",
+   "tipo": "sello",
+   "emojis": [
+    "👃",
+    "✋"
+   ],
+   "sello": "¡FALLASTE!"
+  },
+  {
+   "texto": "Ese sentido se llama propiocepción, y te dice dónde está cada parte de tu cuerpo sin mirar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦵",
+    "💪"
+   ],
+   "rotulo": "Propiocepción",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Tampoco notarías el hambre ni la sed. Comerías solo cuando te acordaras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍽️",
+    "🤷"
+   ],
+   "rotulo": "¿Tenía hambre?",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y otros sentidos que sueles meter en el tacto, como el calor o el dolor, usan sensores propios.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌡️",
+     "Temperatura"
+    ],
+    [
+     "⚠️",
+     "Dolor"
+    ],
+    [
+     "🫀",
+     "Tu latido"
+    ]
+   ]
+  },
+  {
+   "texto": "Entonces, ¿cuántos tenemos? Depende de cómo se cuenten: entre nueve y más de veinte.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔"
+   ],
+   "sello": "¿CUÁNTOS?"
+  },
+  {
+   "texto": "Así que cada vez que caminas sin mirarte los pies, estás usando superpoderes que nadie te contó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦸",
+    "👣"
+   ],
+   "rotulo": "Superpoderes ocultos",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pruébalo: cierra los ojos y tócate la nariz. Ahí lo tienes.",
+   "tipo": "emoji",
+   "emojis": [
+    "👃",
+    "😄"
+   ],
+   "rotulo": "Funciona",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
