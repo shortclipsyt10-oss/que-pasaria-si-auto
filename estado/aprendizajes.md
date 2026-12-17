@@ -1,24 +1,25 @@
-# Aprendizajes (16/12/2026)
+# Aprendizajes (17/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 24 videos (001-024). 025 pelo (16 h) aún no cuenta, pero arranca igual que todos: 1.209 visitas y 0,5 % de likes. 026 plátanos, 0 a 15 h (retraso normal del contador).
+- Con más de 24 h: 25 videos (001-025). 026 plátanos (16 h, 991 visitas, 0,4 % likes) aún no cuenta; 027 parpadear, 0 a 15 h (retraso normal del contador).
 - Siguen siendo pocos datos (1.000-2.550 visitas por video) y casi sin comentarios (6 en total).
 
 ## Qué funciona
-- **"Desaparecieran" sigue siendo lo mejor a largo plazo**: 007 mosquitos 2.551 (líder), 009 humanos 2.006, 021 océanos 1.548 (sigue creciendo, 13,8 visitas/h a 112 h).
-- **Tierra/física clásica**: 001 saltar 2.200, 005 dejar de girar 2.115, 002 Luna 1.876, 014 anillos 1.630.
-- **Cuerpo + "tú"** gana en likes: 003 dormir (2.254 visitas, 2,1 %), 012 Marte (2,3 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %).
+- **"Desaparecieran" sigue liderando a largo plazo**: 007 mosquitos 2.551, 009 humanos 2.006, 021 océanos 1.549 (el que más crece ahora).
+- **Tierra/física clásica**: 001 saltar 2.201, 005 dejar de girar 2.115, 002 Luna 1.876, 014 anillos 1.630 (sigue sumando ~5 visitas/h).
+- **Cuerpo + "tú" con un hábito cotidiano ("dejaras de...")** gana en likes: 003 dormir (2.254 visitas, 2,1 %), 012 Marte (2,3 %), 004 agujero (1,9 %).
 
 ## Qué funciona peor
-- Casi todos hacen ~1.000-1.200 el primer día y después solo crecen los de "desaparecer" y Tierra clásica.
-- 024 Muralla China (mito/historia, título sin "qué pasaría si") se paró en seco: 1.150 a 17 h → 1.151 a 40 h. Igual que 023 hibernar (1.109) y 022 velocidad de la luz (0,6 % likes).
-- "Vivir en otro astro" y espacio lejano, abajo: 020 Luna (0,4 %), 016 Venus, 008 agujero negro (0,7 %).
+- 025 pelo confirma el patrón: 1.209 visitas a 16 h → 1.215 a 40 h. Se paró en seco y solo 0,5 % de likes. Cuerpo "curioso" sin consecuencia fuerte no tiene cola.
+- 024 Muralla China (mito/historia, título sin "qué pasaría si") estancado en 1.151. 023 hibernar (1.120) y 022 velocidad de la luz (0,6 %) también.
+- Vivir en otro astro y espacio lejano siguen abajo: 020 Luna (0,4 %), 016 Venus, 008 agujero negro.
+- Comida (026 plátanos) arranca igual que todos (~1.000) pero con muy pocos likes.
 
-## Qué hago distinto hoy (139-144)
+## Qué hago distinto hoy (145-150)
 - 4 en la línea ganadora:
-  - "Desaparecieran" + Tierra: 139 volcanes (giro: son la calefacción del planeta).
-  - "Desaparecieran" + animal cercano: 142 gatos (con sorpresa: casi no cazan ratas).
-  - Tierra clásica: 140 la Tierra sin escudo magnético (remate tranquilizador: ya se ha invertido muchas veces).
-  - Cuerpo + "tú" con cuentas sencillas: 141 hacer la fotosíntesis (un día de sol = medio plátano).
-- 2 pruebas: 143 el Sol del tamaño de una naranja (escala visual del espacio, sin "vivir en") y 144 solo cinco sentidos (mito, pero con "tú" y título "¿Qué pasaría si...?", a diferencia de 024).
-- Mañana: ver si 025 pelo tiene cola o se para, y cómo arrancan 026 plátanos y 027 parpadear.
+  - "Desaparecieran" + animal cercano: 145 pájaros (remate: son los últimos dinosaurios).
+  - "Desaparecieran" + Tierra: 146 montañas (giro: el planeta queda bajo 2,6 km de agua).
+  - Tierra clásica tipo "dejara de girar": 147 la Tierra gira al revés (simulación real del Max Planck: Sáhara verde).
+  - Cuerpo + "tú" + "dejaras de": 148 un mes sin ducharte (humor cotidiano, remate tranquilizador).
+- 2 pruebas: 149 hormigas del tamaño de un perro (animal + física de escala, nada de "vivir en") y 150 arenas movedizas (mito de película con "tú" y título "¿Qué pasaría si...?" con coletilla "La ciencia dice otra cosa").
+- Mañana: ver si 026 plátanos y 027 parpadear tienen cola, y vigilar 021 océanos como candidato a nuevo líder.

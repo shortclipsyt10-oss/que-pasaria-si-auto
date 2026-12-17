@@ -1,0 +1,162 @@
+{
+ "id": "148-si-dejaras-de-ducharte-un-mes",
+ "titulo": "¿Qué pasaría si dejaras de ducharte durante un mes entero? 🚿",
+ "descripcion": "Treinta días sin agua ni jabón. Tu piel aguantaría mejor de lo que crees; tus amigos, no tanto.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#piel",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ducha",
+  "piel",
+  "sudor",
+  "bacterias",
+  "olor"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿UN MES SIN DUCHA?",
+  "emojis": [
+   "🚿",
+   "🤢"
+  ]
+ },
+ "nota_veracidad": "Tenemos entre 2 y 4 millones de glándulas sudoríparas (Baker, 2019). El sudor recién salido casi no huele: el olor lo producen bacterias de la piel, como Staphylococcus hominis, al transformar compuestos del sudor (Rudden et al., 2020). La capa externa de la piel se renueva en unas cuatro semanas y perdemos decenas de miles de células por minuto (cifra aproximada y variable). Harvard Health recuerda que ducharse a diario no es imprescindible para la piel, aunque lavarse las manos sí es importante. Los efectos concretos en cada persona varían.",
+ "fuentes": [
+  "Baker (2019), \"Physiology of sweat gland function: The roles of sweating and sweat composition in human health\", Temperature 6",
+  "Rudden et al. (2020), \"The molecular basis of thioalcohol production in human body odour\", Scientific Reports 10",
+  "Harvard Health Publishing (2019), \"Showering daily — is it necessary?\""
+ ],
+ "claves": [
+  "ducha",
+  "sudor",
+  "bacterias",
+  "piel",
+  "olor"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si dejaras de ducharte durante un mes entero?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🚿",
+    "❌"
+   ]
+  },
+  {
+   "texto": "Día uno: nada raro. Tu piel tiene entre dos y cuatro millones de glándulas de sudor trabajando.",
+   "tipo": "numero",
+   "valor": "4.000.000",
+   "unidad": "glándulas",
+   "emojis": [
+    "💦"
+   ],
+   "rotulo": "Fábricas de sudor"
+  },
+  {
+   "texto": "Y aquí va el secreto: el sudor casi no huele. El olor lo fabrican las bacterias que se lo comen.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦠",
+    "🍽️"
+   ],
+   "rotulo": "Bacterias cenando",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Día tres: las bacterias ya tienen fiesta en tus axilas.",
+   "tipo": "sello",
+   "emojis": [
+    "🦠",
+    "🎉"
+   ],
+   "sello": "¡FIESTA!"
+  },
+  {
+   "texto": "Día siete: en el autobús, la gente se aparta un poquito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚌",
+    "😷"
+   ],
+   "rotulo": "Hueco a tu lado",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Mientras, sueltas decenas de miles de células de piel por minuto. Sin ducha, se acumulan.",
+   "tipo": "numero",
+   "valor": "30.000",
+   "unidad": "células por minuto",
+   "emojis": [
+    "🧍"
+   ],
+   "rotulo": "Piel que se cae"
+  },
+  {
+   "texto": "El pelo se pondría grasiento y pesado.",
+   "tipo": "emoji",
+   "emojis": [
+    "💇",
+    "🛢️"
+   ],
+   "rotulo": "Pelo de aceite",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Lo curioso: los dermatólogos dicen que tu piel, probablemente, aguantaría bien. Ducharse a diario no es obligatorio.",
+   "tipo": "duda",
+   "emojis": [
+    "🧴"
+   ],
+   "sello": "¿Y LA PIEL?"
+  },
+  {
+   "texto": "Eso sí: lavarse las manos sigue siendo imprescindible.",
+   "tipo": "versus",
+   "emojis": [
+    "🧼",
+    "🦠"
+   ],
+   "rotulos": [
+    "Jabón",
+    "Microbios"
+   ],
+   "rotulo": "Gana el jabón"
+  },
+  {
+   "texto": "Así que tu cuerpo sobreviviría al mes. Tus amigos, quizás no tanto. Mejor abre el grifo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚿",
+    "😌"
+   ],
+   "rotulo": "Ducha, por favor",
+   "fondo": "casa",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

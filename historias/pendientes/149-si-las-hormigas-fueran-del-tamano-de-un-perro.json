@@ -1,0 +1,157 @@
+{
+ "id": "149-si-las-hormigas-fueran-del-tamano-de-un-perro",
+ "titulo": "¿Qué pasaría si las hormigas fueran del tamaño de un perro? 🐜",
+ "descripcion": "Una hormiga levanta muchas veces su peso. ¿Y si midiera como tu perro? La física tiene una respuesta muy tranquilizadora.",
+ "hashtags": [
+  "#quepasariasi",
+  "#hormigas",
+  "#animales",
+  "#fisica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hormigas",
+  "insectos",
+  "gigantes",
+  "física",
+  "oxígeno"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿HORMIGAS GIGANTES?",
+  "emojis": [
+   "🐜",
+   "🐕"
+  ]
+ },
+ "nota_veracidad": "Ley del cuadrado-cubo: si un animal se agranda 60 veces, su peso crece unas 216.000 veces (60³) y la fuerza de sus músculos, que depende de la sección, solo unas 3.600 veces (60²). Los insectos respiran por tráqueas y el oxígeno llega por difusión, lo que limita su tamaño (Kaiser et al., 2007). En el Carbonífero, con más oxígeno en el aire (en torno al 30 %, según varias estimaciones), vivió Meganeuropsis, con unos 70 cm de envergadura. Que una hormiga gigante se \"ahogaría\" es una simplificación; el resultado exacto depende de supuestos.",
+ "fuentes": [
+  "Kaiser et al. (2007), \"Increase in tracheal investment with beetle size supports hypothesis of oxygen limitation on insect gigantism\", PNAS 104",
+  "Haldane (1926), \"On Being the Right Size\"",
+  "Harrison, Kaiser y VandenBrooks (2010), \"Atmospheric oxygen level and the evolution of insect body size\", Proc. R. Soc. B 277"
+ ],
+ "claves": [
+  "hormigas",
+  "peso",
+  "patas",
+  "oxígeno",
+  "gigante"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si las hormigas fueran del tamaño de un perro?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐜",
+    "🐕"
+   ]
+  },
+  {
+   "texto": "Una hormiga normal levanta muchas veces su propio peso. Gigante, parecería imparable.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐜",
+    "💪"
+   ],
+   "rotulo": "Superfuerza",
+   "fondo": "campo",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero hagamos cuentas. Para ser como un perro, tendría que crecer unas sesenta veces.",
+   "tipo": "numero",
+   "valor": "60",
+   "unidad": "veces más grande",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "Hormiga XXL"
+  },
+  {
+   "texto": "Su peso se multiplicaría por doscientos dieciséis mil.",
+   "tipo": "numero",
+   "valor": "216.000",
+   "unidad": "veces más pesada",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Peso"
+  },
+  {
+   "texto": "Y la fuerza de sus patas, solo por tres mil seiscientos.",
+   "tipo": "versus",
+   "emojis": [
+    "⚖️",
+    "🦵"
+   ],
+   "rotulos": [
+    "Peso",
+    "Fuerza"
+   ],
+   "rotulo": "Pierde la fuerza"
+  },
+  {
+   "texto": "Resultado: la superhormiga apenas podría sostener su propio cuerpo.",
+   "tipo": "sello",
+   "emojis": [
+    "🐜",
+    "😵"
+   ],
+   "sello": "¡PLOF!"
+  },
+  {
+   "texto": "Y hay otro problema: los insectos no tienen pulmones. El aire entra por tubitos finísimos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫁",
+    "❌"
+   ],
+   "rotulo": "Sin pulmones",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En una hormiga gigante, el oxígeno no llegaría bien al centro. Se quedaría sin aliento.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "🐜"
+   ],
+   "rotulo": "Sin aliento",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Hace trescientos millones de años, con más oxígeno en el aire, sí hubo libélulas de setenta centímetros.",
+   "tipo": "duda",
+   "emojis": [
+    "🪰"
+   ],
+   "sello": "¿GIGANTES?"
+  },
+  {
+   "texto": "Así que puedes dormir tranquilo. Las hormigas gigantes de las películas no podrían ni levantarse del sofá.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛋️",
+    "😴"
+   ],
+   "rotulo": "Tranquilidad",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

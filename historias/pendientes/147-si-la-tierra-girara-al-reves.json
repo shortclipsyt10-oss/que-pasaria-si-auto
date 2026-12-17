@@ -1,0 +1,161 @@
+{
+ "id": "147-si-la-tierra-girara-al-reves",
+ "titulo": "¿Qué pasaría si la Tierra empezara a girar al revés? 🔄",
+ "descripcion": "El Sol saldría por el oeste, y eso sería lo de menos. Unos científicos lo simularon y el mapa del mundo cambia.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#clima",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tierra",
+  "rotación",
+  "sahara",
+  "venus",
+  "clima"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI GIRA AL REVÉS?",
+  "emojis": [
+   "🌍",
+   "🔄"
+  ]
+ },
+ "nota_veracidad": "Se basa en la simulación del Instituto Max Planck de Meteorología (Mikolajewicz et al., 2018) con un modelo climático de la Tierra girando en sentido contrario: el Sáhara se volvía verde, aparecían desiertos en otras regiones, cambiaban las corrientes oceánicas y Europa occidental tenía inviernos más fríos. Es un modelo, no una predicción exacta. Se supone que el cambio de giro es instantáneo e inofensivo, cosa físicamente imposible. Venus gira en sentido contrario y allí el Sol sale por el oeste (NASA).",
+ "fuentes": [
+  "Mikolajewicz et al. (2018), \"The climate of a retrograde rotating Earth\", Earth System Dynamics Discussions / EGU General Assembly",
+  "Instituto Max Planck de Meteorología (2018), nota de prensa sobre la Tierra retrógrada",
+  "NASA Solar System Exploration, \"Venus: Facts\""
+ ],
+ "claves": [
+  "al revés",
+  "oeste",
+  "Sáhara",
+  "verde",
+  "Europa"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana la Tierra empezara a girar al revés?",
+   "tipo": "emoji",
+   "emojis": [
+    "🔄",
+    "🌍"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Supongamos que el cambio es suave y nadie sale volando. Lo primero: el Sol saldría por el oeste.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌅",
+    "🧭"
+   ],
+   "rotulo": "Amanece al revés",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Eso ya pasa en un planeta: Venus gira al revés que casi todos los demás.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪐",
+    "☀️"
+   ],
+   "rotulo": "Como Venus",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero lo bueno viene con el clima. Unos científicos alemanes lo simularon con un superordenador.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "🌦️"
+   ],
+   "rotulo": "Simulación",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Los vientos cambiarían de dirección, y con ellos, la lluvia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌬️",
+    "🌧️"
+   ],
+   "rotulo": "Vientos al revés",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Resultado sorprendente: el desierto del Sáhara se volvería verde.",
+   "tipo": "sello",
+   "emojis": [
+    "🏜️",
+    "🌳"
+   ],
+   "sello": "¡VERDE!"
+  },
+  {
+   "texto": "A cambio, aparecerían desiertos en otros sitios del mundo.",
+   "tipo": "versus",
+   "emojis": [
+    "🏜️",
+    "🌳"
+   ],
+   "rotulos": [
+    "Antes desierto",
+    "Ahora selva"
+   ],
+   "rotulo": "Cambio de mapa"
+  },
+  {
+   "texto": "Y en Europa, el viento llegaría desde la fría Siberia. Inviernos mucho más duros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "❄️"
+   ],
+   "rotulo": "Abrígate",
+   "fondo": "nieve",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Hasta las corrientes del océano darían la vuelta. Probablemente, el mapa de cultivos cambiaría entero.",
+   "tipo": "duda",
+   "emojis": [
+    "🌊",
+    "🌾"
+   ],
+   "sello": "¿NUEVO MAPA?"
+  },
+  {
+   "texto": "Así que no lo olvides: el desierto de hoy podría ser la selva de mañana. Solo hace falta girar al revés.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔄",
+    "🌴"
+   ],
+   "rotulo": "Todo depende del giro",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

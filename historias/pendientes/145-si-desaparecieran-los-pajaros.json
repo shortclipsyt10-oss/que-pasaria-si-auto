@@ -1,0 +1,158 @@
+{
+ "id": "145-si-desaparecieran-los-pajaros",
+ "titulo": "¿Qué pasaría si desaparecieran todos los pájaros del mundo? 🐦",
+ "descripcion": "Ni un pío por la mañana. Parece un detalle, pero los pájaros hacen trabajos que nadie más quiere hacer.",
+ "hashtags": [
+  "#quepasariasi",
+  "#pajaros",
+  "#animales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "pájaros",
+  "aves",
+  "insectos",
+  "bosques",
+  "dinosaurios"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿Y SI NO HUBIERA PÁJAROS?",
+  "emojis": [
+   "🐦",
+   "❓"
+  ]
+ },
+ "nota_veracidad": "Callaghan, Nakagawa y Cornwell (2021) estimaron unos 50.000 millones de aves en el mundo (con mucha incertidumbre). Nyffeler, Şekercioğlu y Whelan (2018) calcularon que las aves insectívoras comen entre 400 y 500 millones de toneladas de presas al año. Los arrendajos entierran miles de bellotas cada otoño y olvidan parte, lo que ayuda a plantar robles (Bossema 1979). Las aves son dinosaurios terópodos según el consenso paleontológico. Cuánto crecerían las plagas sin aves es una estimación especulativa.",
+ "fuentes": [
+  "Callaghan, Nakagawa y Cornwell (2021), \"Global abundance estimates for 9,700 bird species\", PNAS 118",
+  "Nyffeler, Şekercioğlu y Whelan (2018), \"Insectivorous birds consume an estimated 400–500 million tons of prey annually\", The Science of Nature 105",
+  "Whelan, Wenny y Marquis (2008), \"Ecosystem services provided by birds\", Annals of the New York Academy of Sciences 1134",
+  "Bossema (1979), \"Jays and oaks: an eco-ethological study of a symbiosis\", Behaviour 70"
+ ],
+ "claves": [
+  "pájaros",
+  "insectos",
+  "bellotas",
+  "dinosaurios",
+  "silencio"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los pájaros del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐦",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Unos cincuenta mil millones de pájaros, según un estudio. Seis por cada persona.",
+   "tipo": "numero",
+   "valor": "50.000.000.000",
+   "unidad": "pájaros",
+   "emojis": [
+    "🐦"
+   ],
+   "rotulo": "Aves en el mundo"
+  },
+  {
+   "texto": "Lo primero que notarías: un amanecer en silencio total. Ni un pío.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌅",
+    "🤫"
+   ],
+   "rotulo": "Silencio raro",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Después, los bichos. Los pájaros se comen cada año unos cuatrocientos millones de toneladas de insectos.",
+   "tipo": "numero",
+   "valor": "400.000.000",
+   "unidad": "toneladas",
+   "emojis": [
+    "🐛"
+   ],
+   "rotulo": "Insectos comidos al año"
+  },
+  {
+   "texto": "Sin ellos, orugas y pulgones tendrían un banquete libre en campos y huertos.",
+   "tipo": "sello",
+   "emojis": [
+    "🐛",
+    "🥬"
+   ],
+   "sello": "¡BUFÉ LIBRE!"
+  },
+  {
+   "texto": "Los bosques también lo notarían. Un arrendajo entierra miles de bellotas y olvida muchas. Así planta robles sin querer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌰",
+    "🌳"
+   ],
+   "rotulo": "Jardinero despistado",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Muchas flores se quedarían sin el colibrí que las poliniza.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌺",
+    "🐦"
+   ],
+   "rotulo": "Flores solas",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Probablemente, las plagas crecerían tanto que tendríamos que vigilar las cosechas a mano.",
+   "tipo": "duda",
+   "emojis": [
+    "🌾"
+   ],
+   "sello": "¿PLAGAS?"
+  },
+  {
+   "texto": "Y aquí viene lo más curioso: perderíamos a los últimos dinosaurios que quedan.",
+   "tipo": "versus",
+   "emojis": [
+    "🦖",
+    "🐔"
+   ],
+   "rotulos": [
+    "Tiranosaurio",
+    "Gallina"
+   ],
+   "rotulo": "Familia lejana"
+  },
+  {
+   "texto": "Así que la próxima vez que una paloma te robe una patata, piensa que trabaja para el planeta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍟",
+    "🕊️"
+   ],
+   "rotulo": "Trabajadora",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

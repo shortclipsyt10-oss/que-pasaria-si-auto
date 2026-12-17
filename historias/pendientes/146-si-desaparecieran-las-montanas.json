@@ -1,0 +1,157 @@
+{
+ "id": "146-si-desaparecieran-las-montanas",
+ "titulo": "¿Qué pasaría si desaparecieran todas las montañas de la Tierra? ⛰️",
+ "descripcion": "Imagina la Tierra lisa como una pelota: sin Everest, sin valles y sin fondo del mar. El agua tendría algo que decir.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#montañas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "montañas",
+  "everest",
+  "océano",
+  "tierra",
+  "ríos"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI NO HUBIERA MONTAÑAS?",
+  "emojis": [
+   "⛰️",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "En los océanos hay unos 1.335 millones de km³ de agua (USGS) y la superficie terrestre es de unos 510 millones de km²: si la Tierra fuera una esfera lisa, el agua la cubriría con una capa de unos 2,6 km. El Everest mide 8.849 m (medición de 2020). Barnett et al. (2005) estimaron que más de una sexta parte de la humanidad depende del agua de glaciares y nieve de montaña. Se simplifica: se supone que todo el relieve, incluido el fondo marino, se aplana a la vez; la vida en barcos y el clima resultante son especulación.",
+ "fuentes": [
+  "USGS Water Science School, \"How much water is there on Earth?\"",
+  "Barnett, Adam y Lettenmaier (2005), \"Potential impacts of a warming climate on water availability in snow-dominated regions\", Nature 438",
+  "Nepal y China (2020), medición conjunta del Everest: 8.848,86 m"
+ ],
+ "claves": [
+  "montañas",
+  "Everest",
+  "océano",
+  "ríos",
+  "barco"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si de pronto desaparecieran todas las montañas de la Tierra?",
+   "tipo": "emoji",
+   "emojis": [
+    "⛰️",
+    "❓"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Adiós al Everest, con sus ocho mil ochocientos cuarenta y nueve metros.",
+   "tipo": "numero",
+   "valor": "8.849",
+   "unidad": "metros",
+   "emojis": [
+    "🏔️"
+   ],
+   "rotulo": "Everest"
+  },
+  {
+   "texto": "Pero si todo se aplana, también se aplana el fondo del mar. Y el agua no tiene dónde esconderse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "😮"
+   ],
+   "rotulo": "Sin huecos",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Haz cuentas: el agua de los océanos cubriría el planeta entero con unos dos mil seiscientos metros de profundidad.",
+   "tipo": "numero",
+   "valor": "2.600",
+   "unidad": "metros de agua",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Océano global"
+  },
+  {
+   "texto": "La Tierra se convertiría en una bola azul sin una sola playa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🔵"
+   ],
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Nos tocaría vivir en barcos gigantes. Probablemente, con mucho pescado en el menú.",
+   "tipo": "duda",
+   "emojis": [
+    "🚢",
+    "🐟"
+   ],
+   "sello": "¿VIDA EN BARCO?"
+  },
+  {
+   "texto": "Y aunque quedara tierra seca, sin montañas faltaría otra cosa: los ríos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏞️",
+    "❌"
+   ],
+   "rotulo": "¿Y los ríos?",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Las montañas frenan las nubes, guardan nieve y la sueltan poco a poco. Más de mil millones de personas beben de esa nieve.",
+   "tipo": "numero",
+   "valor": "1.000.000.000",
+   "unidad": "personas",
+   "emojis": [
+    "❄️"
+   ],
+   "rotulo": "Beben de la montaña"
+  },
+  {
+   "texto": "Sin montañas no hay esquí, ni senderismo, ni foto en la cumbre.",
+   "tipo": "sello",
+   "emojis": [
+    "🎿",
+    "📸"
+   ],
+   "sello": "¡SE ACABÓ!"
+  },
+  {
+   "texto": "Así que, la próxima vez que te canse una cuesta, dale las gracias. Te está dando de beber.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥾",
+    "💧"
+   ],
+   "rotulo": "Gracias, cuesta",
+   "fondo": "bosque",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "150-si-cayeras-en-arenas-movedizas",
+ "titulo": "¿Qué pasaría si cayeras en arenas movedizas? La ciencia dice otra cosa 🏜️",
+ "descripcion": "En las películas, la arena se traga al protagonista. Unos físicos lo comprobaron en el laboratorio y la realidad es mucho más curiosa.",
+ "hashtags": [
+  "#quepasariasi",
+  "#arenasmovedizas",
+  "#fisica",
+  "#mitos",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "arenas movedizas",
+  "física",
+  "mitos",
+  "densidad",
+  "películas"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿TE TRAGA LA ARENA?",
+  "emojis": [
+   "🏜️",
+   "🦵"
+  ]
+ },
+ "nota_veracidad": "Bonn et al. (2005, Nature) estudiaron arenas movedizas reales y de laboratorio: tienen una densidad de unos 2 g/cm³, el doble que el cuerpo humano (≈1 g/cm³), así que una persona se hunde como mucho hasta la cintura. Sacar un pie atrapado a 1 cm/s requeriría una fuerza del orden de un millón de newtons, comparable a levantar un coche mediano. La salida recomendada es mover las piernas despacio para que entre agua y repartir el peso tumbándose hacia atrás. El peligro real en algunas costas es la marea, no la arena.",
+ "fuentes": [
+  "Bonn, Kellay, Prochnow, Ben-Amar y Meunier (2005), \"Quicksand and the people\", Nature 437",
+  "Khaldoun et al. (2005), \"Liquefaction of quicksand under stress\", Nature 437 (Brief Communication)"
+ ],
+ "claves": [
+  "arena",
+  "flotas",
+  "cintura",
+  "despacio",
+  "película"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pisaras arenas movedizas, como en las películas?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🏜️",
+    "🦵"
+   ]
+  },
+  {
+   "texto": "Primer segundo: la arena parece sólida. Pisas, y de repente se vuelve sopa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦶",
+    "🥣"
+   ],
+   "rotulo": "Arena sopa",
+   "fondo": "playa",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Te hundes, y en las películas aquí se acaba la historia.",
+   "tipo": "sello",
+   "emojis": [
+    "🎬",
+    "😱"
+   ],
+   "sello": "¡ATRAPADO!"
+  },
+  {
+   "texto": "Pero unos físicos lo probaron en el laboratorio. Y la arena tiene un secreto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "🏜️"
+   ],
+   "rotulo": "Experimento",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Es el doble de densa que tu cuerpo. Así que flotas, como un corcho.",
+   "tipo": "versus",
+   "emojis": [
+    "🏜️",
+    "🧍"
+   ],
+   "rotulos": [
+    "Arena: 2",
+    "Tú: 1"
+   ],
+   "rotulo": "Densidad"
+  },
+  {
+   "texto": "Como mucho te hundirías hasta la cintura. Nunca entero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧍",
+    "👍"
+   ],
+   "rotulo": "Hasta la cintura",
+   "fondo": "playa",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El problema es salir. Tirar fuerte de un pie costaría tanto como levantar un coche.",
+   "tipo": "numero",
+   "valor": "1.000.000",
+   "unidad": "newtons",
+   "emojis": [
+    "🚗"
+   ],
+   "rotulo": "Fuerza para tirar"
+  },
+  {
+   "texto": "El truco: mueve las piernas despacito para que entre agua y túmbate hacia atrás.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐢",
+     "Despacio"
+    ],
+    [
+     "💧",
+     "Deja entrar agua"
+    ],
+    [
+     "🛌",
+     "Túmbate"
+    ]
+   ]
+  },
+  {
+   "texto": "Poco a poco, la arena te suelta. Con paciencia, sales tú solo.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "🎉"
+   ],
+   "rotulo": "Libre",
+   "fondo": "playa",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así que, si alguna vez te pasa, no hagas como en el cine. Ten calma: la física juega a tu favor.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠",
+    "🏆"
+   ],
+   "rotulo": "Gana la física",
+   "fondo": "desierto",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
