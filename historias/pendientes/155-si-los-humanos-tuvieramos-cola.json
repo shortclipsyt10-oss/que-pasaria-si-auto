@@ -1,0 +1,162 @@
+{
+ "id": "155-si-los-humanos-tuvieramos-cola",
+ "titulo": "¿Qué pasaría si los humanos tuviéramos cola? 🐒",
+ "descripcion": "Todos tuvimos una cola antes de nacer. Un estudio de 2024 encontró el pequeño cambio genético que hizo que la perdiéramos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#evolucion",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cola",
+  "evolución",
+  "cuerpo humano",
+  "genética",
+  "monos"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI TUVIERAS COLA?",
+  "emojis": [
+   "🐒",
+   "🧍"
+  ]
+ },
+ "nota_veracidad": "Los embriones humanos tienen una pequeña cola hacia la cuarta-quinta semana que desaparece hacia la octava; queda el coxis, de 3-5 vértebras fusionadas. Xia et al. (2024, Nature) identificaron una inserción de un elemento Alu en el gen TBXT, presente en humanos y simios, que reduce la cola; ratones con un cambio equivalente nacieron con cola corta o sin ella. Se calcula que ocurrió hace unos 25 millones de años. Cómo sería la vida con cola (sillas, ropa, equilibrio) es especulación divertida. Los monos araña sí pueden colgarse de la cola.",
+ "fuentes": [
+  "Xia et al. (2024), \"On the genetic basis of tail-loss evolution in humans and apes\", Nature 626",
+  "Moore, Persaud y Torchia, The Developing Human (embriología: cola embrionaria)"
+ ],
+ "claves": [
+  "cola",
+  "coxis",
+  "gen",
+  "embrión",
+  "sillas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si los humanos tuviéramos cola, como los monos?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐒",
+    "🧍"
+   ]
+  },
+  {
+   "texto": "Dato raro: tú ya tuviste una. Antes de nacer, con unas cinco semanas, tenías colita.",
+   "tipo": "emoji",
+   "emojis": [
+    "👶",
+    "🐒"
+   ],
+   "rotulo": "Tu colita",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Luego desaparece. Solo queda el coxis, unos huesecitos al final de la espalda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦴",
+    "👇"
+   ],
+   "rotulo": "El coxis",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En dos mil veinticuatro, unos científicos encontraron el culpable: un pequeño cambio en un gen.",
+   "tipo": "fecha",
+   "anio": "2024",
+   "emojis": [
+    "🧬"
+   ],
+   "rotulo": "Gen encontrado"
+  },
+  {
+   "texto": "Pasó hace unos veinticinco millones de años. Desde entonces, simios y humanos, sin cola.",
+   "tipo": "numero",
+   "valor": "25.000.000",
+   "unidad": "años",
+   "emojis": [
+    "🦍"
+   ],
+   "rotulo": "Adiós, cola"
+  },
+  {
+   "texto": "Ahora imagina que no hubiera pasado. Primer problema: las sillas.",
+   "tipo": "sello",
+   "emojis": [
+    "🪑",
+    "😬"
+   ],
+   "sello": "¡NO CABE!"
+  },
+  {
+   "texto": "Todas tendrían un agujero detrás. Y los pantalones, también.",
+   "tipo": "emoji",
+   "emojis": [
+    "👖",
+    "🕳️"
+   ],
+   "rotulo": "Moda con agujero",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Lo bueno: si fuera como la de un mono araña, podrías colgarte de una rama con ella.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐒",
+    "🌳"
+   ],
+   "rotulo": "Colgado",
+   "fondo": "bosque",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Mejor equilibrio corriendo? Probablemente. ¿Cola moviéndose cuando estás contento? Quién sabe.",
+   "tipo": "duda",
+   "emojis": [
+    "🐕",
+    "😄"
+   ],
+   "sello": "¿COMO UN PERRO?"
+  },
+  {
+   "texto": "Así que la próxima vez que te sientes, agradece a ese gen que tu silla no necesite agujero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "🙏"
+   ],
+   "rotulo": "Gracias, gen",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

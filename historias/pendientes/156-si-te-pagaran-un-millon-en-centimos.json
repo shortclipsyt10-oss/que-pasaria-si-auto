@@ -1,0 +1,159 @@
+{
+ "id": "156-si-te-pagaran-un-millon-en-centimos",
+ "titulo": "¿Qué pasaría si te pagaran un millón de euros en monedas de un céntimo? 🪙",
+ "descripcion": "Cien millones de monedas diminutas. Pesan como una ballena azul y, apiladas, llegarían más allá del espacio.",
+ "hashtags": [
+  "#quepasariasi",
+  "#dinero",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "millón de euros",
+  "céntimos",
+  "monedas",
+  "escala",
+  "curiosidades"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿1 MILLÓN EN CÉNTIMOS?",
+  "emojis": [
+   "🪙",
+   "🚛"
+  ]
+ },
+ "nota_veracidad": "Según el Banco Central Europeo, la moneda de 1 céntimo pesa 2,30 g y mide 1,67 mm de grosor. Un millón de euros son 100 millones de monedas: 230 toneladas y, en una sola pila, unos 167 km (la línea de Kármán, límite convencional del espacio, está a 100 km). Una ballena azul grande pesa del orden de 150-190 toneladas. Contar una moneda por segundo sin parar: 100 millones de segundos ≈ 3,2 años. Una pila así no se sostendría en la realidad: es un cálculo de escala.",
+ "fuentes": [
+  "Banco Central Europeo, \"Monedas en euros: 1 céntimo\" (2,30 g; 16,25 mm; 1,67 mm)",
+  "NOAA Fisheries, \"Blue Whale\" (peso de hasta ~150-190 t)",
+  "Federación Aeronáutica Internacional, línea de Kármán (100 km)"
+ ],
+ "claves": [
+  "céntimos",
+  "toneladas",
+  "espacio",
+  "años",
+  "monedas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te tocara un millón de euros… pero en monedas de un céntimo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🪙",
+    "💶"
+   ]
+  },
+  {
+   "texto": "Primero, la cuenta: un millón de euros son cien millones de moneditas.",
+   "tipo": "numero",
+   "valor": "100.000.000",
+   "unidad": "monedas",
+   "emojis": [
+    "🪙"
+   ],
+   "rotulo": "Tu premio"
+  },
+  {
+   "texto": "Llaman a la puerta. Es el repartidor… y no trae una bolsa, trae camiones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚛",
+    "🚛",
+    "🚛"
+   ],
+   "rotulo": "Tu pedido",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Cada céntimo pesa poco más de dos gramos. Todas juntas, doscientas treinta toneladas.",
+   "tipo": "numero",
+   "valor": "230",
+   "unidad": "toneladas",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Peso total"
+  },
+  {
+   "texto": "Más que una ballena azul, el animal más grande que ha existido.",
+   "tipo": "versus",
+   "emojis": [
+    "🪙",
+    "🐋"
+   ],
+   "rotulos": [
+    "230 t",
+    "Unas 170 t"
+   ],
+   "rotulo": "¿Quién pesa más?"
+  },
+  {
+   "texto": "Tu salón no lo aguanta. El suelo diría basta.",
+   "tipo": "sello",
+   "emojis": [
+    "🛋️",
+    "💥"
+   ],
+   "sello": "¡CRAC!"
+  },
+  {
+   "texto": "¿Y si las apilas? La torre mediría unos ciento sesenta y siete kilómetros. Más allá de donde empieza el espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪙",
+    "🚀"
+   ],
+   "rotulo": "Torre espacial",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Eso sí, se caería mucho antes. Es solo un cálculo.",
+   "tipo": "duda",
+   "emojis": [
+    "🗼",
+    "😅"
+   ],
+   "sello": "¿SE AGUANTA?"
+  },
+  {
+   "texto": "¿Contarlas? Una por segundo, sin dormir ni comer: más de tres años.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "años contando",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "Sin parar"
+  },
+  {
+   "texto": "Conclusión: si te toca un millón, pídelo en billetes. Tu espalda te lo agradecerá.",
+   "tipo": "emoji",
+   "emojis": [
+    "💶",
+    "😎"
+   ],
+   "rotulo": "Mejor en billetes",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

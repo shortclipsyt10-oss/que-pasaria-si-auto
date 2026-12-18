@@ -1,0 +1,163 @@
+{
+ "id": "152-si-la-tierra-dejara-de-dar-vueltas-al-sol",
+ "titulo": "¿Qué pasaría si la Tierra dejara de dar vueltas al Sol? ☀️",
+ "descripcion": "La Tierra va a casi treinta kilómetros por segundo alrededor del Sol. Si frenara en seco, empezaría la caída más larga de la historia.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#sol",
+  "#espacio",
+  "#fisica",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tierra",
+  "sol",
+  "órbita",
+  "gravedad",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI CAEMOS AL SOL?",
+  "emojis": [
+   "🌍",
+   "☀️"
+  ]
+ },
+ "nota_veracidad": "La Tierra orbita a unos 29,8 km/s (NASA). Un cuerpo en reposo a 1 unidad astronómica tardaría en caer al Sol una fracción fija de su periodo orbital: T/(4√2) ≈ 365,25/5,66 ≈ 65 días. Frenar el planeta de golpe es imposible (no hay nada que pueda hacerlo); el escenario es un experimento mental. Se simplifica el calentamiento: en realidad el calor sería insoportable bastante antes de llegar.",
+ "fuentes": [
+  "NASA Earth Fact Sheet (velocidad orbital media 29,78 km/s)",
+  "Cálculo de tiempo de caída libre radial: t = T/(4√2), mecánica orbital clásica (leyes de Kepler)"
+ ],
+ "claves": [
+  "órbita",
+  "Sol",
+  "caer",
+  "sesenta",
+  "cinco"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra dejara de dar vueltas alrededor del Sol?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "☀️"
+   ],
+   "rotulo": "¿Freno en seco?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Ahora mismo vamos rapidísimo. Unos ciento siete mil kilómetros por hora, y ni te despeinas.",
+   "tipo": "numero",
+   "valor": "107.000",
+   "unidad": "km/h",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Velocidad de la Tierra"
+  },
+  {
+   "texto": "Esa velocidad es la que nos salva. Vamos tan rápido de lado que nunca llegamos a caer al Sol.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🔄"
+   ],
+   "rotulo": "Caer sin caer",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero si un día frenáramos en seco, el Sol tiraría de nosotros sin nada que lo impida.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "🛑"
+   ],
+   "sello": "¡FRENAZO!"
+  },
+  {
+   "texto": "La primera semana no notarías casi nada. Mismo cielo, misma rutina.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "😴"
+   ],
+   "rotulo": "Semana uno",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Después, el Sol se vería cada día un poco más grande. Y el verano no se acabaría nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🥵"
+   ],
+   "rotulo": "Sol gigante",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pasaríamos la órbita de Venus, luego la de Mercurio…",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌍",
+     "Tierra"
+    ],
+    [
+     "🟡",
+     "Venus"
+    ],
+    [
+     "🟠",
+     "Mercurio"
+    ]
+   ]
+  },
+  {
+   "texto": "Según la física de Kepler, la caída completa duraría unos sesenta y cinco días.",
+   "tipo": "numero",
+   "valor": "65",
+   "unidad": "días",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Hasta el Sol"
+  },
+  {
+   "texto": "Eso sí: mucho antes, el calor ya sería insoportable. Mejor no hacer la prueba.",
+   "tipo": "sello",
+   "emojis": [
+    "🔥",
+    "🌡️"
+   ],
+   "sello": "¡QUEMA!"
+  },
+  {
+   "texto": "Tranquilo: no hay nada en el universo cercano capaz de frenar un planeta así. Seguimos girando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "😌"
+   ],
+   "rotulo": "Seguimos girando",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

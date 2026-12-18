@@ -1,0 +1,159 @@
+{
+ "id": "154-si-se-congelaran-todos-los-oceanos",
+ "titulo": "¿Qué pasaría si se congelaran todos los océanos? Ya pasó una vez 🧊",
+ "descripcion": "Hace unos 700 millones de años, la Tierra pudo convertirse en una bola de nieve. Y salió gracias a los volcanes.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#oceano",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "océanos",
+  "hielo",
+  "tierra bola de nieve",
+  "volcanes",
+  "historia de la tierra"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿OCÉANOS DE HIELO?",
+  "emojis": [
+   "🌍",
+   "🧊"
+  ]
+ },
+ "nota_veracidad": "La hipótesis de la 'Tierra bola de nieve' (Kirschvink 1992; Hoffman et al. 1998) propone que hace unos 717-635 millones de años el hielo llegó casi hasta el ecuador. Está muy apoyada, pero se discute si el océano se congeló por completo o quedaron franjas abiertas ('slushball'). El hielo refleja buena parte de la luz solar, mientras que el océano abierto absorbe más del 90 %. La salida se atribuye al CO₂ que los volcanes acumularon durante millones de años. Organismos microscópicos sobrevivieron.",
+ "fuentes": [
+  "Hoffman, Kaufman, Halverson y Schrag (1998), \"A Neoproterozoic snowball Earth\", Science 281",
+  "Hoffman y Schrag (2002), \"The snowball Earth hypothesis: testing the limits of global change\", Terra Nova 14",
+  "Kirschvink (1992), en The Proterozoic Biosphere, Cambridge University Press"
+ ],
+ "claves": [
+  "hielo",
+  "bola",
+  "nieve",
+  "volcanes",
+  "millones"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todos los océanos de la Tierra se congelaran?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🧊"
+   ],
+   "rotulo": "¿Mar de hielo?",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Primer efecto: podrías ir andando de España a América. Con abrigo, eso sí.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛸️",
+    "🧥"
+   ],
+   "rotulo": "A patinar",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero el hielo es blanco y rebota la luz del Sol. Así que el planeta se enfría todavía más.",
+   "tipo": "sello",
+   "emojis": [
+    "☀️",
+    "🪞"
+   ],
+   "sello": "¡REBOTA!"
+  },
+  {
+   "texto": "Más frío, más hielo. Más hielo, más frío. Un círculo sin salida.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🥶",
+     "Más frío"
+    ],
+    [
+     "🧊",
+     "Más hielo"
+    ],
+    [
+     "🔁",
+     "Y vuelta a empezar"
+    ]
+   ]
+  },
+  {
+   "texto": "Lo más loco: muchos geólogos creen que esto ya pasó de verdad, hace unos setecientos millones de años.",
+   "tipo": "numero",
+   "valor": "700.000.000",
+   "unidad": "años atrás",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Ya pasó"
+  },
+  {
+   "texto": "La llaman Tierra bola de nieve. Hielo casi hasta el ecuador.",
+   "tipo": "emoji",
+   "emojis": [
+    "❄️",
+    "⚪"
+   ],
+   "rotulo": "Tierra bola de nieve",
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "Aún discuten si quedó algún trozo de mar abierto. Puede que sí.",
+   "tipo": "duda",
+   "emojis": [
+    "🌊",
+    "🤔"
+   ],
+   "sello": "¿TODO HELADO?"
+  },
+  {
+   "texto": "¿Y cómo salimos? Gracias a los volcanes. Siguieron echando gases durante millones de años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌋",
+    "💨"
+   ],
+   "rotulo": "Volcanes al rescate",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Esos gases atraparon el calor, hasta que el hielo se derritió.",
+   "tipo": "sello",
+   "emojis": [
+    "🌡️",
+    "💧"
+   ],
+   "sello": "¡DESHIELO!"
+  },
+  {
+   "texto": "Y bajo el hielo, pequeños microbios aguantaron todo. Gracias a ellos, hoy estás tú aquí.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦠",
+    "🙌"
+   ],
+   "rotulo": "Supervivientes",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

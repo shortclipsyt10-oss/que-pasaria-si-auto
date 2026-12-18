@@ -1,0 +1,166 @@
+{
+ "id": "151-si-desaparecieran-los-tiburones",
+ "titulo": "¿Qué pasaría si desaparecieran todos los tiburones? 🦈",
+ "descripcion": "Dan miedo en las películas, pero llevan 450 millones de años cuidando el mar. En Estados Unidos ya se vio lo que pasa cuando faltan.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tiburones",
+  "#oceano",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tiburones",
+  "océano",
+  "animales",
+  "ecosistemas",
+  "cadena alimentaria"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿SIN TIBURONES?",
+  "emojis": [
+   "🦈",
+   "❌"
+  ]
+ },
+ "nota_veracidad": "Los tiburones aparecen en el registro fósil hace unos 450 millones de años; los primeros árboles, hace unos 385 millones. Myers et al. (2007, Science) relacionaron la caída de los grandes tiburones en la costa atlántica de EE. UU. con el aumento de rayas gavilán (estimadas en unos 40 millones) y el colapso de la pesquería de vieiras de Carolina del Norte en 2004; estudios posteriores (Grubbs et al., 2016) discuten cuánto pesó cada factor. Lo que pasaría con todos los tiburones del mundo es una extrapolación.",
+ "fuentes": [
+  "Myers, Baum, Shepherd, Powers y Peterson (2007), \"Cascading effects of the loss of apex predatory sharks from a coastal ocean\", Science 315",
+  "Grubbs et al. (2016), Scientific Reports 6, sobre rayas gavilán y vieiras",
+  "Smithsonian Ocean, \"Sharks\" (origen hace ~450 millones de años)"
+ ],
+ "claves": [
+  "tiburones",
+  "rayas",
+  "vieiras",
+  "árboles",
+  "mar"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los tiburones del mundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🦈",
+    "❓"
+   ],
+   "rotulo": "¿Sin tiburones?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primer día: los bañistas, felices. Nadie mira ya si hay aletas en el agua.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏊",
+    "😎"
+   ],
+   "rotulo": "Playa tranquila",
+   "fondo": "playa",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero ojo: los tiburones existen desde hace cuatrocientos cincuenta millones de años. Son más antiguos que los árboles.",
+   "tipo": "versus",
+   "emojis": [
+    "🦈",
+    "🌳"
+   ],
+   "rotulos": [
+    "450 millones",
+    "385 millones"
+   ],
+   "rotulo": "¿Quién llegó antes?"
+  },
+  {
+   "texto": "Y en el mar hacen de policía: se comen a los animales enfermos y mantienen a raya a los que comen demasiado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦈",
+    "👮"
+   ],
+   "rotulo": "Policía del mar",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Esto ya se vio en Estados Unidos. Cuando bajaron los grandes tiburones, las rayas se multiplicaron.",
+   "tipo": "numero",
+   "valor": "40.000.000",
+   "unidad": "rayas",
+   "emojis": [
+    "🐟"
+   ],
+   "rotulo": "Según un estudio"
+  },
+  {
+   "texto": "¿Y qué comen las rayas? Vieiras. Se las zamparon casi todas.",
+   "tipo": "sello",
+   "emojis": [
+    "🐚",
+    "🍽️"
+   ],
+   "sello": "¡SIN VIEIRAS!"
+  },
+  {
+   "texto": "Una pesca de vieiras que funcionaba desde hacía cien años tuvo que cerrar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎣",
+    "🚫"
+   ],
+   "rotulo": "Pesca cerrada",
+   "fondo": "playa",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Los científicos aún discuten cuánta culpa fue de los tiburones. Pero la idea es clara.",
+   "tipo": "duda",
+   "emojis": [
+    "🔬",
+    "🤔"
+   ],
+   "sello": "¿TODA LA CULPA?"
+  },
+  {
+   "texto": "Sin el de arriba de la cadena, todo lo de abajo se descontrola, como una torre de fichas.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🦈",
+     "Menos tiburones"
+    ],
+    [
+     "🐟",
+     "Más rayas"
+    ],
+    [
+     "🐚",
+     "Menos vieiras"
+    ]
+   ]
+  },
+  {
+   "texto": "Moraleja: el tiburón da miedo, pero el mar lo necesita más que nosotros a él.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦈",
+    "❤️"
+   ],
+   "rotulo": "Guardián del mar",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

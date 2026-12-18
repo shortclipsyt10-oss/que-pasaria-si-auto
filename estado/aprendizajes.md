@@ -1,25 +1,24 @@
-# Aprendizajes (17/12/2026)
+# Aprendizajes (18/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 25 videos (001-025). 026 plátanos (16 h, 991 visitas, 0,4 % likes) aún no cuenta; 027 parpadear, 0 a 15 h (retraso normal del contador).
-- Siguen siendo pocos datos (1.000-2.550 visitas por video) y casi sin comentarios (6 en total).
+- Con más de 24 h: 26 videos (001-026). 027 parpadear (16 h) aún no cuenta; 028 vuelta al mundo, 0 a 15 h (retraso normal del contador).
+- Siguen siendo pocos datos (1.000-2.550 visitas por video) y casi sin comentarios (6 en total). Las diferencias son pequeñas: tomarlas como pistas, no como reglas.
 
 ## Qué funciona
-- **"Desaparecieran" sigue liderando a largo plazo**: 007 mosquitos 2.551, 009 humanos 2.006, 021 océanos 1.549 (el que más crece ahora).
-- **Tierra/física clásica**: 001 saltar 2.201, 005 dejar de girar 2.115, 002 Luna 1.876, 014 anillos 1.630 (sigue sumando ~5 visitas/h).
-- **Cuerpo + "tú" con un hábito cotidiano ("dejaras de...")** gana en likes: 003 dormir (2.254 visitas, 2,1 %), 012 Marte (2,3 %), 004 agujero (1,9 %).
+- **"Desaparecieran" sigue liderando**: 007 mosquitos 2.551, 009 humanos 2.006, 021 océanos 1.549 (sigue siendo el que más crece: ~9,7 visitas/h a 160 h).
+- **Tierra/física clásica**: 001 saltar 2.203, 005 dejar de girar 2.115, 002 Luna 1.876, 014 anillos 1.630.
+- **Cuerpo + "tú" + hábito ("dejaras de...")** gana en likes: 003 dormir (2.254 visitas, 2,1 %), 012 Marte (2,3 %). 027 parpadear arranca mejor que 025/026 a la misma edad (1.026 a 16 h, 1,3 % de likes).
+- **Océano** como tema funciona: 021 es el que más tira a largo plazo.
 
 ## Qué funciona peor
-- 025 pelo confirma el patrón: 1.209 visitas a 16 h → 1.215 a 40 h. Se paró en seco y solo 0,5 % de likes. Cuerpo "curioso" sin consecuencia fuerte no tiene cola.
-- 024 Muralla China (mito/historia, título sin "qué pasaría si") estancado en 1.151. 023 hibernar (1.120) y 022 velocidad de la luz (0,6 %) también.
-- Vivir en otro astro y espacio lejano siguen abajo: 020 Luna (0,4 %), 016 Venus, 008 agujero negro.
-- Comida (026 plátanos) arranca igual que todos (~1.000) pero con muy pocos likes.
+- 026 plátanos (comida) confirma: 1.259 a 40 h y solo 0,6 % de likes. Igual que 025 pelo (1.231, 0,5 %): cuerpo/comida "curioso" sin consecuencia grande no tiene cola.
+- Historia/mitos (024 Muralla, 018 dinosaurios 0,6 %) y "vivir en otro astro" (020 Luna 0,4 %, 016 Venus) siguen abajo.
 
-## Qué hago distinto hoy (145-150)
+## Qué hago distinto hoy (151-156)
 - 4 en la línea ganadora:
-  - "Desaparecieran" + animal cercano: 145 pájaros (remate: son los últimos dinosaurios).
-  - "Desaparecieran" + Tierra: 146 montañas (giro: el planeta queda bajo 2,6 km de agua).
-  - Tierra clásica tipo "dejara de girar": 147 la Tierra gira al revés (simulación real del Max Planck: Sáhara verde).
-  - Cuerpo + "tú" + "dejaras de": 148 un mes sin ducharte (humor cotidiano, remate tranquilizador).
-- 2 pruebas: 149 hormigas del tamaño de un perro (animal + física de escala, nada de "vivir en") y 150 arenas movedizas (mito de película con "tú" y título "¿Qué pasaría si...?" con coletilla "La ciencia dice otra cosa").
-- Mañana: ver si 026 plátanos y 027 parpadear tienen cola, y vigilar 021 océanos como candidato a nuevo líder.
+  - "Desaparecieran" + animal + océano: 151 tiburones (caso real: rayas y vieiras en EE. UU.).
+  - Tierra clásica tipo "dejara de girar": 152 la Tierra deja de dar vueltas al Sol (65 días de caída, Kepler).
+  - Cuerpo + "tú" + "dejaras de": 153 dejar de producir saliva (consecuencia clara: la comida no sabe a nada).
+  - Océano + Tierra: 154 se congelan los océanos (giro: ya pasó, Tierra bola de nieve).
+- 2 pruebas: 155 humanos con cola (cuerpo + evolución, estudio de 2024) y 156 un millón de euros en céntimos (tema nuevo: dinero/escala, 230 t y torre de 167 km).
+- Mañana: comprobar si 027 parpadear mantiene ventaja sobre 025/026 y si 028 vuelta al mundo (ciencia cotidiana) despega.

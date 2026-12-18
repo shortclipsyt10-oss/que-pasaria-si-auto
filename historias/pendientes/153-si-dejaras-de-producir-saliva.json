@@ -1,0 +1,167 @@
+{
+ "id": "153-si-dejaras-de-producir-saliva",
+ "titulo": "¿Qué pasaría si dejaras de producir saliva un día? 👅",
+ "descripcion": "Fabricas hasta litro y medio de saliva al día sin darte cuenta. Sin ella, la comida ni siquiera tendría sabor.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#saliva",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "saliva",
+  "cuerpo humano",
+  "sabor",
+  "dientes",
+  "boca"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SIN SALIVA?",
+  "emojis": [
+   "👅",
+   "🏜️"
+  ]
+ },
+ "nota_veracidad": "Un adulto sano produce entre 0,5 y 1,5 litros de saliva al día (Humphrey y Williamson, 2001). Para notar el sabor, las moléculas tienen que disolverse y llegar a los receptores de las papilas; con la lengua seca se nota mucho menos. La amilasa salival empieza a romper el almidón, por eso el pan sabe algo dulce si lo masticas mucho. La saliva también neutraliza ácidos y protege el esmalte. 'Unos treinta mil litros en una vida' es una estimación (≈1 L/día × 80 años). Es un escenario imaginario de un día; la boca seca crónica es un problema médico que trata un dentista.",
+ "fuentes": [
+  "Humphrey y Williamson (2001), \"A review of saliva: normal composition, flow, and function\", Journal of Prosthetic Dentistry 85",
+  "Pedersen et al. (2002), \"Saliva and gastrointestinal functions of taste, mastication, swallowing and digestion\", Oral Diseases 8"
+ ],
+ "claves": [
+  "saliva",
+  "sabor",
+  "pan",
+  "dientes",
+  "litros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un día te despertaras y tu boca dejara de fabricar saliva?",
+   "tipo": "pregunta",
+   "emojis": [
+    "👅",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Primer minuto: la lengua parece papel de lija. Y hablar se vuelve rarísimo.",
+   "tipo": "emoji",
+   "emojis": [
+    "👅",
+    "🏜️"
+   ],
+   "rotulo": "Boca desierto",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Normalmente fabricas hasta litro y medio al día, sin darte cuenta.",
+   "tipo": "numero",
+   "valor": "1,5",
+   "unidad": "litros al día",
+   "emojis": [
+    "💧"
+   ],
+   "rotulo": "Tu saliva"
+  },
+  {
+   "texto": "Llega el desayuno. Te comes una galleta… y casi no sabe a nada.",
+   "tipo": "sello",
+   "emojis": [
+    "🍪",
+    "😐"
+   ],
+   "sello": "¡SIN SABOR!"
+  },
+  {
+   "texto": "Porque para notar un sabor, la comida tiene que disolverse primero en saliva.",
+   "tipo": "emoji",
+   "emojis": [
+    "👅",
+    "🔬"
+   ],
+   "rotulo": "Sabor = mojado",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Tragar tampoco es fácil. La saliva es el tobogán que baja la comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥖",
+    "🛝"
+   ],
+   "rotulo": "Tobogán",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y tus dientes se quedan sin escudo: la saliva limpia los ácidos que los desgastan.",
+   "tipo": "versus",
+   "emojis": [
+    "🦷",
+    "🍋"
+   ],
+   "rotulos": [
+    "Diente",
+    "Ácido"
+   ],
+   "rotulo": "Sin defensa"
+  },
+  {
+   "texto": "Truco curioso: si masticas pan mucho rato, sabe dulce. Es tu saliva rompiendo el almidón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍞",
+    "🍬"
+   ],
+   "rotulo": "Pan dulce",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En toda una vida fabricas unos treinta mil litros. Como cien bañeras llenas.",
+   "tipo": "numero",
+   "valor": "30.000",
+   "unidad": "litros",
+   "emojis": [
+    "🛁"
+   ],
+   "rotulo": "En una vida"
+  },
+  {
+   "texto": "Así que la próxima vez que comas algo rico, dale las gracias a tu saliva.",
+   "tipo": "emoji",
+   "emojis": [
+    "😋",
+    "🙏"
+   ],
+   "rotulo": "Gracias, saliva",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
