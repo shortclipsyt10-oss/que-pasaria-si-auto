@@ -1,0 +1,173 @@
+{
+ "id": "160-si-todo-un-pais-encendiera-el-hervidor-a-la-vez",
+ "titulo": "¿Qué pasaría si todo un país pusiera agua a hervir a la vez? Ya pasó ⚡",
+ "descripcion": "En Reino Unido, millones de personas encienden el hervidor en el descanso de los partidos. La red eléctrica tiene que estar preparada.",
+ "hashtags": [
+  "#quepasariasi",
+  "#electricidad",
+  "#ciencia",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hervidor",
+  "red eléctrica",
+  "TV pickup",
+  "Reino Unido",
+  "electricidad"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿TODOS A LA VEZ?",
+  "emojis": [
+   "🫖",
+   "⚡"
+  ]
+ },
+ "nota_veracidad": "El fenómeno se llama 'TV pickup' y lo describe National Grid ESO: al final de programas o partidos muy vistos, millones de personas encienden hervidores a la vez. El récord citado es de unos 2.800 MW tras la semifinal del Mundial de 1990 entre Inglaterra y Alemania Occidental. Un hervidor británico consume unos 3 kW, así que equivale aproximadamente a casi un millón de hervidores (en la subida también influyen luces, neveras y bombas de agua). La central de bombeo de Dinorwig (Gales) puede pasar a plena potencia en unos 16 segundos. Que la red caería sin preparación es una simplificación: hay más mecanismos de respuesta.",
+ "fuentes": [
+  "National Grid ESO, \"Britain's biggest TV pickups\" (artículos sobre demanda en eventos)",
+  "First Hydro Company, central de Dinorwig: datos técnicos",
+  "BBC News (2018), \"World Cup 2018: How the National Grid copes with England games\""
+ ],
+ "claves": [
+  "hervidor",
+  "electricidad",
+  "millón",
+  "partido",
+  "red"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todo un país encendiera el hervidor de agua en el mismo segundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🫖",
+    "⚡"
+   ],
+   "rotulo": "¿Todos a la vez?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Cada hervidor gasta tanto como treinta bombillas antiguas encendidas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫖",
+    "💡"
+   ],
+   "rotulo": "Gasta muchísimo",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "Ahora multiplica eso por casi un millón de casas en el mismo instante.",
+   "tipo": "numero",
+   "valor": "1.000.000",
+   "unidad": "hervidores",
+   "emojis": [
+    "🫖"
+   ],
+   "rotulo": "Todos a la vez"
+  },
+  {
+   "texto": "Y esto ya pasa de verdad: en Reino Unido, en el descanso de los partidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚽",
+    "📺"
+   ],
+   "rotulo": "Ya pasa",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Termina la primera parte y todo el país corre a hacerse un té.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "🏃"
+   ],
+   "rotulo": "¡Hora del té!",
+   "fondo": "casa",
+   "personajes": [
+    "hombre",
+    "nino"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "El récord llegó en mil novecientos noventa, tras un partido del Mundial con penaltis.",
+   "tipo": "fecha",
+   "anio": "1990",
+   "emojis": [
+    "⚽"
+   ],
+   "rotulo": "Mundial de Italia"
+  },
+  {
+   "texto": "De golpe, el país pidió dos mil ochocientos megavatios más. Como encender dos centrales nucleares.",
+   "tipo": "numero",
+   "valor": "2.800",
+   "unidad": "megavatios",
+   "emojis": [
+    "⚡"
+   ],
+   "rotulo": "Subidón eléctrico"
+  },
+  {
+   "texto": "Si nadie lo esperara, las luces podrían parpadear o incluso apagarse en algunas zonas.",
+   "tipo": "sello",
+   "emojis": [
+    "💡",
+    "😱"
+   ],
+   "sello": "¡APAGÓN!"
+  },
+  {
+   "texto": "Por eso hay ingenieros viendo el partido. No por afición: por trabajo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📺",
+    "👀"
+   ],
+   "rotulo": "Vigilando el partido",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Su truco: una central dentro de una montaña que da toda su potencia en dieciséis segundos.",
+   "tipo": "numero",
+   "valor": "16",
+   "unidad": "segundos",
+   "emojis": [
+    "⛰️"
+   ],
+   "rotulo": "Central de emergencia"
+  },
+  {
+   "texto": "Así que, si tomas un té en el descanso, alguien está trabajando para que hierva.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "🙌"
+   ],
+   "rotulo": "Gracias, ingenieros",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

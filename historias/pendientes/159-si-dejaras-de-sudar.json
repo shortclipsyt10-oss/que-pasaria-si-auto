@@ -1,0 +1,176 @@
+{
+ "id": "159-si-dejaras-de-sudar",
+ "titulo": "¿Qué pasaría si dejaras de sudar? Tendrías que copiar a tu perro 🥵",
+ "descripcion": "El sudor es el aire acondicionado del cuerpo. Sin él, tendrías que enfriarte como un perro… o como un cerdo, que tampoco suda.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#ciencia",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sudor",
+  "cuerpo humano",
+  "glándulas sudoríparas",
+  "calor",
+  "cerdos no sudan"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SIN SUDOR?",
+  "emojis": [
+   "🥵",
+   "💦"
+  ]
+ },
+ "nota_veracidad": "Tenemos entre 2 y 4 millones de glándulas sudoríparas. Al hacer ejercicio con calor se pueden sudar de 1 a 2 litros por hora (Sawka et al., American College of Sports Medicine). Evaporar un litro de sudor retira unos 2.400 kJ de calor (calor latente del agua), lo que da ese efecto de enfriamiento. Los perros se enfrían sobre todo jadeando y los cerdos tienen muy pocas glándulas útiles y se revuelcan en el barro. Existe una condición real, la anhidrosis, en la que las personas sudan poco o nada y deben evitar el calor intenso; aquí se trata de forma general y sin dramatizar.",
+ "fuentes": [
+  "Baker (2019), \"Physiology of sweat gland function\", Temperature 6(3)",
+  "Sawka et al. (2007), \"Exercise and fluid replacement\", ACSM Position Stand, Medicine & Science in Sports & Exercise",
+  "Bracke (2011), \"Review of wallowing in pigs\", Applied Animal Behaviour Science"
+ ],
+ "claves": [
+  "sudor",
+  "glándulas",
+  "litros",
+  "perro",
+  "cerdo"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana dejaras de sudar para siempre?",
+   "tipo": "emoji",
+   "emojis": [
+    "💦",
+    "🚫"
+   ],
+   "rotulo": "¿Adiós sudor?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Al principio, una maravilla: camisetas sin manchas y nada de olor en el autobús.",
+   "tipo": "emoji",
+   "emojis": [
+    "👕",
+    "✨"
+   ],
+   "rotulo": "¡Siempre limpio!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero tienes entre dos y cuatro millones de glándulas de sudor. Y no están de adorno.",
+   "tipo": "numero",
+   "valor": "4.000.000",
+   "unidad": "glándulas",
+   "emojis": [
+    "💦"
+   ],
+   "rotulo": "Tu aire acondicionado"
+  },
+  {
+   "texto": "Cuando el sudor se evapora, se lleva el calor de tu piel. Es tu aire acondicionado.",
+   "tipo": "emoji",
+   "emojis": [
+    "❄️",
+    "💨"
+   ],
+   "rotulo": "Enfriamiento natural",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Haciendo deporte con calor, puedes sudar hasta dos litros en una hora.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "litros por hora",
+   "emojis": [
+    "🏃"
+   ],
+   "rotulo": "Litros de sudor"
+  },
+  {
+   "texto": "Sin sudor, en verano te calentarías como un coche al sol. Partido de fútbol: suspendido.",
+   "tipo": "sello",
+   "emojis": [
+    "🥵",
+    "⚽"
+   ],
+   "sello": "¡RECALENTADO!"
+  },
+  {
+   "texto": "Tendrías que copiar a tu perro: sacar la lengua y jadear.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "👅"
+   ],
+   "rotulo": "Modo perro",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "O a los cerdos. Por cierto: el dicho sudar como un cerdo es mentira. Los cerdos casi no sudan.",
+   "tipo": "sello",
+   "emojis": [
+    "🐖",
+    "❌"
+   ],
+   "sello": "¡MITO!"
+  },
+  {
+   "texto": "Por eso se revuelcan en el barro: es su forma de refrescarse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐖",
+    "🟫"
+   ],
+   "rotulo": "Spa de barro",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Tu plan de verano: barro, ventilador y la lengua fuera.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🟫",
+     "Barro"
+    ],
+    [
+     "🌀",
+     "Ventilador"
+    ],
+    [
+     "👅",
+     "Lengua fuera"
+    ]
+   ]
+  },
+  {
+   "texto": "Así que la próxima vez que sudes, no te quejes. Te está salvando del barro.",
+   "tipo": "emoji",
+   "emojis": [
+    "💦",
+    "🙌"
+   ],
+   "rotulo": "Gracias, sudor",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

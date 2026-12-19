@@ -1,0 +1,164 @@
+{
+ "id": "158-si-la-tierra-fuera-totalmente-lisa",
+ "titulo": "¿Qué pasaría si la Tierra fuera totalmente lisa? Todos a nadar 🌊",
+ "descripcion": "Sin montañas ni fosas, el agua lo cubriría todo con casi tres kilómetros de profundidad. Y un dato loco: la Tierra ya es casi tan lisa como una bola de billar.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#oceano",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tierra lisa",
+  "océano global",
+  "montañas",
+  "bola de billar",
+  "planeta océano"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿TIERRA LISA?",
+  "emojis": [
+   "🌍",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "Volumen de los océanos según NOAA/USGS: unos 1.335 millones de km³. Repartido sobre los 510 millones de km² de la superficie terrestre da unos 2,6 km de profundidad uniforme (cálculo simplificado que ignora el hielo y la compresión). Everest: 8.849 m; fosa de las Marianas: unos 11 km. La comparación con la bola de billar: el reglamento admite una tolerancia de unos 0,22 % del diámetro, y el relieve terrestre (unos 20 km sobre 12.742 km) es un 0,16 %; aunque la Tierra está achatada en los polos, así que no pasaría la prueba de redondez. Lo de la vida flotante es especulación.",
+ "fuentes": [
+  "NOAA, \"How much water is in the ocean?\"",
+  "USGS, \"How much water is there on Earth?\"",
+  "Reglamento de la World Pool-Billiard Association (diámetro y tolerancia de las bolas)",
+  "Phil Plait, \"Is the Earth like a billiard ball?\", Bad Astronomy (2008)"
+ ],
+ "claves": [
+  "lisa",
+  "agua",
+  "kilómetros",
+  "billar",
+  "montañas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra fuera totalmente lisa, sin montañas ni fosas?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🎱"
+   ],
+   "rotulo": "¿Una Tierra lisa?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Una apisonadora gigante aplasta el Everest, rellena el fondo del mar y lo deja todo plano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏔️",
+    "🚜"
+   ],
+   "rotulo": "Aplanando el planeta",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Problema: el agua del océano no desaparece. Se reparte por todas partes.",
+   "tipo": "sello",
+   "emojis": [
+    "🌊",
+    "🌍"
+   ],
+   "sello": "¡GLUP!"
+  },
+  {
+   "texto": "Resultado: un mar sin fin, con unos dos coma seis kilómetros de profundidad en todo el planeta.",
+   "tipo": "numero",
+   "valor": "2.600",
+   "unidad": "metros de agua",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Agua en todas partes"
+  },
+  {
+   "texto": "Ni un solo trozo de tierra. Ni una isla. Ni tu casa.",
+   "tipo": "sello",
+   "emojis": [
+    "🏝️",
+    "🏠"
+   ],
+   "sello": "¡NADA!"
+  },
+  {
+   "texto": "La humanidad tendría que vivir en barcos o en ciudades flotantes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "⛵"
+   ],
+   "rotulo": "Ciudades flotantes",
+   "fondo": "mar",
+   "personajes": [
+    "marinero",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Probablemente la vida terrestre lo tendría muy difícil. Ganarían los peces.",
+   "tipo": "duda",
+   "emojis": [
+    "🐟",
+    "🏆"
+   ],
+   "sello": "¿GANAN LOS PECES?"
+  },
+  {
+   "texto": "Pero aquí viene lo más loco: la Tierra ya es casi así de lisa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤯",
+    "🌍"
+   ],
+   "rotulo": "Espera…",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Encogida al tamaño de una bola de billar, sus montañas serían arrugas más finas de lo que permite el reglamento.",
+   "tipo": "versus",
+   "emojis": [
+    "🌍",
+    "🎱"
+   ],
+   "rotulos": [
+    "Tierra",
+    "Bola de billar"
+   ],
+   "rotulo": "Casi empate"
+  },
+  {
+   "texto": "Eso sí, está un poco achatada. Así que el árbitro la descalificaría por no ser redonda.",
+   "tipo": "sello",
+   "emojis": [
+    "🎱",
+    "🚫"
+   ],
+   "sello": "¡FUERA!"
+  },
+  {
+   "texto": "Cuida tus montañas: son lo único que te salva de vivir en un barco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏔️",
+    "❤️"
+   ],
+   "rotulo": "Gracias, montañas",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "162-si-vivieras-como-un-pinguino-emperador",
+ "titulo": "¿Qué pasaría si vivieras como un pingüino emperador? Cuatro meses sin comer 🐧",
+ "descripcion": "El papá pingüino emperador cuida el huevo sobre sus pies durante el invierno antártico, sin comer durante meses. Y sobrevive gracias a los abrazos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#pinguinos",
+  "#antartida",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "pingüino emperador",
+  "antártida",
+  "animales",
+  "frío",
+  "huddle"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿VIDA DE PINGÜINO?",
+  "emojis": [
+   "🐧",
+   "❄️"
+  ]
+ },
+ "nota_veracidad": "Los machos de pingüino emperador incuban el huevo sobre las patas unos 65 días en pleno invierno antártico y pueden ayunar unos 115-120 días en total, perdiendo hasta cerca del 40 % de su peso (Groscolas y Robin 2001; British Antarctic Survey). Las temperaturas bajan a unos -40 °C y el viento puede superar los 100 km/h. Dentro de las piñas o 'huddles' se midieron temperaturas de hasta unos 37 °C y los pingüinos se van turnando (Gilbert et al. 2006; Zitterbart et al. 2011). Un humano no podría hacer nada parecido; la comparación es un juego.",
+ "fuentes": [
+  "Gilbert et al. (2006), \"Huddling behavior in emperor penguins\", Physiology & Behavior 88",
+  "Zitterbart et al. (2011), \"Coordinated movements prevent jamming in an emperor penguin huddle\", PLoS ONE 6(6)",
+  "Groscolas y Robin (2001), \"Long-term fasting and re-feeding in penguins\", Comparative Biochemistry and Physiology A 128",
+  "British Antarctic Survey, \"Emperor penguin\""
+ ],
+ "claves": [
+  "huevo",
+  "pies",
+  "frío",
+  "abrazo",
+  "meses"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si vivieras como un papá pingüino emperador?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🥚"
+   ],
+   "rotulo": "¿Vida de pingüino?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primera sorpresa: estás en la Antártida, en pleno invierno. Hace cuarenta grados bajo cero.",
+   "tipo": "numero",
+   "valor": "-40",
+   "unidad": "grados",
+   "emojis": [
+    "🥶"
+   ],
+   "rotulo": "Frío extremo"
+  },
+  {
+   "texto": "Tu pareja te deja un huevo y se va dos meses al mar a comer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥚",
+    "👋"
+   ],
+   "rotulo": "Te toca a ti",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Tu trabajo: llevar el huevo sobre los pies, tapado con la barriga, sin dejarlo caer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥚",
+    "🦶"
+   ],
+   "rotulo": "Huevo en los pies",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y no puedes ir a por comida. Pasarás casi cuatro meses sin comer nada.",
+   "tipo": "numero",
+   "valor": "120",
+   "unidad": "días sin comer",
+   "emojis": [
+    "🍽️"
+   ],
+   "rotulo": "Ayuno total"
+  },
+  {
+   "texto": "Llegarías a perder casi la mitad de tu peso. La dieta más extrema del planeta.",
+   "tipo": "sello",
+   "emojis": [
+    "⚖️",
+    "🐧"
+   ],
+   "sello": "¡FLACO!"
+  },
+  {
+   "texto": "¿El truco contra el frío? Abrazos: miles de pingüinos apretados en una piña gigante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🤗"
+   ],
+   "rotulo": "La piña",
+   "fondo": "nieve",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "En el centro de la piña se llega hasta a treinta y siete grados. ¡Como estar en la playa!",
+   "tipo": "versus",
+   "emojis": [
+    "🥶",
+    "🥵"
+   ],
+   "rotulos": [
+    "Fuera: -40",
+    "Dentro: 37"
+   ],
+   "rotulo": "Calefacción pingüina"
+  },
+  {
+   "texto": "Y se van turnando: nadie se queda siempre en el borde.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🐧",
+     "Borde: frío"
+    ],
+    [
+     "🔄",
+     "Te mueves"
+    ],
+    [
+     "🔥",
+     "Centro: calor"
+    ]
+   ]
+  },
+  {
+   "texto": "Al final nace tu polluelo. Y justo entonces vuelve mamá con la comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐣",
+    "🐟"
+   ],
+   "rotulo": "¡Por fin!",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Así que la próxima vez que tengas frío, no te quejes. Pide un abrazo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤗",
+    "🐧"
+   ],
+   "rotulo": "Abrazos para todos",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

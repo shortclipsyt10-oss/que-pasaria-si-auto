@@ -1,0 +1,170 @@
+{
+ "id": "157-si-desaparecieran-las-ballenas",
+ "titulo": "¿Qué pasaría si desaparecieran las ballenas? El mar respiraría peor 🐋",
+ "descripcion": "Las ballenas abonan el océano con su caca y alimentan el fondo del mar durante décadas. Sin ellas, el mar entero lo notaría.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ballenas",
+  "#oceano",
+  "#animales",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ballenas",
+  "océano",
+  "fitoplancton",
+  "bomba de ballenas",
+  "caída de ballena"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿Y SI NO HAY BALLENAS?",
+  "emojis": [
+   "🐋",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "La 'bomba de ballenas' está documentada: las ballenas comen en profundidad y defecan en superficie, devolviendo hierro y nitrógeno que fertilizan el fitoplancton (Roman y McCarthy 2010; Lavery et al. 2010). El fitoplancton produce aproximadamente la mitad del oxígeno del planeta (NOAA). Las 'caídas de ballena' sostienen comunidades del fondo durante décadas (Smith y Baco 2003). La cifra de unas treinta y tres toneladas de CO₂ por gran ballena es una estimación económica (Chami et al. 2019, FMI) y es aproximada. Cuánto bajaría el plancton sin ballenas es especulativo: el ecosistema se reajustaría.",
+ "fuentes": [
+  "Roman y McCarthy (2010), \"The whale pump\", PLoS ONE 5(10)",
+  "Smith y Baco (2003), \"Ecology of whale falls at the deep-sea floor\", Oceanography and Marine Biology 41",
+  "Chami et al. (2019), \"Nature's solution to climate change\", Finance & Development (FMI)",
+  "NOAA, \"How much oxygen comes from the ocean?\""
+ ],
+ "claves": [
+  "caca",
+  "plancton",
+  "oxígeno",
+  "fondo",
+  "ballenas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todas las ballenas del mar?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🐳"
+   ],
+   "rotulo": "¿Sin ballenas?",
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "Primer día: el océano parece igual. Peces, olas, gaviotas. Nadie nota nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🌊"
+   ],
+   "rotulo": "Todo normal… ¿no?",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero las ballenas tenían un trabajo secreto: hacer caca. Muchísima caca.",
+   "tipo": "sello",
+   "emojis": [
+    "🐋",
+    "💩"
+   ],
+   "sello": "¡ABONO!"
+  },
+  {
+   "texto": "Comen en lo profundo y la sueltan arriba, llena de hierro. Es el abono del plancton.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦐",
+    "🌿"
+   ],
+   "rotulo": "La bomba de ballenas",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Y ese plancton fabrica, más o menos, la mitad del oxígeno que respiras.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "% del oxígeno",
+   "emojis": [
+    "🫧"
+   ],
+   "rotulo": "Gracias, plancton"
+  },
+  {
+   "texto": "Sin ballenas, menos abono. Probablemente, menos plancton y menos peces.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💩",
+     "Menos abono"
+    ],
+    [
+     "🌿",
+     "Menos plancton"
+    ],
+    [
+     "🐟",
+     "Menos peces"
+    ]
+   ]
+  },
+  {
+   "texto": "Segundo problema: el fondo del mar se queda sin banquete.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍽️",
+    "🦀"
+   ],
+   "rotulo": "Sin banquete",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Cuando una ballena muere de vieja, su cuerpo alimenta a cangrejos y gusanos durante décadas.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "años de comida",
+   "emojis": [
+    "🦀"
+   ],
+   "rotulo": "Un restaurante en el fondo"
+  },
+  {
+   "texto": "Además, cada gran ballena se lleva al fondo unas treinta y tres toneladas de carbono.",
+   "tipo": "numero",
+   "valor": "33",
+   "unidad": "toneladas de CO₂",
+   "emojis": [
+    "🐋"
+   ],
+   "rotulo": "Guardan carbono"
+  },
+  {
+   "texto": "Cuánto cambiaría todo, nadie lo sabe exactamente. Pero el mar estaría más vacío.",
+   "tipo": "duda",
+   "emojis": [
+    "🌊",
+    "🤔"
+   ],
+   "sello": "¿CUÁNTO?"
+  },
+  {
+   "texto": "Moraleja: la próxima vez que veas una ballena, dale las gracias. Y no preguntes por qué.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐳",
+    "🙏"
+   ],
+   "rotulo": "Gracias, ballenas",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

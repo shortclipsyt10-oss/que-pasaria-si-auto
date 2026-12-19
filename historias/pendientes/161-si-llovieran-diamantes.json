@@ -1,0 +1,180 @@
+{
+ "id": "161-si-llovieran-diamantes",
+ "titulo": "¿Qué pasaría si llovieran diamantes? En Neptuno probablemente pasa 💎",
+ "descripcion": "En el interior de Neptuno y Urano, la presión es tan brutal que podría convertir el carbono en diamantes que caen como lluvia.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#neptuno",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "lluvia de diamantes",
+  "Neptuno",
+  "Urano",
+  "espacio",
+  "presión"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿LLUEVEN DIAMANTES?",
+  "emojis": [
+   "💎",
+   "🪐"
+  ]
+ },
+ "nota_veracidad": "La lluvia de diamantes en Urano y Neptuno es una predicción teórica (Ross 1981) apoyada por experimentos de láser en el SLAC que comprimieron hidrocarburos y formaron nanodiamantes (Kraus et al. 2017; He et al. 2022). Se cree que ocurriría a miles de kilómetros de profundidad, no en las nubes visibles, y nadie la ha observado directamente. Neptuno está a unos 4.500 millones de km del Sol. Lo de que los diamantes perderían su valor en la Tierra es una broma razonable: el precio depende en gran parte de la escasez.",
+ "fuentes": [
+  "Kraus et al. (2017), \"Formation of diamonds in laser-compressed hydrocarbons at planetary interior conditions\", Nature Astronomy 1",
+  "He et al. (2022), \"Diamond formation kinetics in shock-compressed C–H–O samples\", Science Advances 8",
+  "Ross (1981), \"The ice layer in Uranus and Neptune — diamonds in the sky?\", Nature 292",
+  "NASA Science, Neptune: facts"
+ ],
+ "claves": [
+  "diamantes",
+  "Neptuno",
+  "presión",
+  "carbono",
+  "lluvia"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un día, en vez de agua, empezaran a llover diamantes?",
+   "tipo": "emoji",
+   "emojis": [
+    "💎",
+    "🌧️"
+   ],
+   "rotulo": "¿Lluvia de diamantes?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primer minuto: todo el mundo sale a la calle con cubos. ¡Somos ricos!",
+   "tipo": "emoji",
+   "emojis": [
+    "🪣",
+    "💎"
+   ],
+   "rotulo": "¡A recoger!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Una hora después, hay diamantes en el tejado, en el coche y en tu sopa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏠",
+    "🍲"
+   ],
+   "rotulo": "Diamantes en la sopa",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y aquí viene el problema: si hay tantos, ya no valen nada.",
+   "tipo": "sello",
+   "emojis": [
+    "💎",
+    "📉"
+   ],
+   "sello": "¡GRATIS!"
+  },
+  {
+   "texto": "Mañana, un anillo de diamantes costaría lo mismo que un puñado de grava.",
+   "tipo": "versus",
+   "emojis": [
+    "💍",
+    "🪨"
+   ],
+   "rotulos": [
+    "Diamante",
+    "Grava"
+   ],
+   "rotulo": "Mismo precio"
+  },
+  {
+   "texto": "En la Tierra no pasará. Pero en Neptuno, a cuatro mil quinientos millones de kilómetros, quizá sí.",
+   "tipo": "numero",
+   "valor": "4.500.000.000",
+   "unidad": "km del Sol",
+   "emojis": [
+    "🔵"
+   ],
+   "rotulo": "Neptuno"
+  },
+  {
+   "texto": "Dentro de Neptuno y Urano hay mucho metano, que tiene carbono.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔵",
+    "💨"
+   ],
+   "rotulo": "Gas con carbono",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "En lo profundo, la presión es tan brutal que aprieta ese carbono hasta hacerlo diamante.",
+   "tipo": "lista",
+   "items": [
+    [
+     "💨",
+     "Metano"
+    ],
+    [
+     "🗜️",
+     "Presión brutal"
+    ],
+    [
+     "💎",
+     "Diamante"
+    ]
+   ]
+  },
+  {
+   "texto": "En dos mil diecisiete, científicos lo imitaron con láseres y lograron crear diamantes diminutos.",
+   "tipo": "fecha",
+   "anio": "2017",
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "Hecho en el laboratorio"
+  },
+  {
+   "texto": "Nadie lo ha visto con sus ojos todavía. Por ahora es la mejor explicación que tenemos.",
+   "tipo": "duda",
+   "emojis": [
+    "🔭",
+    "🤔"
+   ],
+   "sello": "¿LLUEVE DE VERDAD?"
+  },
+  {
+   "texto": "¿Quieres diamantes gratis? Solo tienes que viajar doce años hasta Neptuno. Lleva paraguas.",
+   "tipo": "emoji",
+   "emojis": [
+    "☂️",
+    "🚀"
+   ],
+   "rotulo": "Lleva paraguas",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
