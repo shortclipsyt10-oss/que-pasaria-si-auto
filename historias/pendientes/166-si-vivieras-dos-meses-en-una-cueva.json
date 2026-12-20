@@ -1,0 +1,182 @@
+{
+ "id": "166-si-vivieras-dos-meses-en-una-cueva",
+ "titulo": "¿Qué pasaría si vivieras dos meses en una cueva sin relojes? Perderías la cuenta 🕳️",
+ "descripcion": "En 1962 un explorador vivió dos meses bajo tierra sin relojes. Al salir, creía que había pasado mucho menos tiempo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#sueño",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cueva",
+  "reloj biológico",
+  "ritmo circadiano",
+  "cuerpo humano",
+  "tiempo"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿2 MESES EN UNA CUEVA?",
+  "emojis": [
+   "🕳️",
+   "⏰"
+  ]
+ },
+ "nota_veracidad": "Michel Siffre pasó unos dos meses (julio-septiembre de 1962) en la cueva glaciar de Scarasson, en los Alpes, sin relojes ni luz natural. Al salir creía que era el 20 de agosto, cuando era mediados de septiembre: había perdido la cuenta de unos 25 días. Su 'día' se alargó algo más de 24 horas. Él mismo contó que contar hasta 120 a ritmo de segundos le llevaba unos 5 minutos. En 2021 el experimento Deep Time (40 días en la cueva de Lombrives) dio resultados parecidos: los participantes calcularon unos 30 días. Los detalles del día a día están simplificados.",
+ "fuentes": [
+  "Siffre, M. (1964), Beyond Time (Hors du temps)",
+  "Foer, J. (2008), \"Caveman: An Interview with Michel Siffre\", Cabinet Magazine 30",
+  "Human Adaption Institute (2021), Deep Time",
+  "Czeisler et al. (1999), \"Stability, precision, and near-24-hour period of the human circadian pacemaker\", Science 284"
+ ],
+ "claves": [
+  "cueva",
+  "relojes",
+  "días",
+  "tiempo",
+  "luz"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si vivieras dos meses en una cueva sin relojes ni sol?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🕳️",
+    "⏰",
+    "📵"
+   ]
+  },
+  {
+   "texto": "No es imaginario. En mil novecientos sesenta y dos, un explorador francés lo hizo de verdad.",
+   "tipo": "fecha",
+   "anio": "1962",
+   "emojis": [
+    "🔦"
+   ],
+   "rotulo": "Bajo tierra"
+  },
+  {
+   "texto": "Se metió en una cueva helada de los Alpes con una tienda y un teléfono.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛺",
+    "🔦"
+   ],
+   "rotulo": "Su casa nueva",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Regla: cada vez que se despertaba o comía, llamaba arriba. Pero nadie le decía la hora.",
+   "tipo": "emoji",
+   "emojis": [
+    "☎️",
+    "🤫"
+   ],
+   "rotulo": "Hora secreta",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Sin sol, el cuerpo se despista. Dormía, despertaba y comía cuando le apetecía.",
+   "tipo": "lista",
+   "items": [
+    [
+     "😴",
+     "Dormir"
+    ],
+    [
+     "🍳",
+     "Comer"
+    ],
+    [
+     "❓",
+     "¿Qué hora es?"
+    ]
+   ]
+  },
+  {
+   "texto": "Lo más loco: contar hasta ciento veinte a ritmo de segundos le llevaba unos cinco minutos.",
+   "tipo": "versus",
+   "emojis": [
+    "🧠",
+    "⏱️"
+   ],
+   "rotulos": [
+    "Él: 2 min",
+    "Real: 5 min"
+   ],
+   "rotulo": "El tiempo se estira"
+  },
+  {
+   "texto": "Cuando por fin lo sacaron, creía que era veinte de agosto.",
+   "tipo": "emoji",
+   "emojis": [
+    "📅",
+    "🤔"
+   ],
+   "rotulo": "¿20 de agosto?",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pero era mediados de septiembre. Se había comido casi un mes entero.",
+   "tipo": "numero",
+   "valor": "25",
+   "unidad": "días perdidos",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Un mes desaparecido"
+  },
+  {
+   "texto": "Su cuerpo había hecho días un poco más largos de veinticuatro horas, sin darse cuenta.",
+   "tipo": "sello",
+   "emojis": [
+    "⏰",
+    "🌀"
+   ],
+   "sello": "¡DESFASE!"
+  },
+  {
+   "texto": "En dos mil veintiuno, quince personas pasaron cuarenta días bajo tierra. Creyeron que eran treinta.",
+   "tipo": "numero",
+   "valor": "40",
+   "unidad": "días reales",
+   "emojis": [
+    "🕳️"
+   ],
+   "rotulo": "Volvió a pasar"
+  },
+  {
+   "texto": "Moraleja: tu reloj interno necesita el sol. Sal a la calle un rato.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "😎"
+   ],
+   "rotulo": "Sal al sol",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

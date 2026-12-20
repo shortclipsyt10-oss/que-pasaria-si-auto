@@ -1,0 +1,173 @@
+{
+ "id": "164-si-la-tierra-fuera-un-cubo",
+ "titulo": "¿Qué pasaría si la Tierra fuera un cubo? Las esquinas no tendrían aire 🧊",
+ "descripcion": "Un planeta cúbico tendría seis mares redondos en el centro de cada cara y esquinas sin aire. Y no duraría mucho así.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tierra cubo",
+  "gravedad",
+  "física",
+  "planeta",
+  "atmósfera"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿TIERRA CUADRADA?",
+  "emojis": [
+   "🧊",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Un cubo con el volumen de la Tierra (unos 1,08 billones de km³) tendría aristas de unos 10.270 km. El centro de cada cara estaría a unos 5.100 km del centro y las esquinas a casi 8.900 km. Como la gravedad apunta más o menos hacia el centro, el agua y el aire se acumularían en el centro de cada cara y las aristas se sentirían como cuestas muy empinadas (el campo de un cubo está analizado en Chappell et al. 2012). La roca no aguanta tanto: con el tiempo la gravedad lo aplastaría en una esfera. Es un experimento mental simplificado.",
+ "fuentes": [
+  "Chappell et al. (2012), \"The gravity field of a cube\", Physics International 3(2)",
+  "NASA, Earth Fact Sheet",
+  "IAU (2006), definición de planeta: equilibrio hidrostático"
+ ],
+ "claves": [
+  "cubo",
+  "esquinas",
+  "gravedad",
+  "mares",
+  "aire"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra, en vez de una bola, fuera un cubo gigante?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🌍"
+   ],
+   "rotulo": "¿Tierra cuadrada?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Con el mismo tamaño, cada lado del cubo mediría unos diez mil kilómetros.",
+   "tipo": "numero",
+   "valor": "10.000",
+   "unidad": "km por lado",
+   "emojis": [
+    "📐"
+   ],
+   "rotulo": "Un dado enorme"
+  },
+  {
+   "texto": "La gravedad tira hacia el centro. Y lo más cercano al centro es el medio de cada cara.",
+   "tipo": "emoji",
+   "emojis": [
+    "⬇️",
+    "🎯"
+   ],
+   "rotulo": "Todo cae al centro",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Así que toda el agua correría hacia allí: tendrías seis mares redondos, uno en cada cara.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌊",
+     "Seis mares"
+    ],
+    [
+     "🏝️",
+     "Uno por cara"
+    ],
+    [
+     "⛰️",
+     "Bordes secos"
+    ]
+   ]
+  },
+  {
+   "texto": "El aire haría lo mismo. Se quedaría en el centro, como una burbuja.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🫧"
+   ],
+   "rotulo": "Burbujas de aire",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Andar hacia una arista sería como subir una cuesta cada vez más empinada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥵",
+    "⛰️"
+   ],
+   "rotulo": "Cuesta infinita",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "En las esquinas, a miles de kilómetros de altura, no habría ni aire.",
+   "tipo": "sello",
+   "emojis": [
+    "🧊",
+    "🚫"
+   ],
+   "sello": "¡SIN AIRE!"
+  },
+  {
+   "texto": "Visitar a tu primo de la otra cara sería un viaje espacial.",
+   "tipo": "versus",
+   "emojis": [
+    "🏠",
+    "🚀"
+   ],
+   "rotulos": [
+    "Tu cara",
+    "Su cara"
+   ],
+   "rotulo": "Vecinos lejanos"
+  },
+  {
+   "texto": "Pero hay una pega: la roca no aguanta tanto peso en las esquinas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪨",
+    "💥"
+   ],
+   "rotulo": "Se derrumba",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Poco a poco, la gravedad aplastaría las esquinas hasta volver a hacer una bola.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚽",
+    "🌍"
+   ],
+   "rotulo": "Otra vez redonda",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Por eso todos los planetas grandes son redondos. La gravedad odia las esquinas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪐",
+    "🌕"
+   ],
+   "rotulo": "Planetas redondos",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

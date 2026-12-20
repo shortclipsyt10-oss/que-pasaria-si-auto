@@ -1,0 +1,175 @@
+{
+ "id": "167-si-volaras-como-una-aguja-colipinta",
+ "titulo": "¿Qué pasaría si volaras como una aguja colipinta? Once días sin aterrizar 🐦",
+ "descripcion": "Un pájaro de cinco meses voló de Alaska a Tasmania sin parar: más de trece mil kilómetros en once días. Así sería hacerlo tú.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#aves",
+  "#récord",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "aguja colipinta",
+  "aves",
+  "migración",
+  "récord",
+  "animales"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿11 DÍAS VOLANDO?",
+  "emojis": [
+   "🐦",
+   "🌏"
+  ]
+ },
+ "nota_veracidad": "En octubre de 2022, una aguja colipinta (Limosa lapponica) joven, de unos cinco meses y marcada con un transmisor satelital, voló sin parar de Alaska a Tasmania: unos 13.560 km en 11 días y 1 hora, récord Guinness. Antes de migrar, estas aves acumulan mucha grasa (pueden casi duplicar su peso) y encogen parte de sus órganos digestivos (Piersma y Gill 1998). No se sabe bien cómo duermen en vuelo; se sospecha que con medio cerebro, como otras aves (Rattenborg et al. 2016 en fragatas). Un humano, obviamente, no podría.",
+ "fuentes": [
+  "Guinness World Records (2022), Longest non-stop flight by a bird",
+  "Piersma y Gill (1998), \"Guts don't fly: small digestive organs in obese bar-tailed godwits\", The Auk 115",
+  "Gill et al. (2009), \"Extreme endurance flights by landbirds crossing the Pacific Ocean\", Proceedings of the Royal Society B 276",
+  "Rattenborg et al. (2016), \"Evidence that birds sleep in mid-flight\", Nature Communications 7"
+ ],
+ "claves": [
+  "once",
+  "días",
+  "sin parar",
+  "grasa",
+  "Pacífico"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pudieras volar como una aguja colipinta, el pájaro que no aterriza?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "🌏"
+   ],
+   "rotulo": "¿Volar sin parar?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "En dos mil veintidós, una de ellas, de solo cinco meses, salió de Alaska rumbo a Tasmania.",
+   "tipo": "fecha",
+   "anio": "2022",
+   "emojis": [
+    "🐦"
+   ],
+   "rotulo": "Un bebé valiente"
+  },
+  {
+   "texto": "Antes de salir, a comer como loco. Casi duplicas tu peso a base de grasa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍔",
+    "⚖️"
+   ],
+   "rotulo": "Cargando gasolina",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y tu estómago se encoge. Total, en el viaje no vas a comer nada.",
+   "tipo": "sello",
+   "emojis": [
+    "🍽️",
+    "🚫"
+   ],
+   "sello": "¡CERRADO!"
+  },
+  {
+   "texto": "Despegas. Debajo solo hay océano Pacífico. Ni una isla donde parar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🐦"
+   ],
+   "rotulo": "Agua y más agua",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Vuelas de día y de noche. Sin comer, sin beber, sin posarte.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍽️",
+     "Sin comer"
+    ],
+    [
+     "💧",
+     "Sin beber"
+    ],
+    [
+     "🪶",
+     "Sin aterrizar"
+    ]
+   ]
+  },
+  {
+   "texto": "¿Y dormir? Probablemente, a ratitos y con medio cerebro, como otras aves.",
+   "tipo": "duda",
+   "emojis": [
+    "😴",
+    "🧠"
+   ],
+   "sello": "¿DORMIR VOLANDO?"
+  },
+  {
+   "texto": "Once días después, aterrizas en Tasmania. Recorriste trece mil quinientos kilómetros.",
+   "tipo": "numero",
+   "valor": "13.560",
+   "unidad": "km sin parar",
+   "emojis": [
+    "🐦"
+   ],
+   "rotulo": "Récord mundial"
+  },
+  {
+   "texto": "Eso es como ir de Madrid a Buenos Aires… y seguir otro buen rato.",
+   "tipo": "versus",
+   "emojis": [
+    "✈️",
+    "🐦"
+   ],
+   "rotulos": [
+    "Avión: 13 h",
+    "Pájaro: 11 días"
+   ],
+   "rotulo": "Sin escalas"
+  },
+  {
+   "texto": "Llegas con la mitad de peso, agotado y muerto de hambre. Directo al bufé de la playa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦀",
+    "🐚"
+   ],
+   "rotulo": "¡A comer!",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Así que la próxima vez que un viaje de seis horas te parezca eterno, acuérdate de este pájaro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "😅"
+   ],
+   "rotulo": "No te quejes",
+   "fondo": "cielo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

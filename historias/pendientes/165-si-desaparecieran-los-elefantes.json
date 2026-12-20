@@ -1,0 +1,170 @@
+{
+ "id": "165-si-desaparecieran-los-elefantes",
+ "titulo": "¿Qué pasaría si desaparecieran los elefantes? Los bosques lo notarían 🐘",
+ "descripcion": "Los elefantes son jardineros gigantes: plantan árboles con sus excrementos y abren pozos de agua. Sin ellos, la sabana y la selva cambiarían.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#elefantes",
+  "#naturaleza",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "elefantes",
+  "animales",
+  "selva",
+  "sabana",
+  "ecosistema"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿SIN ELEFANTES?",
+  "emojis": [
+   "🐘",
+   "🌳"
+  ]
+ },
+ "nota_veracidad": "Un elefante africano adulto come del orden de 150 kg de plantas al día. Dispersan semillas a muchos kilómetros (se han medido distancias de más de 50 km; Campos-Arceiz y Blake 2011) y algunas especies de árboles dependen mucho de ellos. En la estación seca cavan en cauces secos y otros animales usan esos pozos. Berzaghi et al. (2019) calcularon que sin elefantes de bosque la biomasa de la selva de África central bajaría alrededor de un 7 %. El escenario completo es una simplificación: los ecosistemas se adaptarían de formas difíciles de predecir.",
+ "fuentes": [
+  "Campos-Arceiz y Blake (2011), \"Megagardeners of the forest – the role of elephants in seed dispersal\", Acta Oecologica 37",
+  "Berzaghi et al. (2019), \"Carbon stocks in central African forests enhanced by elephant disturbance\", Nature Geoscience 12",
+  "WWF, African elephant facts"
+ ],
+ "claves": [
+  "elefantes",
+  "semillas",
+  "pozos",
+  "selva",
+  "jardineros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los elefantes del mundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "❓"
+   ],
+   "rotulo": "¿Sin elefantes?",
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "Al principio, en la sabana sobraría comida. Un elefante come unos ciento cincuenta kilos de plantas al día.",
+   "tipo": "numero",
+   "valor": "150",
+   "unidad": "kg al día",
+   "emojis": [
+    "🌿"
+   ],
+   "rotulo": "Menú gigante"
+  },
+  {
+   "texto": "Pero los elefantes no solo comen. Son jardineros de seis toneladas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🧑‍🌾"
+   ],
+   "rotulo": "Jardineros gigantes",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Se tragan frutas enteras y dejan las semillas a kilómetros de distancia. Con abono incluido.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🥭",
+     "Fruta"
+    ],
+    [
+     "🚶",
+     "Paseo largo"
+    ],
+    [
+     "💩",
+     "Semilla plantada"
+    ]
+   ]
+  },
+  {
+   "texto": "Algunos árboles de la selva casi solo los plantan ellos. Sin elefantes, se quedarían esperando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "⏳"
+   ],
+   "rotulo": "Árboles esperando",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "En la estación seca, los elefantes cavan pozos en ríos secos. Luego beben cebras, antílopes y pájaros.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🦓"
+   ],
+   "rotulo": "Pozos para todos",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Sin esos pozos, muchos animales tendrían que caminar mucho más para beber.",
+   "tipo": "sello",
+   "emojis": [
+    "🦓",
+    "🏜️"
+   ],
+   "sello": "¡SED!"
+  },
+  {
+   "texto": "Y la selva cambiaría: según un estudio, guardaría cerca de un siete por ciento menos de carbono.",
+   "tipo": "numero",
+   "valor": "7",
+   "unidad": "% menos carbono",
+   "emojis": [
+    "🌳"
+   ],
+   "rotulo": "Selva más débil"
+  },
+  {
+   "texto": "Los elefantes abren caminos, y los árboles grandes ganan espacio para crecer.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "🌲"
+   ],
+   "rotulo": "Abriendo camino",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Por suerte, hoy quedan cientos de miles de elefantes. Y mucha gente cuidándolos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐘",
+    "💚"
+   ],
+   "rotulo": "Siguen aquí",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Ese árbol enorme de África quizá lo plantó un elefante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🐘"
+   ],
+   "rotulo": "Gracias, elefante",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

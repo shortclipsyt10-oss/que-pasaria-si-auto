@@ -1,0 +1,177 @@
+{
+ "id": "168-si-el-hielo-no-flotara",
+ "titulo": "¿Qué pasaría si el hielo no flotara? Los lagos se congelarían desde abajo 🧊",
+ "descripcion": "El hielo flota por una rareza del agua. Si se hundiera, los lagos se congelarían desde el fondo y el planeta sería muy distinto.",
+ "hashtags": [
+  "#quepasariasi",
+  "#fisica",
+  "#agua",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hielo",
+  "agua",
+  "densidad",
+  "física",
+  "lagos"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿HIELO QUE SE HUNDE?",
+  "emojis": [
+   "🧊",
+   "🐟"
+  ]
+ },
+ "nota_veracidad": "Casi todas las sustancias ocupan menos al solidificarse, pero el agua se expande: el hielo es alrededor de un 9 % menos denso que el agua líquida y por eso flota (USGS). Además, el agua dulce es más densa a unos 4 °C, así que el fondo de un lago helado suele quedarse a esa temperatura y la capa de hielo de arriba aísla. Si el hielo se hundiera, se acumularía en el fondo y el sol del verano solo calentaría la superficie; muchos lagos de zonas frías podrían quedarse helados casi por completo. Es un experimento mental: el efecto exacto en el clima es especulativo.",
+ "fuentes": [
+  "USGS Water Science School, \"Ice, Snow, and Glaciers and the Water Cycle\"",
+  "Ball, P. (2008), \"Water — an enduring mystery\", Nature 452",
+  "Wetzel, R. G. (2001), Limnology: Lake and River Ecosystems, Academic Press"
+ ],
+ "claves": [
+  "hielo",
+  "flota",
+  "fondo",
+  "lagos",
+  "peces"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si el hielo, en vez de flotar, se hundiera como una piedra?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "⬇️"
+   ],
+   "rotulo": "¿Hielo que se hunde?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Lo de menos: los cubitos de tu refresco se irían al fondo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥤",
+    "🧊"
+   ],
+   "rotulo": "Cubitos al fondo",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y eso que el agua es rara. Casi todo encoge al congelarse, pero el agua se estira.",
+   "tipo": "versus",
+   "emojis": [
+    "🪨",
+    "💧"
+   ],
+   "rotulos": [
+    "Lo normal: encoge",
+    "El agua: crece"
+   ],
+   "rotulo": "El agua rebelde"
+  },
+  {
+   "texto": "El hielo ocupa como un nueve por ciento más, y por eso flota.",
+   "tipo": "numero",
+   "valor": "9",
+   "unidad": "% más grande",
+   "emojis": [
+    "🧊"
+   ],
+   "rotulo": "Por eso flota"
+  },
+  {
+   "texto": "Ahora imagina un lago en invierno. El hielo se forma arriba… y se hunde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🌊"
+   ],
+   "rotulo": "Hielo al fondo",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Se forma otra capa, y se hunde. Y otra. El lago se congela desde abajo.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🧊",
+     "Capa uno"
+    ],
+    [
+     "🧊",
+     "Capa dos"
+    ],
+    [
+     "🥶",
+     "Lago de hielo"
+    ]
+   ]
+  },
+  {
+   "texto": "En verano, el sol solo derrite la parte de arriba. El hielo del fondo se queda ahí.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🧊"
+   ],
+   "rotulo": "El fondo no se derrite",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Año tras año, muchos lagos fríos acabarían como un bloque de hielo gigante.",
+   "tipo": "sello",
+   "emojis": [
+    "🐟",
+    "🧊"
+   ],
+   "sello": "¡CONGELADO!"
+  },
+  {
+   "texto": "Hoy, el hielo de arriba hace de manta y los peces invernan tranquilos debajo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🛌"
+   ],
+   "rotulo": "Una manta de hielo",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Y los icebergs no navegarían: se irían derechos al fondo del mar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏔️",
+    "⬇️"
+   ],
+   "rotulo": "Icebergs hundidos",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Si ves un cubito flotando, dale las gracias. Está salvando a los peces.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🙏"
+   ],
+   "rotulo": "Gracias, cubito",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

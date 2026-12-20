@@ -1,0 +1,168 @@
+{
+ "id": "163-si-toda-la-humanidad-se-diera-la-mano",
+ "titulo": "¿Qué pasaría si toda la humanidad se diera la mano en una fila? 🤝",
+ "descripcion": "Ocho mil millones de personas cogidas de la mano formarían una cadena que daría la vuelta a la Tierra unas trescientas veces. Y pasar un mensaje llevaría siglos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#ciencia",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "humanidad",
+  "cadena humana",
+  "población mundial",
+  "matemáticas",
+  "tierra"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿TODOS DE LA MANO?",
+  "emojis": [
+   "🤝",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Cálculo aproximado: la ONU estima unos 8.200 millones de personas (World Population Prospects 2024). Suponiendo un metro y medio de brazos abiertos de media (contando niños), la cadena mediría unos 12 millones de km: unas 300 vueltas al ecuador (40.075 km) y unas 31 veces la distancia a la Luna (384.400 km). El tiempo del mensaje es un juego: con un apretón por segundo, 8.000 millones de segundos son unos 253 años. Hands Across America (1986) reunió a unos 5-6 millones de personas y la cadena tuvo huecos.",
+ "fuentes": [
+  "Naciones Unidas (2024), World Population Prospects",
+  "NASA, Earth Fact Sheet y Moon Fact Sheet",
+  "Hands Across America (25 de mayo de 1986), registros de prensa"
+ ],
+ "claves": [
+  "mano",
+  "fila",
+  "vueltas",
+  "Luna",
+  "años"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todas las personas del mundo se dieran la mano en una sola fila?",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝",
+    "🌍"
+   ],
+   "rotulo": "¿Todos de la mano?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Somos unos ocho mil millones. Primero, alguien tiene que organizar la cola.",
+   "tipo": "numero",
+   "valor": "8.000.000.000",
+   "unidad": "personas",
+   "emojis": [
+    "🧑"
+   ],
+   "rotulo": "Toda la humanidad"
+  },
+  {
+   "texto": "Con los brazos abiertos, cada persona ocupa más o menos metro y medio.",
+   "tipo": "emoji",
+   "emojis": [
+    "📏",
+    "🙆"
+   ],
+   "rotulo": "Metro y medio",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Total: una cadena de doce millones de kilómetros.",
+   "tipo": "numero",
+   "valor": "12.000.000",
+   "unidad": "km",
+   "emojis": [
+    "🔗"
+   ],
+   "rotulo": "La fila más larga"
+  },
+  {
+   "texto": "Eso es dar la vuelta a la Tierra unas trescientas veces.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🔄"
+   ],
+   "rotulo": "300 vueltas",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "O llegar a la Luna e ir y volver más de quince veces. Si hubiera escalera, claro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "🪜"
+   ],
+   "rotulo": "Hasta la Luna",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pequeño problema: los océanos. Harían falta muchísimos barquitos en fila.",
+   "tipo": "sello",
+   "emojis": [
+    "🌊",
+    "🚣"
+   ],
+   "sello": "¡A REMAR!"
+  },
+  {
+   "texto": "En mil novecientos ochenta y seis, millones de personas lo intentaron en Estados Unidos. Y quedaron huecos.",
+   "tipo": "fecha",
+   "anio": "1986",
+   "emojis": [
+    "🤝"
+   ],
+   "rotulo": "La cadena con huecos"
+  },
+  {
+   "texto": "Ahora, el juego: pasas un apretón de mano, y cada persona tarda un segundo en pasarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "✋",
+    "⏱️"
+   ],
+   "rotulo": "Pásalo",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "El mensaje tardaría unos doscientos cincuenta años en llegar al final.",
+   "tipo": "numero",
+   "valor": "250",
+   "unidad": "años",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Teléfono escacharrado"
+  },
+  {
+   "texto": "Así que, si quieres mandar un saludo así, empieza ya. Tus tataranietos te lo agradecerán.",
+   "tipo": "emoji",
+   "emojis": [
+    "👋",
+    "👵"
+   ],
+   "rotulo": "Empieza hoy",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
