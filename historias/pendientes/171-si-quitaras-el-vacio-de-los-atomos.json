@@ -1,0 +1,177 @@
+{
+ "id": "171-si-quitaras-el-vacio-de-los-atomos",
+ "titulo": "¿Qué pasaría si quitáramos el vacío de los átomos? La humanidad en un terrón 🧊",
+ "descripcion": "Los átomos están casi completamente vacíos. Si los apretáramos, toda la humanidad cabría en un terrón de azúcar. Y pesaría muchísimo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#fisica",
+  "#atomos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "átomos",
+  "física",
+  "vacío",
+  "humanidad",
+  "núcleo"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿TODOS EN UN TERRÓN?",
+  "emojis": [
+   "🧊",
+   "⚛️"
+  ]
+ },
+ "nota_veracidad": "El núcleo de un átomo es unas 100.000 veces más pequeño que el átomo entero (Rutherford, 1911), así que casi todo su volumen es espacio vacío. La materia nuclear tiene una densidad de unos 2,3 × 10^17 kg/m³ (HyperPhysics). Con unos 8.000 millones de personas y una masa media de unos 50 kg (contando niños), la humanidad pesa unos 400.000 millones de kg; comprimida a densidad nuclear ocuparía unos 2 cm³, más o menos un terrón de azúcar. Es un experimento mental: comprimir así la materia solo ocurre dentro de las estrellas de neutrones. Las cifras son aproximadas.",
+ "fuentes": [
+  "Rutherford, E. (1911), Philosophical Magazine 21",
+  "HyperPhysics (Georgia State University), \"Nuclear Size and Density\"",
+  "Naciones Unidas, World Population Prospects 2024"
+ ],
+ "claves": [
+  "vacío",
+  "átomos",
+  "núcleo",
+  "terrón",
+  "humanidad"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si quitáramos todo el espacio vacío de los átomos de todas las personas del mundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "⚛️",
+    "🌍"
+   ],
+   "rotulo": "¿Sin vacío?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Porque tú, aunque no lo parezca, estás casi completamente vacío.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫵",
+    "😮"
+   ],
+   "rotulo": "Estás vacío",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Si un átomo fuera del tamaño de un estadio, su núcleo sería como un garbanzo en el centro.",
+   "tipo": "versus",
+   "emojis": [
+    "🏟️",
+    "🫘"
+   ],
+   "rotulos": [
+    "El átomo",
+    "El núcleo"
+   ],
+   "rotulo": "Casi todo es hueco"
+  },
+  {
+   "texto": "Alrededor, unos electrones diminutos zumbando. Y entre medias… nada de nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "🌀"
+   ],
+   "rotulo": "Mucho vacío",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Ahora reunimos a toda la humanidad y apretamos sus átomos hasta que no quede ni un hueco.",
+   "tipo": "emoji",
+   "emojis": [
+    "👥",
+    "🗜️"
+   ],
+   "rotulo": "¡A apretar!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Ocho mil millones de personas…",
+   "tipo": "numero",
+   "valor": "8.000.000.000",
+   "unidad": "personas",
+   "emojis": [
+    "👥"
+   ],
+   "rotulo": "Toda la humanidad"
+  },
+  {
+   "texto": "…cabrían en algo del tamaño de un terrón de azúcar.",
+   "tipo": "sello",
+   "emojis": [
+    "🧊",
+    "☕"
+   ],
+   "sello": "¡EN UN TERRÓN!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Pero ojo: pesaría lo mismo que todos nosotros. Unos cuatrocientos millones de toneladas.",
+   "tipo": "numero",
+   "valor": "400.000.000",
+   "unidad": "toneladas",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Un terrón pesadísimo"
+  },
+  {
+   "texto": "Si lo echaras al café, atravesaría la taza, la mesa y el suelo, y se hundiría en la Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "⬇️"
+   ],
+   "rotulo": "Café peligroso",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Esto solo pasa de verdad en las estrellas de neutrones, que aplastan la materia así.",
+   "tipo": "emoji",
+   "emojis": [
+    "⭐",
+    "🗜️"
+   ],
+   "rotulo": "Así son por dentro",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Así que la próxima vez que te sientas lleno después de comer, recuerda: eres casi todo vacío.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍝",
+    "😄"
+   ],
+   "rotulo": "Lleno de nada",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

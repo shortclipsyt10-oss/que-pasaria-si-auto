@@ -1,0 +1,169 @@
+{
+ "id": "170-si-la-tierra-no-estuviera-inclinada",
+ "titulo": "¿Qué pasaría si la Tierra no estuviera inclinada? Adiós a las estaciones 🌍",
+ "descripcion": "Nuestro planeta gira torcido unos 23 grados, y por eso hay verano e invierno. ¿Y si girara totalmente recto?",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#estaciones",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "tierra",
+  "inclinación",
+  "estaciones",
+  "planeta",
+  "espacio"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿TIERRA RECTA?",
+  "emojis": [
+   "🌍",
+   "📐"
+  ]
+ },
+ "nota_veracidad": "El eje de la Tierra está inclinado unos 23,4° respecto a su órbita; esa inclinación, y no la distancia al Sol, causa las estaciones (NASA Space Place). Con inclinación cero, el Sol estaría siempre sobre el ecuador: el día y la noche durarían 12 horas en todo el planeta todo el año, como en un equinoccio eterno, y en los polos el Sol rozaría siempre el horizonte. La Luna ayuda a estabilizar la inclinación (Laskar et al., 1993). Los efectos sobre el clima, las cosechas y las migraciones son simplificaciones de un experimento mental.",
+ "fuentes": [
+  "NASA Space Place, \"What causes the seasons?\"",
+  "Laskar, J., Joutel, F. y Robutel, P. (1993), Nature 361",
+  "NASA Earth Observatory, \"Milankovitch (Orbital) Cycles\""
+ ],
+ "claves": [
+  "inclinada",
+  "estaciones",
+  "doce horas",
+  "polos",
+  "primavera"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra dejara de estar torcida y girara totalmente recta?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "📐"
+   ],
+   "rotulo": "¿Tierra recta?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Ahora gira inclinada unos veintitrés grados, como una peonza ladeada.",
+   "tipo": "numero",
+   "valor": "23",
+   "unidad": "grados",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Vamos torcidos",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y esa inclinación es la que trae el verano y el invierno. No la distancia al Sol.",
+   "tipo": "versus",
+   "emojis": [
+    "☀️",
+    "❄️"
+   ],
+   "rotulos": [
+    "Verano",
+    "Invierno"
+   ],
+   "rotulo": "La culpa es del eje"
+  },
+  {
+   "texto": "Con la Tierra recta, las estaciones desaparecerían. Ni verano ni invierno.",
+   "tipo": "sello",
+   "emojis": [
+    "🏖️",
+    "⛄"
+   ],
+   "sello": "¡SIN ESTACIONES!",
+   "fondo": "tierra"
+  },
+  {
+   "texto": "En todo el planeta, el día duraría doce horas y la noche otras doce. Todos los días del año.",
+   "tipo": "numero",
+   "valor": "12",
+   "unidad": "horas de sol",
+   "emojis": [
+    "🕛"
+   ],
+   "rotulo": "Siempre igual",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "En España sería primavera para siempre. Nada de vacaciones de verano a cuarenta grados.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌸",
+    "😎"
+   ],
+   "rotulo": "Primavera eterna",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "En los polos, el Sol se quedaría rozando el horizonte. Un atardecer que no termina nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌅",
+    "🐧"
+   ],
+   "rotulo": "Atardecer infinito",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Pero los árboles no sabrían cuándo soltar las hojas, y muchas aves no sabrían cuándo emigrar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍂",
+    "🐦",
+    "🤷"
+   ],
+   "rotulo": "¿Cuándo me voy?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Y en muchos sitios, adiós a la nieve en Navidad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎄",
+    "☃️"
+   ],
+   "rotulo": "Sin Navidad blanca",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Por suerte, la Luna ayuda a que nuestra Tierra mantenga su inclinación bastante estable.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🌍"
+   ],
+   "rotulo": "Gracias, Luna",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Así que cuando te quejes del calor, piensa que lo provoca un planeta torcido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥵",
+    "🌍"
+   ],
+   "rotulo": "Culpa del eje",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

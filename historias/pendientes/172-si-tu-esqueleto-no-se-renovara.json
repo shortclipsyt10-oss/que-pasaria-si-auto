@@ -1,0 +1,179 @@
+{
+ "id": "172-si-tu-esqueleto-no-se-renovara",
+ "titulo": "¿Qué pasaría si tu esqueleto no se renovara? Cada diez años tienes uno nuevo 🦴",
+ "descripcion": "Tus huesos están vivos y se reconstruyen sin parar: en unos diez años cambias casi todo el esqueleto. ¿Y si dejaran de hacerlo?",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#huesos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "huesos",
+  "esqueleto",
+  "cuerpo humano",
+  "calcio",
+  "salud"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿HUESOS SIN CAMBIO?",
+  "emojis": [
+   "🦴",
+   "🔄"
+  ]
+ },
+ "nota_veracidad": "El hueso se remodela continuamente: unas células (osteoclastos) retiran hueso viejo y otras (osteoblastos) ponen hueso nuevo. Según el informe del Surgeon General de EE. UU. (2004), el esqueleto adulto se renueva casi por completo aproximadamente cada 10 años. Los huesos guardan cerca del 99 % del calcio del cuerpo. En el espacio, sin carga, los astronautas pierden en torno al 1-1,5 % de masa ósea por mes (NASA). Qué pasaría exactamente si la renovación se detuviera es una simplificación: se acumularían microgrietas y el hueso sería más frágil.",
+ "fuentes": [
+  "U.S. Surgeon General (2004), \"Bone Health and Osteoporosis\"",
+  "NASA, \"Bone and Muscle Loss in Microgravity\"",
+  "Clarke, B. (2008), Clinical Journal of the American Society of Nephrology 3"
+ ],
+ "claves": [
+  "huesos",
+  "esqueleto",
+  "diez años",
+  "calcio",
+  "grietas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tu esqueleto dejara de renovarse y tuvieras los mismos huesos para siempre?",
+   "tipo": "emoji",
+   "emojis": [
+    "🦴",
+    "❓"
+   ],
+   "rotulo": "¿Huesos para siempre?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Aunque parezcan piedras, tus huesos están vivos y se reconstruyen sin parar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦴",
+    "✨"
+   ],
+   "rotulo": "Huesos vivos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Dentro trabajan dos equipos: unas células que quitan hueso viejo y otras que ponen hueso nuevo.",
+   "tipo": "versus",
+   "emojis": [
+    "⛏️",
+    "🧱"
+   ],
+   "rotulos": [
+    "Demoledoras",
+    "Albañiles"
+   ],
+   "rotulo": "Obras en tu cuerpo"
+  },
+  {
+   "texto": "Al final, en unos diez años has cambiado casi todo tu esqueleto. Literalmente.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "años",
+   "emojis": [
+    "🔄"
+   ],
+   "rotulo": "Esqueleto nuevo"
+  },
+  {
+   "texto": "Si las obras pararan, cada golpecito y cada salto dejarían microgrietas que nadie arreglaría.",
+   "tipo": "sello",
+   "emojis": [
+    "🦴",
+    "⚡"
+   ],
+   "sello": "¡GRIETAS!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Tus huesos serían como un puente viejo al que nunca le hacen mantenimiento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌉",
+    "🚧"
+   ],
+   "rotulo": "Sin mantenimiento",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y hay más: los huesos guardan casi todo el calcio de tu cuerpo, como un banco.",
+   "tipo": "numero",
+   "valor": "99",
+   "unidad": "% del calcio",
+   "emojis": [
+    "🏦"
+   ],
+   "rotulo": "El banco de calcio"
+  },
+  {
+   "texto": "Tu corazón y tus músculos sacan calcio de ahí. Y el banco cerraría.",
+   "tipo": "emoji",
+   "emojis": [
+    "❤️",
+    "💪"
+   ],
+   "rotulo": "Banco cerrado",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En el espacio, sin peso, los astronautas pierden un uno por ciento de hueso al mes.",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "% al mes",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Huesos en el espacio",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Por eso saltar, correr y bailar le dice a tu esqueleto: ¡sigue construyendo!",
+   "tipo": "emoji",
+   "emojis": [
+    "🏃",
+    "💃"
+   ],
+   "rotulo": "¡A moverse!",
+   "fondo": "bosque",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Así que ese hueso que tienes hoy… dentro de diez años será otro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦴",
+    "🎁"
+   ],
+   "rotulo": "Estreno de huesos",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

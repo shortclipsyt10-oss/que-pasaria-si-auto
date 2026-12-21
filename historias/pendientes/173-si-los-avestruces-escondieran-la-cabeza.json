@@ -1,0 +1,168 @@
+{
+ "id": "173-si-los-avestruces-escondieran-la-cabeza",
+ "titulo": "¿Qué pasaría si los avestruces escondieran la cabeza en la arena? 🐦",
+ "descripcion": "Es uno de los mitos más famosos del mundo animal. Pero un avestruz con la cabeza bajo tierra tendría muchos problemas. Te contamos qué hacen de verdad.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#mitos",
+  "#avestruz",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "avestruz",
+  "mitos",
+  "animales",
+  "aves",
+  "curiosidades"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿CABEZA EN LA ARENA?",
+  "emojis": [
+   "🐦",
+   "🏜️"
+  ]
+ },
+ "nota_veracidad": "Los avestruces no esconden la cabeza en la arena; el mito se remonta al menos a Plinio el Viejo (Historia natural, siglo I). Lo que hacen es cavar un nido poco profundo en el suelo y meter la cabeza para girar los huevos con el pico, y cuando se sienten amenazados a veces se tumban con el cuello estirado a ras de suelo para pasar desapercibidos; si no, huyen corriendo a unos 70 km/h. Su ojo mide unos 5 cm y es más grande que su cerebro (San Diego Zoo Wildlife Alliance). La parte de qué pasaría si de verdad metieran la cabeza bajo la arena es un experimento mental.",
+ "fuentes": [
+  "San Diego Zoo Wildlife Alliance, \"Ostrich\" (animals.sandiegozoo.org)",
+  "National Geographic, \"Ostrich\"",
+  "Plinio el Viejo, Historia natural, libro X"
+ ],
+ "claves": [
+  "avestruz",
+  "cabeza",
+  "arena",
+  "mito",
+  "huevos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si los avestruces de verdad escondieran la cabeza en la arena cuando tienen miedo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "🏜️"
+   ],
+   "rotulo": "¿Cabeza enterrada?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Imagina un avestruz que ve un león. Mete la cabeza bajo tierra y piensa: si no lo veo, no me ve.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦁",
+    "🙈"
+   ],
+   "rotulo": "Plan genial",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Mal plan. Con la cabeza enterrada no podría respirar ni ver nada.",
+   "tipo": "sello",
+   "emojis": [
+    "🐦",
+    "😵"
+   ],
+   "sello": "¡MAL PLAN!",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Y para el león sería como encontrarse un regalo con plumas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦁",
+    "🎁"
+   ],
+   "rotulo": "Qué fácil",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Pero tranquilo: esto es un mito. Los avestruces no hacen eso.",
+   "tipo": "sello",
+   "emojis": [
+    "🐦",
+    "❌"
+   ],
+   "sello": "¡MITO!",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Cavan un hoyo como nido y meten la cabeza para girar los huevos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥚",
+    "🔄"
+   ],
+   "rotulo": "Cuidando huevos",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "De lejos parece que se han enterrado. Así nació la leyenda, que ya contaban los romanos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "📜"
+   ],
+   "rotulo": "Una confusión",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y si hay peligro, prefieren correr. Y corren muchísimo.",
+   "tipo": "numero",
+   "valor": "70",
+   "unidad": "km/h",
+   "emojis": [
+    "💨"
+   ],
+   "rotulo": "Veloces",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Además, su ojo mide unos cinco centímetros. Es más grande que su propio cerebro.",
+   "tipo": "numero",
+   "valor": "5",
+   "unidad": "cm de ojo",
+   "emojis": [
+    "👁️"
+   ],
+   "rotulo": "Ojazos"
+  },
+  {
+   "texto": "O sea, el avestruz no se esconde: te ve desde lejísimos y se larga.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "🏃"
+   ],
+   "rotulo": "Hasta luego",
+   "fondo": "campo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Así que el que esconde la cabeza ante los problemas… no es el avestruz.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "😏"
+   ],
+   "rotulo": "Pobre avestruz",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más mitos y preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "id": "174-si-doblaras-arroz-en-un-tablero-de-ajedrez",
+ "titulo": "¿Qué pasaría si doblaras el arroz en cada casilla de un ajedrez? 🍚",
+ "descripcion": "Un grano en la primera casilla, dos en la segunda, cuatro en la tercera… Parece poca cosa, pero en la casilla sesenta y cuatro no habría arroz suficiente en el mundo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#ajedrez",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ajedrez",
+  "arroz",
+  "matemáticas",
+  "crecimiento exponencial",
+  "leyenda"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿ARROZ EN EL AJEDREZ?",
+  "emojis": [
+   "🍚",
+   "♟️"
+  ]
+ },
+ "nota_veracidad": "Doblar en las 64 casillas da 2^64 − 1 = 18.446.744.073.709.551.615 granos, unos 18 trillones (en escala española). Con unos 25 mg por grano, serían unos 460.000 millones de toneladas; la producción mundial de arroz con cáscara ronda los 780 millones de toneladas al año (FAOSTAT, 2022), así que harían falta unos seiscientos años de cosechas (la cifra cambia según el peso del grano). La historia del sabio que pide arroz o trigo a un rey es una leyenda tradicional sin base histórica comprobada.",
+ "fuentes": [
+  "FAOSTAT (2022), producción mundial de arroz",
+  "Weisstein, E. W., \"Wheat and Chessboard Problem\", MathWorld",
+  "Gamow, G. (1947), One Two Three... Infinity"
+ ],
+ "claves": [
+  "arroz",
+  "casilla",
+  "doble",
+  "trillones",
+  "seiscientos años"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si pusieras un grano de arroz en la primera casilla de un ajedrez, y el doble en cada casilla siguiente?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍚",
+    "♟️"
+   ]
+  },
+  {
+   "texto": "Cuenta una leyenda que un sabio pidió esto a un rey como premio. El rey se rio.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "😂"
+   ],
+   "rotulo": "Un premio ridículo",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Uno, dos, cuatro, ocho, dieciséis… Al principio, un puñado.",
+   "tipo": "lista",
+   "items": [
+    [
+     "1️⃣",
+     "Un grano"
+    ],
+    [
+     "🔢",
+     "Dieciséis"
+    ],
+    [
+     "🥄",
+     "Una cucharada"
+    ]
+   ]
+  },
+  {
+   "texto": "Pero en la casilla veintiuno ya hay más de un millón de granos.",
+   "tipo": "numero",
+   "valor": "1.000.000",
+   "unidad": "granos",
+   "emojis": [
+    "🍚"
+   ],
+   "rotulo": "Casilla 21",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y en la treinta y dos, unos dos mil millones. Más de un granero lleno.",
+   "tipo": "numero",
+   "valor": "2.000.000.000",
+   "unidad": "granos",
+   "emojis": [
+    "🏚️"
+   ],
+   "rotulo": "Casilla 32"
+  },
+  {
+   "texto": "Y solo vamos por la mitad del tablero.",
+   "tipo": "sello",
+   "emojis": [
+    "♟️",
+    "😰"
+   ],
+   "sello": "¡LA MITAD!",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Al llegar a la casilla sesenta y cuatro, sumarías unos dieciocho trillones de granos.",
+   "tipo": "numero",
+   "valor": "18.000.000.000.000.000.000",
+   "unidad": "granos",
+   "emojis": [
+    "🍚"
+   ],
+   "rotulo": "Casilla 64"
+  },
+  {
+   "texto": "Eso pesa unos cuatrocientos sesenta mil millones de toneladas.",
+   "tipo": "numero",
+   "valor": "460.000.000.000",
+   "unidad": "toneladas",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Montaña de arroz"
+  },
+  {
+   "texto": "El mundo entero tardaría unos seiscientos años de cosechas en reunirlo.",
+   "tipo": "numero",
+   "valor": "600",
+   "unidad": "años de cosecha",
+   "emojis": [
+    "🌾"
+   ],
+   "rotulo": "Ni en siglos",
+   "fondo": "campo"
+  },
+  {
+   "texto": "El rey dejó de reírse. Es la magia de doblar: empieza en nada y acaba en algo imposible.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "😱"
+   ],
+   "rotulo": "Rey arruinado",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que si alguien te ofrece duplicar tu paga cada día… di que sí sin pensarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💰",
+    "😎"
+   ],
+   "rotulo": "Dobla y gana",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

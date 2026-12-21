@@ -1,0 +1,156 @@
+{
+ "id": "169-si-desaparecieran-los-corales",
+ "titulo": "¿Qué pasaría si desaparecieran los corales? El mar perdería su ciudad 🪸",
+ "descripcion": "Los arrecifes ocupan menos del uno por ciento del fondo marino, pero allí vive una de cada cuatro especies del mar. ¿Qué pasaría si se esfumaran?",
+ "hashtags": [
+  "#quepasariasi",
+  "#oceano",
+  "#corales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "corales",
+  "arrecifes",
+  "océano",
+  "peces",
+  "animales"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿ADIÓS CORALES?",
+  "emojis": [
+   "🪸",
+   "🐠"
+  ]
+ },
+ "nota_veracidad": "Según NOAA, los arrecifes de coral cubren menos del 1 % del fondo oceánico pero albergan cerca del 25 % de las especies marinas conocidas, y unos 500 millones de personas dependen de ellos para comer, trabajar o proteger su costa. Ferrario et al. (2014) calcularon que los arrecifes reducen de media un 97 % la energía de las olas. Parte de la arena blanca de muchas playas tropicales la producen los peces loro al raspar coral (Perry et al., 2015). La desaparición total e instantánea es un experimento mental; las consecuencias concretas son simplificaciones.",
+ "fuentes": [
+  "NOAA, \"Coral reef ecosystems\" (oceanservice.noaa.gov)",
+  "Ferrario, F. et al. (2014), Nature Communications 5:3794",
+  "Perry, C. T. et al. (2015), Geology 43(6)"
+ ],
+ "claves": [
+  "corales",
+  "arrecifes",
+  "especies",
+  "olas",
+  "arena"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los corales del planeta?",
+   "tipo": "emoji",
+   "emojis": [
+    "🪸",
+    "❓"
+   ],
+   "rotulo": "¿Adiós corales?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primero, una sorpresa: el coral no es una roca ni una planta. Es un animal diminuto que vive en colonias.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪸",
+    "🔬"
+   ],
+   "rotulo": "¡Es un animal!",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Los arrecifes ocupan menos del uno por ciento del fondo del mar…",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "% del fondo",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Muy poquito sitio",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "…pero allí vive más o menos una de cada cuatro especies marinas.",
+   "tipo": "numero",
+   "valor": "25",
+   "unidad": "% de las especies",
+   "emojis": [
+    "🐠"
+   ],
+   "rotulo": "Una ciudad submarina"
+  },
+  {
+   "texto": "Al desaparecer, millones de peces se quedarían sin casa de golpe.",
+   "tipo": "sello",
+   "emojis": [
+    "🐠",
+    "🐡",
+    "🏠"
+   ],
+   "sello": "¡SIN CASA!",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Los peces payaso buscarían piso como locos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐠",
+    "🔍"
+   ],
+   "rotulo": "Se busca arrecife",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Y en la costa, las olas llegarían con toda su fuerza. Hoy los arrecifes frenan casi toda su energía.",
+   "tipo": "numero",
+   "valor": "97",
+   "unidad": "% menos fuerza",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Un rompeolas vivo",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Muchas playas tropicales se quedarían sin arena nueva. Parte de esa arena blanca la fabrican peces loro mordiendo coral… y haciendo caca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🏖️"
+   ],
+   "rotulo": "Arena de pez loro",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y unos quinientos millones de personas que comen o trabajan gracias a los arrecifes tendrían un problemón.",
+   "tipo": "numero",
+   "valor": "500.000.000",
+   "unidad": "personas",
+   "emojis": [
+    "🎣"
+   ],
+   "rotulo": "Gente que depende"
+  },
+  {
+   "texto": "Así que un animalito más pequeño que una lenteja sostiene media vida del mar. Cuídalo si vas a bucear.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪸",
+    "🤿"
+   ],
+   "rotulo": "Pequeño pero enorme",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
