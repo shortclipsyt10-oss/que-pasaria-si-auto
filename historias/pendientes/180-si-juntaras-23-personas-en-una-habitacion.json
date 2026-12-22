@@ -1,0 +1,159 @@
+{
+ "id": "180-si-juntaras-23-personas-en-una-habitacion",
+ "titulo": "¿Y si juntaras a 23 personas al azar? Mira sus cumpleaños 🎂",
+ "descripcion": "Con solo 23 personas ya es más probable que dos cumplan años el mismo día que lo contrario. Escribe tu cumpleaños en los comentarios y lo comprobamos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#cumpleaños",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "matemáticas",
+  "cumpleaños",
+  "probabilidad",
+  "paradoja",
+  "mundial"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿MISMO CUMPLEAÑOS?",
+  "emojis": [
+   "🎂",
+   "🤯"
+  ]
+ },
+ "nota_veracidad": "Es la paradoja del cumpleaños. Con 365 días igual de probables y sin contar el 29 de febrero, la probabilidad de que al menos dos personas coincidan es del 50,7 % con 23 personas, del 97 % con 50 y del 99,9 % con 70. Con 23 personas hay 23 × 22 / 2 = 253 parejas. Para que alguien coincida contigo en concreto con más de un 50 % hacen falta 253 personas más. En el Mundial de 2014, la BBC contó con las listas de la FIFA 16 de 32 selecciones (de 23 jugadores) con cumpleaños compartidos; otros recuentos con listas distintas varían algo.",
+ "fuentes": [
+  "von Mises, R. (1939), Revue de la Faculté des Sciences de l'Université d'Istanbul 4",
+  "BBC News Magazine (2014), \"The birthday paradox at the World Cup\"",
+  "Weisstein, E. W., \"Birthday Problem\", MathWorld"
+ ],
+ "claves": [
+  "cumpleaños",
+  "veintitrés",
+  "parejas",
+  "mitad",
+  "setenta"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si metieras a veintitrés desconocidos en una habitación y les preguntaras su cumpleaños?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🎂",
+    "🎈"
+   ]
+  },
+  {
+   "texto": "El año tiene trescientos sesenta y cinco días. Que dos coincidan parece casi imposible, ¿no?",
+   "tipo": "emoji",
+   "emojis": [
+    "📅",
+    "🤔"
+   ],
+   "rotulo": "¿Imposible?",
+   "fondo": "casa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pues es más probable que pase… a que no pase.",
+   "tipo": "sello",
+   "emojis": [
+    "🎂",
+    "🎂"
+   ],
+   "sello": "¡COINCIDEN!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "La probabilidad supera el cincuenta por ciento.",
+   "tipo": "numero",
+   "valor": "50,7 %",
+   "unidad": "de probabilidad",
+   "emojis": [
+    "🎲"
+   ],
+   "rotulo": "Más de la mitad"
+  },
+  {
+   "texto": "¿El truco? No buscas a alguien que coincida contigo. Vale cualquier pareja.",
+   "tipo": "emoji",
+   "emojis": [
+    "👉",
+    "👥"
+   ],
+   "rotulo": "Vale cualquiera",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y con veintitrés personas se pueden formar doscientas cincuenta y tres parejas distintas.",
+   "tipo": "numero",
+   "valor": "253",
+   "unidad": "parejas",
+   "emojis": [
+    "👥"
+   ],
+   "rotulo": "¡Cuántas parejas!"
+  },
+  {
+   "texto": "¿No te lo crees? En el Mundial de dos mil catorce, cada selección llevaba veintitrés jugadores.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚽",
+    "🏆"
+   ],
+   "rotulo": "La prueba real",
+   "fondo": "campo",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "De treinta y dos equipos, dieciséis tenían cumpleaños repetidos. Justo la mitad.",
+   "tipo": "numero",
+   "valor": "16",
+   "unidad": "de 32 equipos",
+   "emojis": [
+    "⚽"
+   ],
+   "rotulo": "¡Clavado!"
+  },
+  {
+   "texto": "Y con setenta personas, la probabilidad sube al noventa y nueve coma nueve por ciento.",
+   "tipo": "numero",
+   "valor": "99,9 %",
+   "unidad": "de probabilidad",
+   "emojis": [
+    "🎉"
+   ],
+   "rotulo": "Casi seguro"
+  },
+  {
+   "texto": "Haz la prueba aquí mismo: escribe tu cumpleaños, solo día y mes, en los comentarios. A ver cuánto tardamos en repetir.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "🎂"
+   ],
+   "rotulo": "¿Cuál es el tuyo?",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

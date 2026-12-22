@@ -1,0 +1,173 @@
+{
+ "id": "177-si-no-pudieras-olvidar-nada",
+ "titulo": "¿Qué pasaría si no pudieras olvidar nada? 🧠",
+ "descripcion": "Cada martes, cada comida, cada vergüenza. Unas pocas personas recuerdan casi todos los días de su vida, y tiene truco.",
+ "hashtags": [
+  "#quepasariasi",
+  "#memoria",
+  "#cerebro",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "memoria",
+  "cerebro",
+  "recuerdos",
+  "olvidar",
+  "cuerpo humano"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI NO OLVIDARAS?",
+  "emojis": [
+   "🧠",
+   "📅"
+  ]
+ },
+ "nota_veracidad": "La memoria autobiográfica muy superior (HSAM) se describió en 2006 y es muy rara. LePort et al. (2012) estudiaron a 11 personas y vieron que en pruebas de memoria de laboratorio no destacaban en general como en los recuerdos de su vida. Patihis et al. (2013) hallaron que 20 personas con HSAM eran tan propensas a recuerdos falsos como el grupo de control. Nadie recuerda literalmente todo: el caso del video es una exageración. Que olvidar ayuda a generalizar y decidir es una hipótesis con apoyo científico (Richards y Frankland, 2017). Las escenas cotidianas son humor.",
+ "fuentes": [
+  "Parker, E. S., Cahill, L. y McGaugh, J. L. (2006), Neurocase 12(1)",
+  "LePort, A. K. R. et al. (2012), Neurobiology of Learning and Memory 98(1)",
+  "Patihis, L. et al. (2013), PNAS 110(52)",
+  "Richards, B. A. y Frankland, P. W. (2017), Neuron 94(6)"
+ ],
+ "claves": [
+  "olvidar",
+  "memoria",
+  "recuerdos",
+  "falsos",
+  "cerebro"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si a partir de hoy no pudieras olvidar nada?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🧠",
+    "📅"
+   ]
+  },
+  {
+   "texto": "Primer día: genial. Encuentras las llaves y ganas todas las discusiones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔑",
+    "😎"
+   ],
+   "rotulo": "¡Superpoder!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Primer mes: recuerdas qué comiste cada martes. Nadie te lo ha preguntado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍝",
+    "📅"
+   ],
+   "rotulo": "Martes: pasta",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y también cada vergüenza, en alta definición.",
+   "tipo": "sello",
+   "emojis": [
+    "👋",
+    "😳"
+   ],
+   "sello": "¡OTRA VEZ!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Suena inventado, pero en dos mil seis la ciencia describió a alguien que recordaba casi cada día de su vida.",
+   "tipo": "fecha",
+   "anio": "2006",
+   "emojis": [
+    "🔬"
+   ],
+   "rotulo": "Un caso real"
+  },
+  {
+   "texto": "Le dices una fecha y te cuenta qué día de la semana era y qué hizo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📆",
+    "💬"
+   ],
+   "rotulo": "Un diario mental",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Después, un estudio reunió a veinte personas así para ponerles trampas.",
+   "tipo": "numero",
+   "valor": "20",
+   "unidad": "supermemorias",
+   "emojis": [
+    "🧠"
+   ],
+   "rotulo": "A prueba",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "¿El resultado? También caían en recuerdos falsos, igual que tú y que yo.",
+   "tipo": "sello",
+   "emojis": [
+    "🧠",
+    "🤥"
+   ],
+   "sello": "¡FALSO!",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Porque la memoria no es una cámara: cada recuerdo se reconstruye al usarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎥",
+    "🧩"
+   ],
+   "rotulo": "Un rompecabezas"
+  },
+  {
+   "texto": "Y olvidar no es un fallo. Según algunos científicos, tu cerebro tira detalles para quedarse con lo importante.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗑️",
+    "✨"
+   ],
+   "rotulo": "Limpieza útil",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que si has olvidado dónde está el móvil, tranquilo. Seguramente lo tienes en la mano.",
+   "tipo": "emoji",
+   "emojis": [
+    "📱",
+    "😅"
+   ],
+   "rotulo": "Está en tu mano",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles. Y no lo olvides.",
+   "tipo": "final"
+  }
+ ]
+}

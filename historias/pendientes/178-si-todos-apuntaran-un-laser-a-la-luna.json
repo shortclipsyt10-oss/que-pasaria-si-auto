@@ -1,0 +1,169 @@
+{
+ "id": "178-si-todos-apuntaran-un-laser-a-la-luna",
+ "titulo": "¿Qué pasaría si todos apuntáramos un láser a la Luna? 🔦",
+ "descripcion": "Ocho mil millones de punteros contra la Luna. ¿Cambiaría de color? La respuesta deja a la humanidad en ridículo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#luna",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "luna",
+  "láser",
+  "espacio",
+  "humanidad",
+  "sol"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿UN LÁSER A LA LUNA?",
+  "emojis": [
+   "🔦",
+   "🌕"
+  ]
+ },
+ "nota_veracidad": "Basado en el What If? n.º 13 de Randall Munroe. Un puntero típico emite unos 5 milivatios: 8.000 millones suman unos 40 megavatios. La Luna recibe del Sol unos 13.000 billones de vatios (1.361 W/m² sobre un disco de 1.737 km de radio), unos 300 millones de veces más. Con una divergencia típica de 1 milirradián, el punto mide unos 380 km al llegar. En realidad solo cerca de la mitad del planeta ve la Luna a la vez; la narración lo ignora a propósito. Los reflectores dejados por las misiones Apolo existen y se usan para medir la distancia, que crece unos 3,8 cm al año. Apuntar láseres a aviones o a los ojos es peligroso.",
+ "fuentes": [
+  "Munroe, R., What If? n.º 13, \"Laser Pointer\" (what-if.xkcd.com/13)",
+  "NASA, Lunar Laser Ranging",
+  "NASA GSFC, Moon Fact Sheet"
+ ],
+ "claves": [
+  "láser",
+  "Luna",
+  "Sol",
+  "trescientos",
+  "espejos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si toda la humanidad apuntara un láser a la Luna a la vez?",
+   "tipo": "emoji",
+   "emojis": [
+    "🔦",
+    "🌕"
+   ],
+   "rotulo": "¿Cambia de color?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Repartimos ocho mil millones de punteros rojos. Hagamos trampa: imagina que todos ven la Luna.",
+   "tipo": "numero",
+   "valor": "8.000.000.000",
+   "unidad": "punteros",
+   "emojis": [
+    "🔦"
+   ],
+   "rotulo": "Uno para cada uno"
+  },
+  {
+   "texto": "Tres, dos, uno… ¡luz!",
+   "tipo": "emoji",
+   "emojis": [
+    "🔦",
+    "🔴"
+   ],
+   "rotulo": "¡Todos a la vez!",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El rayo tarda poco más de un segundo en llegar. Y por el camino se va ensanchando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔴",
+    "↔️"
+   ],
+   "rotulo": "El rayo se abre",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Tu puntito acabaría midiendo casi cuatrocientos kilómetros de ancho.",
+   "tipo": "numero",
+   "valor": "380",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🔴"
+   ],
+   "rotulo": "Menudo puntito",
+   "fondo": "luna"
+  },
+  {
+   "texto": "¿Y la Luna? Exactamente igual que antes.",
+   "tipo": "sello",
+   "emojis": [
+    "🌕",
+    "😐"
+   ],
+   "sello": "¡NADA!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "La culpa es del Sol, que la ilumina con muchísima más fuerza.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🌕"
+   ],
+   "rotulo": "Rival imbatible",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Unos trescientos millones de veces más que todos nuestros punteros juntos.",
+   "tipo": "numero",
+   "valor": "300.000.000",
+   "unidad": "veces más",
+   "emojis": [
+    "☀️"
+   ],
+   "rotulo": "Humanidad: cero"
+  },
+  {
+   "texto": "Pero hay láseres que sí funcionan. Los astronautas del Apolo dejaron espejos allí arriba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪞",
+    "✨"
+   ],
+   "rotulo": "Espejos lunares",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Con ellos sabemos que la Luna se aleja casi cuatro centímetros cada año.",
+   "tipo": "numero",
+   "valor": "3,8 cm",
+   "unidad": "al año",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "Se nos escapa",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Quizá se cansó de que la apuntaran. Y tú, nunca apuntes un láser a un avión ni a los ojos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "🏃"
+   ],
+   "rotulo": "Con cuidado",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

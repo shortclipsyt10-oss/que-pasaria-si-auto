@@ -1,27 +1,24 @@
-# Aprendizajes (21/12/2026)
+# Aprendizajes (22/12/2026)
 
 ## Datos disponibles
-- Con más de 24 h: 29 videos (001-029). 030 papel (16 h) aún no cuenta; 031 abejas recién publicado (0 visitas).
-- Siguen siendo pocos datos (1.000-2.550 visitas por video). Diferencias pequeñas: pistas, no reglas.
+- Con más de 24 h: 30 videos (001-030). 031 abejas (16 h) aún no cuenta; 032 estornudar se publica hoy.
+- Pocos datos (1.000-2.550 visitas por video) y los más antiguos han tenido más tiempo para acumular: son pistas, no reglas.
+- Ojo con el desfase: se publica 1 video al día y la cola va por el 032. Lo que se escribe hoy sale dentro de unos cinco meses, así que las pruebas de los últimos días aún no tienen resultados.
 
 ## Qué funciona
-- **"Desaparecieran"** sigue arriba: 007 mosquitos 2.551, 009 humanos 2.006, 021 océanos 1.555.
-- **Tierra/física clásica**: 001 saltar 2.205, 005 dejar de girar 2.115, 002 Luna 1.876, 014 anillos 1.630.
-- **Cuerpo + "tú"** gana en likes: 003 dormir (2,1 %), 012 Marte (2,3 %), 004 agujero (1,9 %), 017 memoria de pez (1,8 %).
-- **Matemáticas cotidianas**: 030 papel 42 veces arranca con 1.012 a 16 h y 2 comentarios (el que más conversación genera de entrada). Hay que ver si aguanta.
+- **"Desaparecieran" y la Tierra a lo grande**: 007 mosquitos 2.551, 001 saltar 2.205, 005 dejar de girar 2.115, 009 humanos 2.007, 002 Luna 1.876. 021 océanos (1.555) destaca para su edad.
+- **Cuerpo y "tú" en likes**: 012 Marte 2,3 %, 003 dormir 2,1 %, 004 agujero 1,9 %, 017 memoria de pez 1,8 %.
+- Los mejores títulos son cortos y se entienden sin saber nada del tema.
 
 ## Qué funciona peor
-- Patrón general: casi todos llegan a unas 1.000 visitas en el primer día y luego se frenan. Lo que distingue a los mejores es la cola larga.
-- 029 gamba mantis (animales + "vieras como") se ha estancado: 1.034 a 16 h → 1.052 a 40 h. El buen arranque no se sostuvo.
-- 025 pelo y 026 plátanos: likes muy bajos (0,5 %). 020 Luna (0,4 %), 022 luz y 023 hibernar (0,6 %) siguen abajo.
+- Casi todos rondan las 1.000 visitas el primer día y se frenan. La diferencia está en la cola larga.
+- 030 papel 42 veces se ha frenado: 1.012 a 16 h → 1.022 a 40 h. Da comentarios (2, empatado como el que más), pero no más visitas.
+- 029 gamba mantis sigue parado (1.056). Likes bajos: 020 vivir en la Luna 0,4 %, 025 pelo y 026 plátanos 0,5 %, 022 luz y 023 hibernar 0,6 %.
 
-## Qué hago distinto hoy (169-174)
-- 4 en la línea ganadora:
-  - "Desaparecieran" con un animal sorprendente: 169 corales (un animal que sostiene un cuarto de la vida marina).
-  - Tierra/física: 170 la Tierra sin inclinación (adiós a las estaciones; rompe el mito de la distancia al Sol).
-  - Física + toda la humanidad (como 001): 171 sin el vacío de los átomos, la humanidad cabe en un terrón de azúcar.
-  - Cuerpo + "tú": 172 tu esqueleto se renueva cada diez años.
+## Qué hago distinto hoy (175-180)
+- Vuelvo a títulos cortos en los 4 de la línea ganadora:
+  - 175 hongos ("desaparecieran"), 176 todo el hielo se derrite (Tierra a lo grande), 177 no olvidar nada (cuerpo y memoria), 178 un láser a la Luna (toda la humanidad a la vez, como 001).
 - 2 pruebas:
-  - 173 avestruces que esconden la cabeza: mito + animal (probar si "desmontar un mito" retiene más que el animal-curiosidad de 029).
-  - 174 arroz doblado en un ajedrez: matemáticas cotidianas, siguiendo el buen arranque y los comentarios de 030.
-- Mañana: ver si 030 (matemáticas) mantiene el ritmo a 40 h y cómo arranca 031 abejas ("desaparecieran").
+  - 179 el año sin verano: historia real con "ya pasó una vez".
+  - 180 cumpleaños de 23 personas: matemáticas que piden participar en los comentarios, ya que 030 generó conversación.
+- Mañana: ver si 031 abejas pasa de las 1.000 visitas iniciales y cómo arranca 032.

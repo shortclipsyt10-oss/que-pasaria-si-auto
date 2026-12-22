@@ -1,0 +1,165 @@
+{
+ "id": "175-si-desaparecieran-los-hongos",
+ "titulo": "¿Qué pasaría si desaparecieran todos los hongos? 🍄",
+ "descripcion": "Sin hongos no hay pizza esponjosa. Pero lo peor pasaría bajo tierra, donde casi todas las plantas tienen un socio secreto.",
+ "hashtags": [
+  "#quepasariasi",
+  "#hongos",
+  "#naturaleza",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hongos",
+  "setas",
+  "bosque",
+  "plantas",
+  "levadura"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿ADIÓS HONGOS?",
+  "emojis": [
+   "🍄",
+   "🍕"
+  ]
+ },
+ "nota_veracidad": "Se estima que entre el 85 y el 90 % de las plantas vasculares forma micorrizas, asociaciones de sus raíces con hongos. El ejemplar de Armillaria ostoyae de Oregón ocupa unas 965 hectáreas (Ferguson et al., 2003), unos 1.350 campos de fútbol de 0,714 hectáreas. La levadura es un hongo, y la penicilina se descubrió en un moho del género Penicillium. Las bacterias y los animales también descomponen madera y hojas, pero los hongos son los principales descomponedores de la madera; el atasco de troncos es una simplificación. La desaparición total es un experimento mental.",
+ "fuentes": [
+  "van der Heijden, M. et al. (2015), New Phytologist 205:1406-1423",
+  "Ferguson, B. A. et al. (2003), Canadian Journal of Forest Research 33(4)",
+  "Fleming, A. (1929), British Journal of Experimental Pathology 10"
+ ],
+ "claves": [
+  "hongos",
+  "levadura",
+  "raíces",
+  "plantas",
+  "penicilina"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los hongos del planeta?",
+   "tipo": "emoji",
+   "emojis": [
+    "🍄",
+    "❓"
+   ],
+   "rotulo": "¿Adiós hongos?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primer drama: la cocina. La levadura es un hongo, así que tu pizza saldría plana como un cartón.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍕",
+    "😭"
+   ],
+   "rotulo": "Pizza plana",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Tampoco habría queso azul. Bueno, alguno lo celebraría.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧀",
+    "🎉"
+   ],
+   "rotulo": "Adiós, queso azul",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Luego mirarías al bosque. Los hongos son los grandes recicladores de la madera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍄",
+    "♻️"
+   ],
+   "rotulo": "Equipo de limpieza",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Sin ellos, los troncos caídos se amontonarían durante muchísimo tiempo.",
+   "tipo": "sello",
+   "emojis": [
+    "🪵",
+    "🪵",
+    "🍂"
+   ],
+   "sello": "¡ATASCO!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Pero lo más grave pasaría bajo tierra. Más del ochenta por ciento de las plantas tiene hongos socios en sus raíces.",
+   "tipo": "numero",
+   "valor": "80",
+   "unidad": "% de las plantas",
+   "emojis": [
+    "🌱"
+   ],
+   "rotulo": "Socios secretos",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Ellos les consiguen agua y minerales, y la planta les paga con azúcar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍄",
+    "🤝",
+    "🌳"
+   ],
+   "rotulo": "Trato justo",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Sin ese trato, muchos bosques y cultivos probablemente crecerían fatal.",
+   "tipo": "sello",
+   "emojis": [
+    "🌽",
+    "🥀"
+   ],
+   "sello": "¡SIN SOCIO!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y perderíamos a un gigante: en Oregón hay un solo hongo que ocupa más de mil trescientos campos de fútbol.",
+   "tipo": "numero",
+   "valor": "1.300",
+   "unidad": "campos de fútbol",
+   "emojis": [
+    "🍄"
+   ],
+   "rotulo": "Un solo hongo",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Hasta la penicilina salió de un moho. Así que la próxima vez que veas una seta, dale las gracias. Pero no te la comas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍄",
+    "🙏"
+   ],
+   "rotulo": "Gracias, seta",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

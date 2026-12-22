@@ -1,0 +1,166 @@
+{
+ "id": "176-si-se-derritiera-todo-el-hielo",
+ "titulo": "¿Qué pasaría si se derritiera todo el hielo de la Tierra? 🧊",
+ "descripcion": "El mar subiría como un edificio de más de veinte pisos. Pero el hielo que ya flota casi no cambiaría nada. ¿Por qué?",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#oceano",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hielo",
+  "tierra",
+  "antártida",
+  "nivel del mar",
+  "océanos"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿Y SI TODO SE DERRITE?",
+  "emojis": [
+   "🧊",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "El USGS calcula que el mar subiría unos 70 metros si se derritieran todos los glaciares y mantos de hielo; otras estimaciones van de algo más de 60 a 80 metros. Casi todo el hielo está en la Antártida y en Groenlandia (unos 7 metros). El hielo que ya flota desplaza casi su propio peso en agua, así que al fundirse apenas cambia el nivel (hay un pequeño efecto por la diferencia de sal). Que ocurra de golpe es un experimento mental: fundirlo todo llevaría probablemente miles de años. La equivalencia de pisos usa unos 3 metros por piso. La elevación del suelo al perder peso se llama rebote isostático y en Escandinavia alcanza cerca de 1 cm al año.",
+ "fuentes": [
+  "USGS, \"How would sea level change if all glaciers melted?\"",
+  "NASA Sea Level Change, \"Ice Melt\"",
+  "Morlighem, M. et al. (2017), Geophysical Research Letters 44"
+ ],
+ "claves": [
+  "hielo",
+  "setenta metros",
+  "Antártida",
+  "flota",
+  "suelo"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si se derritiera de golpe todo el hielo de la Tierra?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "💧"
+   ],
+   "rotulo": "¿Todo el hielo?",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Empecemos por el hielo que flota en el mar. Se derrite y… casi no pasa nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🤷"
+   ],
+   "rotulo": "Casi nada",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Haz la prueba: un cubito que flota en tu vaso no lo desborda al derretirse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "🧊"
+   ],
+   "rotulo": "Prueba en casa",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El problema es el hielo que está sobre tierra firme, sobre todo en la Antártida.",
+   "tipo": "sello",
+   "emojis": [
+    "🐧",
+    "🧊"
+   ],
+   "sello": "¡ESE SÍ!",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Si todo ese hielo acabara en el mar, el agua subiría unos setenta metros.",
+   "tipo": "numero",
+   "valor": "70",
+   "unidad": "metros",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "Sube el mar",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Es un edificio de más de veinte pisos. Tu piso doce, con vistas al mar… desde dentro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏢",
+    "🐠"
+   ],
+   "rotulo": "Vistas al mar",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Buena parte de Florida, Países Bajos y muchas ciudades costeras quedarían bajo el agua.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🌴",
+     "Florida"
+    ],
+    [
+     "🌷",
+     "Países Bajos"
+    ],
+    [
+     "🏙️",
+     "Ciudades costeras"
+    ]
+   ]
+  },
+  {
+   "texto": "Y la Antártida, sin su abrigo de hielo, enseñaría montañas y valles que nadie ha pisado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏔️",
+    "🗺️"
+   ],
+   "rotulo": "Mundo escondido",
+   "fondo": "nieve",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo más raro: sin tanto peso encima, el suelo empezaría a subir, muy despacio, como un colchón.",
+   "tipo": "sello",
+   "emojis": [
+    "🛏️",
+    "⬆️"
+   ],
+   "sello": "¡BOING!",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Tranquilo: derretirlo todo llevaría probablemente miles de años. Te da tiempo a hacer la mudanza.",
+   "tipo": "emoji",
+   "emojis": [
+    "📦",
+    "😌"
+   ],
+   "rotulo": "Sin prisa",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

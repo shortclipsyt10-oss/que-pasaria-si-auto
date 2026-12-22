@@ -1,0 +1,170 @@
+{
+ "id": "179-si-un-ano-no-tuviera-verano",
+ "titulo": "¿Qué pasaría si un año no hubiera verano? Ya pasó una vez 🌋",
+ "descripcion": "En junio de 1816 nevó donde debía hacer calor. La culpa era de un volcán al otro lado del mundo, y de aquel frío nació un monstruo famoso.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#volcan",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "historia",
+  "volcán",
+  "tambora",
+  "1816",
+  "frankenstein",
+  "verano"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿UN AÑO SIN VERANO?",
+  "emojis": [
+   "🌋",
+   "❄️"
+  ]
+ },
+ "nota_veracidad": "El Tambora (Indonesia) tuvo en abril de 1815 la mayor erupción registrada en la historia (VEI 7). El enfriamiento medio global se estima en unos 0,4-0,7 °C, aunque en Europa occidental y el noreste de Norteamérica el verano de 1816 fue mucho más frío, y nevó en junio en Nueva Inglaterra. Provocó malas cosechas y hambre, algo que el video resume como un año muy duro. Mary Shelley empezó Frankenstein en junio de 1816 junto al lago de Ginebra. La relación entre la falta de avena para los caballos y la máquina de Drais (1817), antepasada de la bicicleta, es una hipótesis discutida por los historiadores.",
+ "fuentes": [
+  "Raible, C. C. et al. (2016), WIREs Climate Change 7(4)",
+  "Stothers, R. B. (1984), Science 224",
+  "Shelley, M. (1831), introducción a Frankenstein",
+  "Oppenheimer, C. (2003), Progress in Physical Geography 27(2)"
+ ],
+ "claves": [
+  "verano",
+  "volcán",
+  "Tambora",
+  "Frankenstein",
+  "bicicleta"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un año, simplemente, no hubiera verano?",
+   "tipo": "pregunta",
+   "emojis": [
+    "☀️",
+    "❄️"
+   ]
+  },
+  {
+   "texto": "No hace falta imaginarlo. Pasó en mil ochocientos dieciséis.",
+   "tipo": "fecha",
+   "anio": "1816",
+   "emojis": [
+    "🥶"
+   ],
+   "rotulo": "El año sin verano"
+  },
+  {
+   "texto": "Un año antes, en Indonesia, el volcán Tambora había explotado como ningún otro en la historia registrada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌋",
+    "💥"
+   ],
+   "rotulo": "El Tambora",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Lanzó tanto azufre a la atmósfera que se formó un velo alrededor del planeta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌫️",
+    "☁️"
+   ],
+   "rotulo": "Una sombrilla gigante",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "La Tierra se enfrió solo medio grado de media. Parece poquísimo.",
+   "tipo": "numero",
+   "valor": "0,5 °C",
+   "unidad": "menos",
+   "emojis": [
+    "🌡️"
+   ],
+   "rotulo": "¿Solo eso?"
+  },
+  {
+   "texto": "Pero en el noreste de Estados Unidos nevó… en junio.",
+   "tipo": "sello",
+   "emojis": [
+    "❄️",
+    "😎"
+   ],
+   "sello": "¡EN JUNIO!",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Muchas cosechas fallaron y fue un año muy duro para los campesinos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌾",
+    "🌧️"
+   ],
+   "rotulo": "Campos helados",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Mientras, en Suiza, unos amigos de vacaciones no podían salir por la lluvia. Y decidieron inventar historias de miedo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🕯️"
+   ],
+   "rotulo": "Plan de lluvia",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Una de ellos, Mary Shelley, tenía dieciocho años. Así nació Frankenstein.",
+   "tipo": "sello",
+   "emojis": [
+    "📖",
+    "⚡"
+   ],
+   "sello": "¡ESTÁ VIVO!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Y quizá también la abuela de la bicicleta, porque alimentar caballos salía carísimo. Eso aún se discute.",
+   "tipo": "duda",
+   "emojis": [
+    "🐴",
+    "🚲"
+   ],
+   "sello": "¿SERÁ VERDAD?",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Así que si te llueve en vacaciones, no te quejes. Escribe un monstruo.",
+   "tipo": "emoji",
+   "emojis": [
+    "☔",
+    "✍️"
+   ],
+   "rotulo": "Lluvia creativa",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
