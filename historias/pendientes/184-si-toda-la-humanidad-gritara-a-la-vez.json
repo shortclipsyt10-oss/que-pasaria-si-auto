@@ -1,0 +1,167 @@
+{
+ "id": "184-si-toda-la-humanidad-gritara-a-la-vez",
+ "titulo": "¿Qué pasaría si todo el mundo gritara a la vez? 📢",
+ "descripcion": "Más de ocho mil millones de gargantas a la de tres. ¿Se oiría desde la Luna? ¿Y desde el pueblo de al lado?",
+ "hashtags": [
+  "#quepasariasi",
+  "#humanidad",
+  "#sonido",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "grito",
+  "gritara",
+  "Krakatoa",
+  "siete horas",
+  "Luna"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI TODOS GRITAMOS?",
+  "emojis": [
+   "📢",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Cálculo aproximado propio: un grito de unos 88 dB a un metro equivale a unas 4 milésimas de vatio de sonido; por unos 8.200 millones de personas salen unos 33 megavatios, lo que dan unos once aerogeneradores de 3 MW a plena potencia. Un grito más fuerte daría más. El sonido va a unos 340 m/s: 9.000 km (Madrid-Ciudad de México, aproximadamente) son algo más de siete horas, aunque en la realidad el grito se apagaría mucho antes. La explosión del Krakatoa en 1883 se oyó en la isla Rodrigues, a unos 4.800 km, y su onda de presión dio varias vueltas al planeta, según los barómetros.",
+ "fuentes": [
+  "Symons, G. J. (ed.) (1888), The Eruption of Krakatoa and Subsequent Phenomena, Royal Society",
+  "ONU, World Population Prospects 2024",
+  "NASA Glenn Research Center, \"Speed of Sound\""
+ ],
+ "claves": [
+  "grito",
+  "gritara",
+  "Krakatoa",
+  "siete horas",
+  "Luna"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todas las personas del mundo gritaran a la vez?",
+   "tipo": "emoji",
+   "emojis": [
+    "📢",
+    "😱"
+   ],
+   "rotulo": "¡AAAAH!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Somos más de ocho mil millones. Todos cogemos aire. Una, dos y…",
+   "tipo": "numero",
+   "valor": "8.000.000.000",
+   "unidad": "de gargantas",
+   "emojis": [
+    "📢"
+   ],
+   "rotulo": "¿Preparados?"
+  },
+  {
+   "texto": "En tu calle, un escándalo. Los perros ladran y los bebés, encantados, se unen.",
+   "tipo": "sello",
+   "emojis": [
+    "🐶",
+    "👶"
+   ],
+   "sello": "¡AAAAH!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Pero en mitad del océano… silencio. Allí casi no vive nadie que grite.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐋",
+    "🤫"
+   ],
+   "rotulo": "Ni pío",
+   "fondo": "mar"
+  },
+  {
+   "texto": "¿Y toda esa energía junta? Aquí viene la decepción.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "🤔"
+   ],
+   "rotulo": "Hagamos cuentas",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Según un cálculo aproximado, daría lo mismo que una decena de molinos de viento modernos.",
+   "tipo": "sello",
+   "emojis": [
+    "🍃",
+    "💡"
+   ],
+   "sello": "¿SOLO ESO?",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Además, el sonido es lento. De Madrid a México tardaría más de siete horas en llegar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐌",
+    "📢"
+   ],
+   "rotulo": "Siete horas",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y no llegaría: un grito se apaga mucho antes.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🤷"
+   ],
+   "rotulo": "Se apaga",
+   "fondo": "campo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Para ruido, el volcán Krakatoa: en mil ochocientos ochenta y tres se oyó a unos cuatro mil ochocientos kilómetros.",
+   "tipo": "numero",
+   "valor": "4.800",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🌋"
+   ],
+   "rotulo": "Krakatoa, 1883"
+  },
+  {
+   "texto": "¿Y en la Luna? Nada de nada: sin aire, no hay sonido.",
+   "tipo": "sello",
+   "emojis": [
+    "🤫",
+    "🌕"
+   ],
+   "sello": "¡SILENCIO!",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Resultado: el planeta, igual. Y ocho mil millones de personas, afónicas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍯",
+    "🍵"
+   ],
+   "rotulo": "Todos afónicos",
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

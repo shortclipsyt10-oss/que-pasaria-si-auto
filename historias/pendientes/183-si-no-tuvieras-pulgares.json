@@ -1,0 +1,176 @@
+{
+ "id": "183-si-no-tuvieras-pulgares",
+ "titulo": "¿Qué pasaría si no tuvieras pulgares? 👍",
+ "descripcion": "Abrocharte un botón, abrir un tarro, escribir un mensaje… El dedo más corto hace casi la mitad del trabajo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#manos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "pulgares",
+  "cuarenta por ciento",
+  "dos millones",
+  "koala",
+  "botón"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SIN PULGARES?",
+  "emojis": [
+   "👍",
+   "😱"
+  ]
+ },
+ "nota_veracidad": "En cirugía de la mano se suele citar que el pulgar aporta alrededor del 40 % de la función de la mano: es una estimación clínica, no una medida exacta. La reconstrucción del pulgar con un dedo del pie es una técnica real y consolidada. Un estudio biomecánico de 2021 calculó que un pulgar hábil como el nuestro apareció hace unos dos millones de años. Los koalas tienen dos dedos oponibles en cada mano; el «sexto dedo» del panda es en realidad un hueso de la muñeca agrandado. Las escenas cotidianas son humorísticas.",
+ "fuentes": [
+  "Karakostis, F. A. et al. (2021), Current Biology 31",
+  "Revisión sobre reconstrucción del pulgar, PMC9762995 (PubMed Central)",
+  "Salesa, M. J. et al. (2006), PNAS 103"
+ ],
+ "claves": [
+  "pulgares",
+  "cuarenta por ciento",
+  "dos millones",
+  "koala",
+  "botón"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana te despertaras sin pulgares?",
+   "tipo": "pregunta",
+   "emojis": [
+    "👍",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Suena el despertador. Coges el móvil y se te escurre como un pez.",
+   "tipo": "emoji",
+   "emojis": [
+    "📱",
+    "🐟"
+   ],
+   "rotulo": "¡Se escapa!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Intentas abrocharte la camisa. Veinte minutos después, vas en pijama al trabajo.",
+   "tipo": "emoji",
+   "emojis": [
+    "👔",
+    "😩"
+   ],
+   "rotulo": "Botón uno, tú cero",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "¿El tarro de mermelada? Ni lo intentes.",
+   "tipo": "sello",
+   "emojis": [
+    "🍓",
+    "🫙"
+   ],
+   "sello": "¡IMPOSIBLE!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Y es que, según los cirujanos, el pulgar hace alrededor del cuarenta por ciento del trabajo de la mano.",
+   "tipo": "numero",
+   "valor": "40 %",
+   "unidad": "de la mano",
+   "emojis": [
+    "👍"
+   ],
+   "rotulo": "El dedo jefe"
+  },
+  {
+   "texto": "El truco es que puede tocar a todos los demás dedos. Pruébalo ahora mismo.",
+   "tipo": "emoji",
+   "emojis": [
+    "👌",
+    "🖐️"
+   ],
+   "rotulo": "¡Pruébalo!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Un estudio calcula que nuestros antepasados ya tenían un pulgar así de hábil hace dos millones de años.",
+   "tipo": "numero",
+   "valor": "2.000.000",
+   "unidad": "de años",
+   "emojis": [
+    "🪨"
+   ],
+   "rotulo": "Pulgar con historia"
+  },
+  {
+   "texto": "Con él fabricaron mejores herramientas de piedra. Tú lo usas para mandar gatitos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪨",
+    "😹"
+   ],
+   "rotulo": "Evolución",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Es tan importante que los médicos pueden reconstruir un pulgar con un dedo del pie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦶",
+    "👍"
+   ],
+   "rotulo": "¡De verdad!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Y el koala? Presume: tiene como dos pulgares en cada mano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐨",
+    "👍"
+   ],
+   "rotulo": "Doble pulgar",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Así que si te ha gustado, usa tu pulgar mientras lo tengas.",
+   "tipo": "emoji",
+   "emojis": [
+    "👍",
+    "😉"
+   ],
+   "rotulo": "¡Dale uso!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

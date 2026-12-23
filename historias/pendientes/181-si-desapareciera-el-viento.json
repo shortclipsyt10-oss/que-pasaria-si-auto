@@ -1,0 +1,172 @@
+{
+ "id": "181-si-desapareciera-el-viento",
+ "titulo": "¿Qué pasaría si desapareciera el viento? 🍃",
+ "descripcion": "Ni una brisa en todo el planeta. Lo echarían de menos los surfistas, el maíz y hasta la selva del Amazonas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#viento",
+  "#tierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "viento",
+  "polvo",
+  "Amazonas",
+  "olas",
+  "Sol"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI NO HUBIERA VIENTO?",
+  "emojis": [
+   "🍃",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "El récord de 408 km/h es una racha medida en la isla de Barrow (Australia) en 1996 y validada por la OMM. La eólica produjo el 8,1 % de la electricidad mundial en 2024 (Ember). La NASA calcula que unos 27,7 millones de toneladas de polvo africano caen cada año en la cuenca del Amazonas, con unas 22.000 toneladas de fósforo. Que el viento desaparezca es un experimento mental: mientras el Sol caliente la Tierra de forma desigual, el aire vuelve a moverse. Las consecuencias están simplificadas.",
+ "fuentes": [
+  "OMM, World Weather & Climate Extremes Archive: Maximum Surface Wind Gust",
+  "Yu, H. et al. (2015), Geophysical Research Letters 42",
+  "NASA, \"NASA Satellite Reveals How Much Saharan Dust Feeds Amazon's Plants\"",
+  "Ember (2025), Global Electricity Review"
+ ],
+ "claves": [
+  "viento",
+  "polvo",
+  "Amazonas",
+  "olas",
+  "Sol"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desapareciera el viento en todo el planeta?",
+   "tipo": "emoji",
+   "emojis": [
+    "🍃",
+    "🌬️"
+   ],
+   "rotulo": "¿Sin viento?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primer segundo: todas las cometas del mundo se caen a la vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪁",
+    "😮"
+   ],
+   "rotulo": "¡Plof!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y se acabaron los récords, como esta racha medida en Australia: cuatrocientos ocho kilómetros por hora.",
+   "tipo": "numero",
+   "valor": "408",
+   "unidad": "km/h",
+   "emojis": [
+    "🌀"
+   ],
+   "rotulo": "Isla de Barrow, 1996"
+  },
+  {
+   "texto": "Los molinos se paran. Adiós a un ocho por ciento de la electricidad mundial.",
+   "tipo": "emoji",
+   "emojis": [
+    "💡",
+    "🔌"
+   ],
+   "rotulo": "Molinos parados",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "En la playa, el mar se va quedando casi plano: la mayoría de las olas las hace el viento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏄",
+    "🌊"
+   ],
+   "rotulo": "Surf cancelado",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "El maíz también protesta, porque su polen viaja por el aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌽",
+    "😟"
+   ],
+   "rotulo": "Sin polen",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Pero lo más raro pasaría en la selva del Amazonas.",
+   "tipo": "sello",
+   "emojis": [
+    "🌳",
+    "🦜"
+   ],
+   "sello": "¿LA SELVA?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Cada año, el viento le lleva desde África unos veintisiete millones de toneladas de polvo.",
+   "tipo": "numero",
+   "valor": "27.000.000",
+   "unidad": "toneladas de polvo",
+   "emojis": [
+    "🏜️"
+   ],
+   "rotulo": "Correo aéreo"
+  },
+  {
+   "texto": "Ese polvo del desierto trae fósforo, un abono natural para las plantas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "🌱"
+   ],
+   "rotulo": "Abono del desierto",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "La buena noticia: el Sol calienta unas zonas más que otras, y eso vuelve a mover el aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🍃"
+   ],
+   "rotulo": "¡Vuelve la brisa!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Así que el viento volvería solo. Y tu paraguas, a darse la vuelta.",
+   "tipo": "emoji",
+   "emojis": [
+    "☔",
+    "😂"
+   ],
+   "rotulo": "Todo normal",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

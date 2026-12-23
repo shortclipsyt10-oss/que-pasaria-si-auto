@@ -1,0 +1,167 @@
+{
+ "id": "186-si-escribieras-a-los-extraterrestres",
+ "titulo": "¿Y si mandaras un mensaje a los extraterrestres? Ya lo hicimos 👽",
+ "descripcion": "En 1974 la humanidad envió una postal a las estrellas desde una antena gigante. La respuesta tardará un poquito.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#extraterrestres",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "mensaje",
+  "extraterrestres",
+  "veinticinco mil",
+  "cincuenta mil",
+  "estrellas"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿HOLA, HAY ALGUIEN?",
+  "emojis": [
+   "👽",
+   "📡"
+  ]
+ },
+ "nota_veracidad": "El mensaje de Arecibo se envió el 16 de noviembre de 1974 desde Puerto Rico hacia el cúmulo M13, a unos 25.000 años luz. Duró menos de tres minutos y tenía 1.679 bits, que forman un dibujo con números, átomos, ADN, una figura humana, el sistema solar y el telescopio. Fue sobre todo una demostración técnica: cuando llegue, el cúmulo se habrá movido algo, y no se sabe si hay alguien allí. La posible respuesta es pura especulación. Hace 50.000 años todavía vivían neandertales en Europa.",
+ "fuentes": [
+  "The staff at the National Astronomy and Ionosphere Center (1975), \"The Arecibo message of November, 1974\", Icarus 26",
+  "National Geographic (2014), \"40 Years Ago, Earth Beamed Its First Postcard to the Stars\"",
+  "Higham, T. et al. (2014), Nature 512"
+ ],
+ "claves": [
+  "mensaje",
+  "extraterrestres",
+  "veinticinco mil",
+  "cincuenta mil",
+  "estrellas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si le mandaras un mensaje a los extraterrestres?",
+   "tipo": "pregunta",
+   "emojis": [
+    "👽",
+    "💬"
+   ]
+  },
+  {
+   "texto": "Pues que llegas tarde: la humanidad ya lo hizo.",
+   "tipo": "sello",
+   "emojis": [
+    "📡",
+    "👽"
+   ],
+   "sello": "¡ENVIADO!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Fue en mil novecientos setenta y cuatro, con una antena gigante en Puerto Rico.",
+   "tipo": "fecha",
+   "anio": "1974",
+   "emojis": [
+    "📡"
+   ],
+   "rotulo": "Antena de Arecibo"
+  },
+  {
+   "texto": "El mensaje duró menos de tres minutos. Más corto que un audio de tu tía.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎙️",
+    "⏱️"
+   ],
+   "rotulo": "Audio cortito",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Era un dibujo hecho con ceros y unos. Llevaba esto:",
+   "tipo": "lista",
+   "items": [
+    [
+     "🔢",
+     "Los números"
+    ],
+    [
+     "🧬",
+     "Nuestro ADN"
+    ],
+    [
+     "🧍",
+     "Una persona"
+    ]
+   ]
+  },
+  {
+   "texto": "Lo mandaron hacia un grupo de cientos de miles de estrellas.",
+   "tipo": "emoji",
+   "emojis": [
+    "✨",
+    "🚀"
+   ],
+   "rotulo": "¡Allá va!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "El problema es que está a unos veinticinco mil años luz.",
+   "tipo": "numero",
+   "valor": "25.000",
+   "unidad": "años luz",
+   "emojis": [
+    "✨"
+   ],
+   "rotulo": "Un pelín lejos"
+  },
+  {
+   "texto": "O sea, que tardará veinticinco mil años en llegar. Lleva poco más de cincuenta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐌",
+    "📨"
+   ],
+   "rotulo": "Va de camino",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Y si alguien contesta al momento, otros veinticinco mil de vuelta. Total: cincuenta mil años.",
+   "tipo": "numero",
+   "valor": "50.000",
+   "unidad": "años de espera",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Visto. Sin respuesta"
+  },
+  {
+   "texto": "Hace cincuenta mil años, en Europa todavía vivían los neandertales.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦣",
+    "🔥"
+   ],
+   "rotulo": "Hace 50.000 años",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "No sabemos si hay alguien ahí. ¿Qué les escribirías tú? Te leo en comentarios.",
+   "tipo": "emoji",
+   "emojis": [
+    "👽",
+    "💬"
+   ],
+   "rotulo": "¿Qué les dirías?",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

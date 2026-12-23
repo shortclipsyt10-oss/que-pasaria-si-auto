@@ -1,0 +1,175 @@
+{
+ "id": "182-si-se-juntaran-todos-los-continentes",
+ "titulo": "¿Qué pasaría si se juntaran todos los continentes? 🗺️",
+ "descripcion": "Podrías ir andando de Madrid a Buenos Aires sin mojarte. Ya pasó una vez y, según los geólogos, probablemente volverá a pasar.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#pangea",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "continentes",
+  "Pangea",
+  "uñas",
+  "desierto",
+  "océano"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿UN SOLO CONTINENTE?",
+  "emojis": [
+   "🗺️",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Pangea existió hace entre unos 300 y 200 millones de años. Las placas se mueven unos pocos centímetros al año, a un ritmo parecido al de las uñas. Que se forme otro supercontinente en unos 250 millones de años es una proyección con varios modelos posibles (Pangea Última, Amasia, Aurica…). El calor de más de 40 °C en buena parte de él sale de una simulación (Farnsworth et al., 2023), no es una certeza. Lo de que ocurra de golpe y el paseo a Buenos Aires son un juego.",
+ "fuentes": [
+  "Farnsworth, A. et al. (2023), Nature Geoscience 16, 901-908",
+  "USGS, \"This Dynamic Earth: the story of plate tectonics\"",
+  "Scotese, C. R., PALEOMAP Project"
+ ],
+ "claves": [
+  "continentes",
+  "Pangea",
+  "uñas",
+  "desierto",
+  "océano"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todos los continentes se juntaran en uno solo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🧩"
+   ],
+   "rotulo": "¿Uno solo?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Para empezar, podrías ir andando de Madrid a Buenos Aires sin mojarte los pies.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎒",
+    "👟"
+   ],
+   "rotulo": "¡Buen paseo!",
+   "fondo": "campo",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Y no es tan loco, porque ya pasó una vez.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "🧩"
+   ],
+   "sello": "¡YA PASÓ!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Se llamaba Pangea, y por ella pasearon los primeros dinosaurios.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦕",
+    "🦖"
+   ],
+   "rotulo": "Pangea",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Luego se rompió, hace unos doscientos millones de años.",
+   "tipo": "numero",
+   "valor": "200.000.000",
+   "unidad": "años",
+   "emojis": [
+    "💔"
+   ],
+   "rotulo": "Se rompe Pangea"
+  },
+  {
+   "texto": "Los trozos siguen moviéndose hoy, más o menos tan rápido como crecen tus uñas.",
+   "tipo": "emoji",
+   "emojis": [
+    "💅",
+    "🐌"
+   ],
+   "rotulo": "A ritmo de uña",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Según los geólogos, probablemente volverán a juntarse dentro de unos doscientos cincuenta millones de años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧩",
+    "⏳"
+   ],
+   "rotulo": "Segunda parte",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Vacaciones en el centro? Mala idea: el mar quedaría lejísimos y casi no llegaría la lluvia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "🌵"
+   ],
+   "rotulo": "Lejos del mar",
+   "fondo": "desierto",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Una simulación calcula más de cuarenta grados en buena parte del nuevo continente.",
+   "tipo": "sello",
+   "emojis": [
+    "🥵",
+    "🌡️"
+   ],
+   "sello": "¡QUÉ CALOR!",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Y alrededor, un solo océano gigantesco. Imagina qué olas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🐳"
+   ],
+   "rotulo": "Un solo océano",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Eso sí, con un solo continente, aprobar geografía sería facilísimo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "😎"
+   ],
+   "rotulo": "¡Un diez!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

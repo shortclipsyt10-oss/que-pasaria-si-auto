@@ -1,0 +1,176 @@
+{
+ "id": "185-si-barajaras-unas-cartas",
+ "titulo": "¿Y si barajaras unas cartas? Harías algo único en la historia 🃏",
+ "descripcion": "Mezcla bien una baraja y tendrás un orden que casi seguro nadie ha visto jamás. Los números son una locura.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#cartas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "baraja",
+  "barajaras",
+  "sesenta y siete",
+  "siete veces",
+  "orden"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿ORDEN ÚNICO?",
+  "emojis": [
+   "🃏",
+   "🤯"
+  ]
+ },
+ "nota_veracidad": "Una baraja francesa de 52 cartas se puede ordenar de 52! formas, unas 8,07 × 10^67 (un 8 seguido de 67 cifras). Si 8.000 millones de personas barajaran una vez por segundo desde el Big Bang (unos 13.800 millones de años, 4,35 × 10^17 segundos) saldrían unas 3,5 × 10^27 mezclas, una fracción ínfima. Por eso es prácticamente seguro, aunque no demostrable, que un orden bien mezclado sea nuevo. Bayer y Diaconis mostraron que hacen falta unas siete mezclas americanas para que la baraja quede razonablemente mezclada; con pocas mezclas los órdenes sí se repiten. Una baraja nueva siempre empieza en el mismo orden.",
+ "fuentes": [
+  "Bayer, D. y Diaconis, P. (1992), Annals of Applied Probability 2",
+  "Harvey Mudd College Math Fun Facts, \"Seven Shuffles\"",
+  "NASA WMAP, \"Age of the Universe\""
+ ],
+ "claves": [
+  "baraja",
+  "barajaras",
+  "sesenta y siete",
+  "siete veces",
+  "orden"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si cogieras una baraja y la mezclaras muy bien?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🃏",
+    "🔀"
+   ]
+  },
+  {
+   "texto": "Que casi seguro tendrías en la mano algo que nadie ha visto jamás.",
+   "tipo": "sello",
+   "emojis": [
+    "🃏",
+    "👀"
+   ],
+   "sello": "¡ÚNICO!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Suena a truco de magia, pero son matemáticas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎩",
+    "🐇"
+   ],
+   "rotulo": "Sin trampa",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La baraja de póquer tiene cincuenta y dos cartas. ¿De cuántas formas puedes ordenarlas?",
+   "tipo": "numero",
+   "valor": "52",
+   "unidad": "cartas",
+   "emojis": [
+    "🃏"
+   ],
+   "rotulo": "Parecen pocas"
+  },
+  {
+   "texto": "De un ocho seguido de sesenta y siete cifras. No cabe ni en tu imaginación.",
+   "tipo": "numero",
+   "valor": "67",
+   "unidad": "cifras detrás del 8",
+   "emojis": [
+    "🤯"
+   ],
+   "rotulo": "¡Qué número!"
+  },
+  {
+   "texto": "Vamos a intentar verlas todas. Ocho mil millones de personas, barajando una vez por segundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🃏",
+    "🌍"
+   ],
+   "rotulo": "¡Todos a barajar!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y empezando en el Big Bang, hace casi catorce mil millones de años.",
+   "tipo": "emoji",
+   "emojis": [
+    "💥",
+    "⏳"
+   ],
+   "rotulo": "Sin descanso",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Cuántas habríamos visto ya? Prácticamente ninguna, comparado con el total.",
+   "tipo": "sello",
+   "emojis": [
+    "🃏",
+    "😵"
+   ],
+   "sello": "¡CASI CERO!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Ojo, hay que mezclar bien: dos matemáticos calcularon que hacen falta unas siete veces.",
+   "tipo": "emoji",
+   "emojis": [
+    "7️⃣",
+    "🔀"
+   ],
+   "rotulo": "Siete mezclas",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Con menos, a la baraja aún se le nota el orden de antes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🃏",
+    "🕵️"
+   ],
+   "rotulo": "Se nota",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Prueba esta noche y escribe tus tres primeras cartas. ¿Alguien coincide?",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "🃏"
+   ],
+   "rotulo": "¿Cuáles te salen?",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
