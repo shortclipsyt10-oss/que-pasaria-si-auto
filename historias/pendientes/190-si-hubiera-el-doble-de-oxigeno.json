@@ -1,0 +1,170 @@
+{
+ "id": "190-si-hubiera-el-doble-de-oxigeno",
+ "titulo": "¿Qué pasaría si hubiera el doble de oxígeno en el aire? 🔥",
+ "descripcion": "Correrías más, pero encender una vela daría miedo. Y en el pasado, con más oxígeno, había libélulas enormes.",
+ "hashtags": [
+  "#quepasariasi",
+  "#oxigeno",
+  "#tierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "oxígeno",
+  "veintiuno",
+  "incendio",
+  "libélulas",
+  "setenta centímetros"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿DOBLE OXÍGENO?",
+  "emojis": [
+   "💨",
+   "🔥"
+  ]
+ },
+ "nota_veracidad": "El aire tiene un 21 % de oxígeno; el doble sería un 42 %, sustituyendo parte del nitrógeno. Respirar aire enriquecido mejora el rendimiento en pruebas de resistencia, pero demasiado oxígeno durante mucho tiempo irrita los pulmones; el efecto de vivir siempre al 42 % es especulativo. Los experimentos indican que por encima de un 35 % los incendios se propagan con mucha facilidad incluso en vegetación húmeda. En el Carbonífero, hace unos 300 millones de años, los modelos dan un 30-35 %, y las libélulas gigantes (Meganeura) llegaban a unos 70 cm de envergadura; que fuera por el oxígeno se debate. En un estudio de la Universidad Estatal de Arizona (2010), las libélulas criadas con un 31 % crecieron hasta un 15 % más.",
+ "fuentes": [
+  "Watson, A., Lovelock, J. E. y Margulis, L. (1978), \"Methanogenesis, fires and the regulation of atmospheric oxygen\", BioSystems 10",
+  "Harrison, J. F. et al. (2010), \"Atmospheric oxygen level and the evolution of insect body size\", Proc. R. Soc. B 277",
+  "VandenBrooks, J. et al. (2010), Geological Society of America; ASU News"
+ ],
+ "claves": [
+  "oxígeno",
+  "veintiuno",
+  "incendio",
+  "libélulas",
+  "setenta centímetros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana el aire tuviera el doble de oxígeno?",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "😮"
+   ],
+   "rotulo": "¡Respira hondo!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Ahora mismo, el aire solo tiene un veintiuno por ciento. Lo subimos a cuarenta y dos.",
+   "tipo": "numero",
+   "valor": "42",
+   "unidad": "% de oxígeno",
+   "emojis": [
+    "💨"
+   ],
+   "rotulo": "El doble"
+  },
+  {
+   "texto": "Al principio, una fiesta. Subes las escaleras sin jadear y te sientes atleta olímpico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏅",
+    "💪"
+   ],
+   "rotulo": "¡Qué energía!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Llega tu cumpleaños. Encienden la vela y…",
+   "tipo": "emoji",
+   "emojis": [
+    "🎂",
+    "🎉"
+   ],
+   "rotulo": "Cumpleaños feliz",
+   "fondo": "casa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "El fuego adora el oxígeno. Todo ardería más rápido y con más fuerza.",
+   "tipo": "sello",
+   "emojis": [
+    "🔥",
+    "🎂"
+   ],
+   "sello": "¡FUUUM!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Hasta un bosque húmedo podría arder. Un simple rayo, y tendrías un incendio enorme.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚡",
+    "🔥"
+   ],
+   "rotulo": "Bosque en peligro",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Tus pulmones tampoco estarían contentos: demasiado oxígeno, durante mucho tiempo, los irrita.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫁",
+    "😖"
+   ],
+   "rotulo": "Demasiado bueno",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Y los bichos? Hace trescientos millones de años había más oxígeno que hoy.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌿",
+    "🦟"
+   ],
+   "rotulo": "Otra época",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Y volaban parientes de las libélulas con alas de setenta centímetros de punta a punta.",
+   "tipo": "numero",
+   "valor": "70",
+   "unidad": "centímetros",
+   "emojis": [
+    "🪰"
+   ],
+   "rotulo": "Como una paloma"
+  },
+  {
+   "texto": "¿Fue por el oxígeno? Se discute. Pero en un laboratorio, con más oxígeno, crecieron un poco más.",
+   "tipo": "duda",
+   "emojis": [
+    "🔬",
+    "📏"
+   ],
+   "sello": "¿CULPA DEL AIRE?"
+  },
+  {
+   "texto": "Así que mejor lo dejamos como está. Y sopla la vela.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕯️",
+    "😌"
+   ],
+   "rotulo": "Así, perfecto",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

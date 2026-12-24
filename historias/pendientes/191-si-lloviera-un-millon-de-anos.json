@@ -1,0 +1,165 @@
+{
+ "id": "191-si-lloviera-un-millon-de-anos",
+ "titulo": "¿Y si lloviera durante un millón de años? Ya pasó 🌧️",
+ "descripcion": "Hace más de doscientos treinta millones de años, la Tierra tuvo una época lluviosa larguísima. Y a alguien le vino genial.",
+ "hashtags": [
+  "#quepasariasi",
+  "#dinosaurios",
+  "#lluvia",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "un millón de años",
+  "lluvia",
+  "volcanes",
+  "dinosaurios",
+  "doce metros"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿UN MILLÓN DE AÑOS?",
+  "emojis": [
+   "🌧️",
+   "🦕"
+  ]
+ },
+ "nota_veracidad": "Es el Episodio Pluvial Carniense, hace unos 234-232 millones de años. No llovió cada minuto: fue un clima mucho más húmedo, en varios pulsos, que duró en total un millón de años o algo más. Se relaciona con las grandes erupciones de Wrangellia (hoy en el oeste de Canadá y Alaska), aunque el vínculo no está cerrado. Después de esta crisis, en la que desapareció alrededor de un tercio de los géneros marinos, los dinosaurios, que ya existían pero eran escasos, se diversificaron; no está demostrado que fuera por la lluvia. El récord actual de lluvia media, en Mawsynram (India), ronda los 11.900 mm al año.",
+ "fuentes": [
+  "Dal Corso, J. et al. (2020), \"Extinction and dawn of the modern world in the Carnian (Late Triassic)\", Science Advances 6",
+  "Simms, M. J. y Ruffell, A. H. (1989), Geology 17",
+  "Bernardi, M. et al. (2018), Nature Communications 9",
+  "Universidad de Bristol (2020), \"Discovery of a new mass extinction\""
+ ],
+ "claves": [
+  "un millón de años",
+  "lluvia",
+  "volcanes",
+  "dinosaurios",
+  "doce metros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si se pusiera a llover… durante un millón de años?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌧️",
+    "☔"
+   ]
+  },
+  {
+   "texto": "Mala noticia para tu ropa tendida: esto ya ocurrió.",
+   "tipo": "sello",
+   "emojis": [
+    "👕",
+    "🌧️"
+   ],
+   "sello": "¡YA PASÓ!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Viajemos hace unos doscientos treinta y tres millones de años.",
+   "tipo": "numero",
+   "valor": "233.000.000",
+   "unidad": "de años atrás",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Muy atrás"
+  },
+  {
+   "texto": "Todos los continentes estaban pegados, y mucho interior era seco y polvoriento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "🦎"
+   ],
+   "rotulo": "Todo seco",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Entonces, unos volcanes gigantescos llenaron el aire de gases. Probablemente ellos empezaron el lío.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌋",
+    "💨"
+   ],
+   "rotulo": "Los sospechosos",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "El planeta se calentó, y con más calor, más evaporación. Empezó la lluvia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌡️",
+    "🌧️"
+   ],
+   "rotulo": "¡A llover!",
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "No era un chaparrón sin pausa, sino épocas muy lluviosas, una detrás de otra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🌦️"
+   ],
+   "rotulo": "Lluvia por tandas",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Para comparar: el pueblo más lluvioso de hoy recibe casi doce metros de agua al año.",
+   "tipo": "numero",
+   "valor": "12",
+   "unidad": "metros al año",
+   "emojis": [
+    "☔"
+   ],
+   "rotulo": "Mawsynram, India"
+  },
+  {
+   "texto": "Muchas especies lo pasaron mal. Pero unos animales, hasta entonces escasos, empezaron a multiplicarse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥚",
+    "👀"
+   ],
+   "rotulo": "¿Quiénes serán?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "¡Los dinosaurios! Si fue gracias a la lluvia, todavía se investiga.",
+   "tipo": "sello",
+   "emojis": [
+    "🦕",
+    "🦖"
+   ],
+   "sello": "¡HOLA!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Así que cuando se te moje el pelo, piensa en ellos. Y coge un paraguas.",
+   "tipo": "emoji",
+   "emojis": [
+    "☔",
+    "🦕"
+   ],
+   "rotulo": "Por si acaso",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

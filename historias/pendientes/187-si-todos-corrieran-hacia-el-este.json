@@ -1,0 +1,177 @@
+{
+ "id": "187-si-todos-corrieran-hacia-el-este",
+ "titulo": "¿Qué pasaría si todo el mundo corriera hacia el mismo lado? 🏃",
+ "descripcion": "Ocho mil millones de personas corriendo hacia el este. ¿Podríamos frenar la Tierra con las zapatillas?",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#fisica",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "este",
+  "frenaría",
+  "embalse",
+  "mil seiscientos setenta",
+  "día"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿FRENAMOS LA TIERRA?",
+  "emojis": [
+   "🏃",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Cálculo aproximado propio por conservación del momento angular: unos 8.200 millones de personas de 62 kg corriendo hacia el este a 3 m/s (casi 11 km/h) suman unos 8 × 10^18 kg·m²/s, frente a los 5,9 × 10^33 de la Tierra. El día se alargaría alrededor de una décima de nanosegundo mientras corremos, y volvería a su valor al parar. NASA calculó que llenar el embalse de las Tres Gargantas alargaría el día unos 0,06 microsegundos, varios cientos de veces más. La velocidad de 1.670 km/h es la del suelo en el ecuador. Se supone que todos pueden correr y se ignoran los océanos.",
+ "fuentes": [
+  "NASA JPL (2005), \"NASA Details Earthquake Effects on the Earth\" (Chao y Gross)",
+  "Walpole, S. C. et al. (2012), \"The weight of nations\", BMC Public Health 12",
+  "NASA, Earth Fact Sheet",
+  "ONU, World Population Prospects 2024"
+ ],
+ "claves": [
+  "este",
+  "frenaría",
+  "embalse",
+  "mil seiscientos setenta",
+  "día"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todo el mundo corriera hacia el mismo lado a la vez?",
+   "tipo": "emoji",
+   "emojis": [
+    "🏃",
+    "👟"
+   ],
+   "rotulo": "¡A correr!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Ocho mil millones de personas se atan las zapatillas y miran al este.",
+   "tipo": "emoji",
+   "emojis": [
+    "👟",
+    "🧭"
+   ],
+   "rotulo": "Todos al este",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La Tierra también gira hacia el este. En el ecuador, el suelo va a mil seiscientos setenta kilómetros por hora.",
+   "tipo": "numero",
+   "valor": "1.670",
+   "unidad": "km/h",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Y no lo notas"
+  },
+  {
+   "texto": "Tres, dos, uno… ¡ya! Cada zancada empuja el suelo hacia atrás.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "👟"
+   ],
+   "rotulo": "¡Zas!",
+   "fondo": "campo",
+   "personajes": [
+    "atleta",
+    "chica"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Y si empujas el suelo hacia atrás… ¡el planeta se frenaría!",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "🛑"
+   ],
+   "sello": "¡FRENAMOS!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Los días serían más largos. ¿Más horas de sueño para todos?",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "😴"
+   ],
+   "rotulo": "¿Más siesta?",
+   "fondo": "casa",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "No tan rápido. Según nuestras cuentas, ganarías una décima de milmillonésima de segundo.",
+   "tipo": "sello",
+   "emojis": [
+    "⏱️",
+    "🔬"
+   ],
+   "sello": "¡CASI NADA!",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Un parpadeo dura más de mil millones de veces eso.",
+   "tipo": "emoji",
+   "emojis": [
+    "👁️",
+    "⏱️"
+   ],
+   "rotulo": "Ni un parpadeo",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Un solo embalse gigante de China, al llenarse, afecta cientos de veces más, según la NASA.",
+   "tipo": "emoji",
+   "emojis": [
+    "💧",
+    "🏗️"
+   ],
+   "rotulo": "Gana el embalse",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Y al parar, devolveríamos lo robado: la Tierra recuperaría su ritmo exacto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🔄"
+   ],
+   "rotulo": "Todo como antes",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Resultado: el día, igual. Y ocho mil millones de personas con agujetas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥵",
+    "🦵"
+   ],
+   "rotulo": "¡Ay, mis piernas!",
+   "fondo": "playa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

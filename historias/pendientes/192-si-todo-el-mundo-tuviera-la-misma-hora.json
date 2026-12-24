@@ -1,0 +1,170 @@
+{
+ "id": "192-si-todo-el-mundo-tuviera-la-misma-hora",
+ "titulo": "¿Qué pasaría si todo el mundo tuviera la misma hora? 🕛",
+ "descripcion": "Un solo reloj para todo el planeta. Adiós a los líos con las videollamadas… y hola a desayunar a las diez de la noche.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tiempo",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hora",
+  "reloj",
+  "trenes",
+  "China",
+  "tres de la tarde"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿UN SOLO RELOJ?",
+  "emojis": [
+   "🕛",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Se toma como hora única la UTC. A las 12:00 UTC son las 6:00 en Ciudad de México y las 21:00 en Tokio. Quien hoy desayuna a las 7:00 en Tokio lo haría a las 22:00 UTC del día anterior. La fecha cambiaría a la vez en todas partes: en Sídney, a las 10:00 u 11:00 de la mañana actuales. Antes del ferrocarril cada ciudad usaba su hora solar; los ferrocarriles de Estados Unidos y Canadá adoptaron husos en noviembre de 1883 y la conferencia de Washington fijó el meridiano de referencia en 1884. China usa una sola hora oficial pese a abarcar unos cinco husos: en Kashgar el mediodía solar puede caer hacia las 15:10. La aviación y la Estación Espacial Internacional usan UTC. Las costumbres en un mundo con hora única son una suposición.",
+ "fuentes": [
+  "timeanddate.com, \"China Has Only One Time Zone\"",
+  "Library of Congress, \"Time and Again: Adoption of Standard Time\" (1883)",
+  "Conferencia Internacional del Meridiano, Washington (1884)",
+  "ESA, \"What time is it on the ISS?\""
+ ],
+ "claves": [
+  "hora",
+  "reloj",
+  "trenes",
+  "China",
+  "tres de la tarde"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si en todo el mundo fuera la misma hora?",
+   "tipo": "emoji",
+   "emojis": [
+    "🕛",
+    "⌚"
+   ],
+   "rotulo": "¡Un solo reloj!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Son las doce en punto. En Madrid, en Tokio y en México. Las doce para todos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕛",
+    "🌐"
+   ],
+   "rotulo": "Las doce en punto",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero el Sol no obedece. En México sería de madrugada, y en Tokio, ya de noche.",
+   "tipo": "versus",
+   "emojis": [
+    "🥱",
+    "🌙"
+   ],
+   "rotulos": [
+    "México",
+    "Tokio"
+   ],
+   "rotulo": "Mismas doce"
+  },
+  {
+   "texto": "En Japón desayunarías a las diez de la noche. Con el sol recién salido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍳",
+    "🌅"
+   ],
+   "rotulo": "¡Buenos días!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En Sídney, el lunes se volvería martes a media mañana.",
+   "tipo": "sello",
+   "emojis": [
+    "📅",
+    "😵"
+   ],
+   "sello": "¿YA ES MARTES?",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "¿La ventaja? Con un solo reloj, nadie llegaría tarde a una videollamada.",
+   "tipo": "emoji",
+   "emojis": [
+    "💻",
+    "🙌"
+   ],
+   "rotulo": "Por fin",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Suena raro, pero lo raro era lo de antes: cada ciudad tenía su propia hora.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕰️",
+    "🏘️"
+   ],
+   "rotulo": "Cada una, la suya",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Con los trenes, fue un caos. En mil ochocientos ochenta y tres, Norteamérica creó sus zonas horarias.",
+   "tipo": "fecha",
+   "anio": "1883",
+   "emojis": [
+    "🚂"
+   ],
+   "rotulo": "¡Al tren!"
+  },
+  {
+   "texto": "Hoy China usa una sola. En su extremo oeste, el mediodía puede llegar a las tres de la tarde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕒",
+    "☀️"
+   ],
+   "rotulo": "Mediodía a las tres",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Y los astronautas y pilotos ya comparten una hora universal.",
+   "tipo": "emoji",
+   "emojis": [
+    "👩‍🚀",
+    "✈️"
+   ],
+   "rotulo": "Hora universal",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Qué hora es donde vives? Escríbela y dime tu país.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "⌚"
+   ],
+   "rotulo": "¿Qué hora tienes?",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

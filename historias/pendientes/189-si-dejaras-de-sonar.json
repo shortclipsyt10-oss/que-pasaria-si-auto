@@ -1,0 +1,170 @@
+{
+ "id": "189-si-dejaras-de-sonar",
+ "titulo": "¿Qué pasaría si dejaras de soñar? 💭",
+ "descripcion": "Un científico despertó a sus voluntarios cada vez que empezaban a soñar. El cerebro se cobró la deuda.",
+ "hashtags": [
+  "#quepasariasi",
+  "#suenos",
+  "#cerebro",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "soñar",
+  "sueños",
+  "dos horas",
+  "ratas",
+  "cerebro"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI NO SUEÑAS?",
+  "emojis": [
+   "💭",
+   "😴"
+  ]
+ },
+ "nota_veracidad": "Se sueña unas dos horas por noche (NINDS), sobre todo, pero no solo, en la fase REM. William Dement (1960) despertó a voluntarios al empezar el REM: cada noche lo intentaban más veces y, al dejarlos dormir, soñaron más de lo normal (rebote REM). Los cambios de humor de aquel estudio pequeño no se han confirmado siempre. Lavie y colegas (1984) describieron a un hombre con una lesión cerebral antigua, casi sin REM y con vida normal; en 2018 se publicó un seguimiento. Casi sin REM no significa con certeza cero sueños. En ratas, Louie y Wilson (2001) vieron repetirse en REM la actividad cerebral del recorrido hecho despiertas. Para qué sirve soñar sigue en debate.",
+ "fuentes": [
+  "Dement, W. (1960), \"The Effect of Dream Deprivation\", Science 131",
+  "Lavie, P. et al. (1984), Neurology 34; seguimiento de Magidov et al. (2018), Sleep Medicine",
+  "Louie, K. y Wilson, M. A. (2001), Neuron 29",
+  "NINDS (NIH), \"Brain Basics: Understanding Sleep\""
+ ],
+ "claves": [
+  "soñar",
+  "sueños",
+  "dos horas",
+  "ratas",
+  "cerebro"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si dejaras de soñar para siempre?",
+   "tipo": "pregunta",
+   "emojis": [
+    "💭",
+    "😴"
+   ]
+  },
+  {
+   "texto": "Cada noche sueñas unas dos horas, aunque por la mañana jures que no.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "horas por noche",
+   "emojis": [
+    "💭"
+   ],
+   "rotulo": "Cine gratis"
+  },
+  {
+   "texto": "Primera noche sin sueños. Adiós a volar. Adiós a ir a clase en pijama.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦸",
+    "🏫"
+   ],
+   "rotulo": "Sin película",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "En mil novecientos sesenta, un científico lo probó: despertaba a la gente justo cuando empezaba a soñar.",
+   "tipo": "fecha",
+   "anio": "1960",
+   "emojis": [
+    "⏰"
+   ],
+   "rotulo": "¡Arriba!"
+  },
+  {
+   "texto": "¿Y qué hizo el cerebro? Insistir. Cada noche intentaba soñar más veces.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠",
+    "😤"
+   ],
+   "rotulo": "Cerebro cabezota",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cuando por fin los dejaron dormir, soñaron más de lo normal. ¡Con intereses!",
+   "tipo": "sello",
+   "emojis": [
+    "🧠",
+    "💭"
+   ],
+   "sello": "¡DEUDA PAGADA!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "¿Y para qué sirve soñar? Una pista viene de las ratas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "🧀"
+   ],
+   "rotulo": "Pista con bigotes",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Mientras dormían, su cerebro repetía el laberinto que habían recorrido despiertas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "🗺️"
+   ],
+   "rotulo": "Repaso nocturno",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Quizá soñar ayude a repasar el día. Los científicos aún lo discuten.",
+   "tipo": "duda",
+   "emojis": [
+    "📚",
+    "🤔"
+   ],
+   "sello": "¿REPASO?"
+  },
+  {
+   "texto": "Y ojo: hubo un hombre que casi no tenía esa fase del sueño. Hacía vida normal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🙂",
+    "☕"
+   ],
+   "rotulo": "Tan tranquilo",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Así que sobrevivirías. Pero, ¿qué sueño raro echarías de menos? Cuéntamelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "🛸"
+   ],
+   "rotulo": "¿Tu sueño más raro?",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

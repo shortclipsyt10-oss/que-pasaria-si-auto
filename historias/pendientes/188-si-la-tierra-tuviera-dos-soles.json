@@ -1,0 +1,175 @@
+{
+ "id": "188-si-la-tierra-tuviera-dos-soles",
+ "titulo": "¿Qué pasaría si la Tierra tuviera dos soles? ☀️☀️",
+ "descripcion": "Dos sombras, dos atardeceres y eclipses cada pocas semanas. Y lo mejor: existen mundos así de verdad.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#sol",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "dos soles",
+  "sombras",
+  "eclipse",
+  "cuarenta y un días",
+  "planeta"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿DOS SOLES?",
+  "emojis": [
+   "☀️",
+   "🌞"
+  ]
+ },
+ "nota_veracidad": "Se imagina una pareja de estrellas como la de Kepler-16, que giran una alrededor de la otra cada 41 días, y la Tierra dando vueltas a las dos. Vistas desde un planeta en el mismo plano se taparían dos veces por vuelta, unas cada tres semanas. Kepler-16b (2011) es un planeta del tamaño de Saturno, frío, a unos 245 años luz, con un año de 229 días. Una órbita alrededor de dos estrellas es estable si el planeta está lo bastante lejos, varias veces la distancia que separa a las estrellas (Holman y Wiegert 1999); demasiado cerca puede salir despedido. El clima exacto dependería del brillo de los soles: es especulación.",
+ "fuentes": [
+  "Doyle, L. R. et al. (2011), \"Kepler-16: A Transiting Circumbinary Planet\", Science 333",
+  "NASA Science, \"Kepler-16 b: Almost a Real-Life Tatooine\"",
+  "Holman, M. J. y Wiegert, P. A. (1999), Astronomical Journal 117"
+ ],
+ "claves": [
+  "dos soles",
+  "sombras",
+  "eclipse",
+  "cuarenta y un días",
+  "planeta"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra tuviera dos soles?",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🌞"
+   ],
+   "rotulo": "¿Dos soles?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Sales a la calle y lo primero que notas: tienes dos sombras.",
+   "tipo": "emoji",
+   "emojis": [
+    "👤",
+    "👥"
+   ],
+   "rotulo": "Dos sombras",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Por la tarde, un sol se esconde. Y al rato, el otro. Doble atardecer, doble foto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌅",
+    "📸"
+   ],
+   "rotulo": "Atardecer doble",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los dos soles bailarían uno alrededor del otro, sin parar.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🌞"
+   ],
+   "rotulo": "Bailan juntos",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pongamos una vuelta cada cuarenta y un días, como una pareja de estrellas real.",
+   "tipo": "numero",
+   "valor": "41",
+   "unidad": "días por vuelta",
+   "emojis": [
+    "💫"
+   ],
+   "rotulo": "Un baile lento"
+  },
+  {
+   "texto": "Cada tres semanas, uno taparía al otro. ¡Eclipse! Y a nadie le sorprendería ya.",
+   "tipo": "sello",
+   "emojis": [
+    "🌘",
+    "🥱"
+   ],
+   "sello": "¿OTRO ECLIPSE?",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "El calor subiría y bajaría con el baile. El del tiempo, desesperado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌡️",
+    "📺"
+   ],
+   "rotulo": "Pronóstico: ni idea",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y cuidado con acercarse mucho: su gravedad podría lanzarnos fuera, lejos de los dos.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "☄️"
+   ],
+   "sello": "¡FUERA!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "A buena distancia, en cambio, la órbita sería estable durante muchísimo tiempo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "✅"
+   ],
+   "rotulo": "Lejos, mejor",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "¿Ciencia ficción? En dos mil once se anunció un planeta con dos soles.",
+   "tipo": "fecha",
+   "anio": "2011",
+   "emojis": [
+    "🪐"
+   ],
+   "rotulo": "Kepler-16b"
+  },
+  {
+   "texto": "Es frío y enorme, como Saturno. Mal sitio para la toalla, pero qué atardeceres.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪐",
+    "🥶"
+   ],
+   "rotulo": "Sin playa",
+   "fondo": "nieve",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
