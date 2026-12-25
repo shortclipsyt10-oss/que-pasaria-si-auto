@@ -1,0 +1,176 @@
+{
+ "id": "194-si-tuvieras-que-acordarte-de-respirar",
+ "titulo": "¿Qué pasaría si tuvieras que acordarte de respirar? 😮‍💨",
+ "descripcion": "Veinte mil veces al día, sin una sola pausa para distraerte. Menos mal que tu cerebro lo hace por ti.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#cerebro",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "veinte mil",
+  "respirar",
+  "neuronas",
+  "suspiro",
+  "piloto automático"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿RESPIRAS TÚ?",
+  "emojis": [
+   "🫁",
+   "🧠"
+  ]
+ },
+ "nota_veracidad": "Un adulto en reposo respira unas 12-20 veces por minuto; con 14 salen unas 20.000 al día (cálculo propio). El ritmo automático nace en el tronco del encéfalo, en especial en el complejo preBötzinger, un grupo de pocos miles de neuronas. Los sensores del cuerpo vigilan sobre todo el dióxido de carbono. Suspiramos unas 12 veces por hora, y esos suspiros ayudan a reabrir los alvéolos. Se puede controlar la respiración a ratos, pero el automatismo recupera el mando. La historia de tener que hacerlo siempre a mano es una situación imaginaria contada en tono de humor.",
+ "fuentes": [
+  "Li, P. et al. (2016), \"The peptidergic control circuit for sighing\", Nature 530",
+  "Smith, J. C. et al. (1991), \"Pre-Bötzinger complex\", Science 254",
+  "Feldman, J. L. et al., eLife (2024), \"Sigh generation in preBötzinger complex\""
+ ],
+ "claves": [
+  "veinte mil",
+  "respirar",
+  "neuronas",
+  "suspiro",
+  "piloto automático"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tuvieras que acordarte de respirar?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🫁",
+    "🤔"
+   ]
+  },
+  {
+   "texto": "Te levantas y empieza el trabajo: coge aire, suelta aire. Coge aire, suelta aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "🌬️"
+   ],
+   "rotulo": "Turno de mañana",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Así unas veinte mil veces al día. Sin vacaciones.",
+   "tipo": "numero",
+   "valor": "20.000",
+   "unidad": "respiraciones al día",
+   "emojis": [
+    "🫁"
+   ],
+   "rotulo": "¡Uf!"
+  },
+  {
+   "texto": "Desayunas, y mientras eliges mermelada… ¡se te olvida una!",
+   "tipo": "sello",
+   "emojis": [
+    "🍞",
+    "😳"
+   ],
+   "sello": "¡RESPIRA!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "En el cine nadie sigue la película. Todos están contando en voz baja.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎬",
+    "🍿"
+   ],
+   "rotulo": "Uno, dos, uno, dos",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Y dormir? Tendrías que contratar a alguien para que te avisara toda la noche.",
+   "tipo": "emoji",
+   "emojis": [
+    "😴",
+    "🔔"
+   ],
+   "rotulo": "Se busca avisador",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Por suerte, tu cerebro tiene piloto automático: unos pocos miles de neuronas marcan el ritmo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠",
+    "🥁"
+   ],
+   "rotulo": "Piloto automático",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Si corres, aceleran. Si descansas, frenan. Y tú, sin enterarte.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏃",
+    "🛋️"
+   ],
+   "rotulo": "Se ajusta solo",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Hasta te meten un suspiro cada cinco minutos, más o menos, para reabrir rincones del pulmón.",
+   "tipo": "emoji",
+   "emojis": [
+    "😮‍💨",
+    "🎈"
+   ],
+   "rotulo": "¿Suspiras de amor?",
+   "fondo": "campo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Lo malo es que ahora mismo estás respirando a mano, por mi culpa.",
+   "tipo": "sello",
+   "emojis": [
+    "🫵",
+    "🫁"
+   ],
+   "sello": "¡PERDÓN!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Tranquilo: en cuanto te distraigas, el piloto automático vuelve. ¿Te ha pasado? Dímelo en comentarios.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "😅"
+   ],
+   "rotulo": "¿Te ha pasado?",
+   "fondo": "playa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

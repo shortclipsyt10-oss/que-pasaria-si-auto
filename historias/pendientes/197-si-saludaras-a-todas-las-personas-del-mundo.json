@@ -1,0 +1,173 @@
+{
+ "id": "197-si-saludaras-a-todas-las-personas-del-mundo",
+ "titulo": "¿Qué pasaría si saludaras a todas las personas del mundo? 👋",
+ "descripcion": "Un hola por segundo, sin dormir. ¿Cuánto tardarías? Pista: la cola crece más rápido que tú.",
+ "hashtags": [
+  "#quepasariasi",
+  "#curiosidades",
+  "#matematicas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hola",
+  "doscientos sesenta años",
+  "cuatro bebés",
+  "cinco mil caras",
+  "ciento cincuenta"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿8.000 MILLONES DE HOLAS?",
+  "emojis": [
+   "👋",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Cálculo propio: unos 8.200 millones de personas a un saludo por segundo son unos 260 años sin parar. Nacen unos 132 millones de personas al año (ONU, 2024), es decir, unas 4 por segundo. 8.200 millones entre 365 días dan unos 22 millones de cumpleaños diarios de media; en la realidad los nacimientos no se reparten por igual. Un estudio de la Universidad de York estimó que conocemos unas 5.000 caras de media, con un rango de 1.000 a 10.000 entre sus participantes. El \"número de Dunbar\" (unas 150 relaciones estables) es una hipótesis conocida, pero discutida.",
+ "fuentes": [
+  "Jenkins, R., Dowsett, A. J. y Burton, A. M. (2018), \"How many faces do people know?\", Proc. R. Soc. B 285",
+  "ONU, World Population Prospects 2024",
+  "Dunbar, R. I. M. (1992), Journal of Human Evolution 22"
+ ],
+ "claves": [
+  "hola",
+  "doscientos sesenta años",
+  "cuatro bebés",
+  "cinco mil caras",
+  "ciento cincuenta"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si quisieras saludar a todas las personas del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "👋",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Montas una mesa y ocho mil millones de personas hacen cola.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "👋"
+   ],
+   "rotulo": "¡El siguiente!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Un hola por segundo. Sin abrazos, sin preguntar por la familia.",
+   "tipo": "emoji",
+   "emojis": [
+    "👋",
+    "⏱️"
+   ],
+   "rotulo": "Hola, hola, hola",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Sin dormir ni comer, tardarías unos doscientos sesenta años.",
+   "tipo": "numero",
+   "valor": "260",
+   "unidad": "años diciendo hola",
+   "emojis": [
+    "👋"
+   ],
+   "rotulo": "Qué afonía"
+  },
+  {
+   "texto": "Y hay trampa: por cada persona que saludas, nacen unos cuatro bebés.",
+   "tipo": "sello",
+   "emojis": [
+    "👶",
+    "🍼"
+   ],
+   "sello": "¡LA COLA CRECE!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "No acabarías nunca. Literalmente, nunca.",
+   "tipo": "emoji",
+   "emojis": [
+    "♾️",
+    "😵"
+   ],
+   "rotulo": "Cola infinita",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "¿Y felicitar cumpleaños? Cada día cumplen años unos veintidós millones de personas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎂",
+    "🎈"
+   ],
+   "rotulo": "¡Felicidades a todos!",
+   "fondo": "casa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Cuánta gente te cabe en la cabeza? Según un estudio, reconocemos unas cinco mil caras.",
+   "tipo": "numero",
+   "valor": "5.000",
+   "unidad": "caras de media",
+   "emojis": [
+    "🙂"
+   ],
+   "rotulo": "Con famosos incluidos"
+  },
+  {
+   "texto": "Pero amistades y relaciones cercanas, muchas menos: quizá unas ciento cincuenta, aunque el número se discute.",
+   "tipo": "duda",
+   "emojis": [
+    "🤝",
+    "💬"
+   ],
+   "sello": "¿SOLO 150?"
+  },
+  {
+   "texto": "Así que no hace falta saludar a todo el planeta. Empieza por tu vecino.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚪",
+    "👋"
+   ],
+   "rotulo": "¡Hola, vecino!",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano",
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y si has llegado hasta aquí: hola. Dime en comentarios desde dónde me saludas.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "🌎"
+   ],
+   "rotulo": "¡Hola!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

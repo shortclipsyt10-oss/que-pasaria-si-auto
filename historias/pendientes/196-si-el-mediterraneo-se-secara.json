@@ -1,0 +1,171 @@
+{
+ "id": "196-si-el-mediterraneo-se-secara",
+ "titulo": "¿Qué pasaría si el Mediterráneo se secara? 🏖️",
+ "descripcion": "Cierra el estrecho de Gibraltar y espera unos mil años. Lo más raro es que algo parecido ya ocurrió.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#mediterraneo",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Mediterráneo",
+  "Gibraltar",
+  "mil años",
+  "sal",
+  "diez metros"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿ADIÓS, MAR?",
+  "emojis": [
+   "🌊",
+   "🏜️"
+  ]
+ },
+ "nota_veracidad": "El Mediterráneo pierde más agua por evaporación de la que recibe de ríos y lluvia; el Atlántico compensa la diferencia por Gibraltar. Si se cerrara el estrecho, se calcula que se evaporaría en su mayor parte en unos mil años. En la crisis salina del Mesiniense (hace entre 5,97 y 5,33 millones de años) quedó muy aislado y se depositaron enormes capas de sal; cuánto bajó el nivel todavía se debate. El rellenado rápido, con hasta más de 10 metros al día en su punto máximo y entre unos meses y dos años para el 90 % del agua, es el modelo de García-Castellanos y colegas (2009); otros investigadores proponen un proceso más gradual. El calor del fondo es una deducción: el aire se calienta al bajar.",
+ "fuentes": [
+  "García-Castellanos, D. et al. (2009), \"Catastrophic flood of the Mediterranean after the Messinian salinity crisis\", Nature 462",
+  "Krijgsman, W. et al. (2024), \"Causes and consequences of the Messinian salinity crisis\", Nature Reviews Earth & Environment",
+  "Hsü, K. J. et al. (1973), \"Late Miocene desiccation of the Mediterranean\", Nature 242"
+ ],
+ "claves": [
+  "Mediterráneo",
+  "Gibraltar",
+  "mil años",
+  "sal",
+  "diez metros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si el mar Mediterráneo se secara?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🏖️"
+   ],
+   "rotulo": "¿Y la playa?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Es más fácil de lo que parece. Solo hay que ponerle un tapón a Gibraltar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪨",
+    "🚧"
+   ],
+   "rotulo": "Estrecho cerrado",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Este mar pierde más agua al sol de la que le dan los ríos. El Atlántico lo rellena.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "💧"
+   ],
+   "rotulo": "Un mar con fuga",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Sin esa ayuda, quedaría casi vacío en unos mil años.",
+   "tipo": "numero",
+   "valor": "1.000",
+   "unidad": "años",
+   "emojis": [
+    "⏳"
+   ],
+   "rotulo": "Y adiós, mar"
+  },
+  {
+   "texto": "Cada verano, la orilla más lejos. Tú, con la sombrilla, andando y andando.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛱️",
+    "🥵"
+   ],
+   "rotulo": "¿Falta mucho?",
+   "fondo": "desierto",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Mallorca y Creta serían montañas altísimas. Los barcos, casas con vistas al polvo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛰️",
+    "⛵"
+   ],
+   "rotulo": "Islas de secano",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Abajo, probablemente, un horno cubierto de sal.",
+   "tipo": "sello",
+   "emojis": [
+    "🧂",
+    "🔥"
+   ],
+   "sello": "¡QUÉ SED!",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "¿Imposible? Hace casi seis millones de años quedó casi aislado del océano. Cuánto se secó, aún se discute.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕰️",
+    "🌍"
+   ],
+   "rotulo": "Ya ocurrió algo así",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Bajo el fondo quedan capas de sal de cientos de metros. Es la prueba.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧂",
+    "🔬"
+   ],
+   "rotulo": "La pista salada",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Luego el Atlántico rompió el tapón. Según un estudio, el mar pudo subir diez metros al día.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "metros al día",
+   "emojis": [
+    "🌊"
+   ],
+   "rotulo": "¡Sálvese quien pueda!"
+  },
+  {
+   "texto": "Así que disfruta de la playa. Está ahí gracias a una puerta abierta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "🚪"
+   ],
+   "rotulo": "No la cierres",
+   "fondo": "playa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

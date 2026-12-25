@@ -1,0 +1,171 @@
+{
+ "id": "193-si-la-tierra-se-quedara-sin-aire-5-segundos",
+ "titulo": "¿Qué pasaría si la Tierra se quedara sin aire 5 segundos? 🌬️",
+ "descripcion": "Cinco segundos sin atmósfera: cielo negro, silencio total y aviones sin nada en que apoyarse. Por suerte, el aire vuelve.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#aire",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sin aire",
+  "diez toneladas",
+  "negro",
+  "silencio",
+  "ciento veinte metros"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿SIN AIRE?",
+  "emojis": [
+   "🌍",
+   "💨"
+  ]
+ },
+ "nota_veracidad": "Es un experimento mental: el aire desaparece y vuelve por arte de magia. La presión al nivel del mar equivale a unas 10 toneladas por metro cuadrado; no la notamos porque el cuerpo empuja igual hacia fuera. El cielo es azul porque el aire dispersa la luz del Sol; sin aire se vería negro, como en la Luna. En vacío el sonido no se propaga por el aire (sí por el suelo). Los 120 metros del avión son un cálculo propio de caída libre (½ × 9,8 × 5² ≈ 122 m), sin contar la velocidad vertical que llevara. La NASA estima que la media del planeta sería de unos -18 °C sin efecto invernadero, frente a los 15 °C actuales, pero en cinco segundos apenas cambiaría. El estruendo final es una suposición razonable y se simplifican los efectos sobre las personas.",
+ "fuentes": [
+  "NASA Earth Observatory, \"Climate and Earth's Energy Budget\"",
+  "NASA Space Place, \"Why Is the Sky Blue?\"",
+  "NOAA / National Weather Service, JetStream: \"Air Pressure\""
+ ],
+ "claves": [
+  "sin aire",
+  "diez toneladas",
+  "negro",
+  "silencio",
+  "ciento veinte metros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra se quedara sin aire durante cinco segundos?",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "😮"
+   ],
+   "rotulo": "¡Sin aire!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Ahora mismo, el aire aprieta con unas diez toneladas sobre cada metro cuadrado. Y tú, tan tranquilo.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "toneladas",
+   "emojis": [
+    "💨"
+   ],
+   "rotulo": "Por metro cuadrado"
+  },
+  {
+   "texto": "Segundo uno: ¡puf! El aire desaparece y el cielo azul se vuelve negro en pleno día.",
+   "tipo": "sello",
+   "emojis": [
+    "☀️",
+    "⭐"
+   ],
+   "sello": "¡CIELO NEGRO!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Porque el azul no es pintura: es la luz del Sol rebotando en el aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔵",
+    "☀️"
+   ],
+   "rotulo": "Adiós, azul",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Segundo dos: silencio. Gritas, pero sin aire, tu voz no llega a nadie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔇",
+    "😶"
+   ],
+   "rotulo": "¿Hola?",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Segundo tres: los aviones no tienen dónde apoyar las alas.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "😬"
+   ],
+   "rotulo": "¡Uy!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Si faltara el aire los cinco segundos, bajarían unos ciento veinte metros. ¡Agárrate!",
+   "tipo": "numero",
+   "valor": "120",
+   "unidad": "metros de caída",
+   "emojis": [
+    "✈️"
+   ],
+   "rotulo": "En cinco segundos"
+  },
+  {
+   "texto": "Segundo cuatro: las cometas, los globos y los paracaídas dejan de funcionar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪁",
+    "🎈"
+   ],
+   "rotulo": "Todo al suelo",
+   "fondo": "playa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Nos congelaríamos? Tan rápido, no. Pero sin nuestra manta de aire, el planeta acabaría helado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "🌡️"
+   ],
+   "rotulo": "Una manta invisible",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Segundo cinco: el aire vuelve de golpe. Probablemente, con el portazo más ruidoso de la historia.",
+   "tipo": "sello",
+   "emojis": [
+    "💥",
+    "🔊"
+   ],
+   "sello": "¡BUUUM!",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Así que respira hondo y dale las gracias. Trabaja gratis y nadie lo ve.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌬️",
+    "💙"
+   ],
+   "rotulo": "¡Gracias, aire!",
+   "fondo": "campo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

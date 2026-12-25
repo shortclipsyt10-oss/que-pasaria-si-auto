@@ -1,0 +1,171 @@
+{
+ "id": "195-si-desaparecieran-las-moscas",
+ "titulo": "¿Qué pasaría si desaparecieran todas las moscas? 🪰",
+ "descripcion": "Parece el sueño de cualquier verano. Hasta que vas a comprar chocolate.",
+ "hashtags": [
+  "#quepasariasi",
+  "#animales",
+  "#naturaleza",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "moscas",
+  "chocolate",
+  "cuatro mil millones",
+  "pulgones",
+  "basura"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿SIN MOSCAS?",
+  "emojis": [
+   "🪰",
+   "🍫"
+  ]
+ },
+ "nota_veracidad": "\"Moscas\" se usa aquí en sentido amplio: el orden de los dípteros sin contar los mosquitos, incluidos sus parientes diminutos, como los jejenes (ceratopogónidos), considerados tradicionalmente los principales polinizadores del cacao; también participan otros insectos, y un estudio de 2021 en Indonesia no encontró ninguno en las flores, así que su peso varía según el lugar y se debate. Los hasta 4.000 millones de sírfidos al año son la estimación por radar de los que migran sobre el sur de Gran Bretaña; sus larvas comen billones de pulgones. Las larvas de mosca ayudan a descomponer restos, junto a bacterias, hongos y escarabajos. Que el chocolate escaseara y que otros insectos ocuparan parte del hueco es una suposición razonable, no una predicción medida.",
+ "fuentes": [
+  "Wotton, K. R. et al. (2019), \"Mass Seasonal Migrations of Hoverflies Provide Extensive Pollination and Crop Protection Services\", Current Biology 29",
+  "Toledo-Hernández, M., Wanger, T. C. y Tscharntke, T. (2017), \"Neglected pollinators\", Agriculture, Ecosystems & Environment 247",
+  "Orford, K. A. et al. (2015), \"The forgotten flies\", Proc. R. Soc. B 282"
+ ],
+ "claves": [
+  "moscas",
+  "chocolate",
+  "cuatro mil millones",
+  "pulgones",
+  "basura"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todas las moscas del mundo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🪰",
+    "👋"
+   ],
+   "rotulo": "¡Adiós, moscas!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Primer día: comes en el parque y nadie aterriza en tu bocadillo. ¡Fiesta!",
+   "tipo": "emoji",
+   "emojis": [
+    "🥪",
+    "🎉"
+   ],
+   "rotulo": "Paz total",
+   "fondo": "campo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Las ranas y muchos pájaros no celebran nada. Les has vaciado la nevera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐸",
+    "🐦"
+   ],
+   "rotulo": "¿Y mi comida?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Primera semana: algo huele raro. Las larvas de mosca eran grandes recicladoras de basura.",
+   "tipo": "sello",
+   "emojis": [
+    "🗑️",
+    "🤢"
+   ],
+   "sello": "¡QUÉ PESTE!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Hongos, bacterias y escarabajos hacen horas extra, pero van más lentos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍄",
+    "🪲"
+   ],
+   "rotulo": "Horas extra",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Después faltan flores polinizadas. Porque hay moscas disfrazadas de abeja que trabajan muchísimo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌼",
+    "🐝"
+   ],
+   "rotulo": "Moscas con disfraz",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Solo sobre el sur de Gran Bretaña viajan hasta cuatro mil millones cada año.",
+   "tipo": "numero",
+   "valor": "4.000.000.000",
+   "unidad": "de moscas viajeras",
+   "emojis": [
+    "🪰"
+   ],
+   "rotulo": "Vistas por radar"
+  },
+  {
+   "texto": "Sus crías comen pulgones a montones. Sin ellas, los pulgones se dan un banquete en tu huerto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥬",
+    "😱"
+   ],
+   "rotulo": "Bufé libre",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Y ahora, lo grave. A la flor del cacao la polinizan, entre otros, unos parientes diminutos de las moscas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌸",
+    "🔍"
+   ],
+   "rotulo": "Diminutos",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Sin ellos, quizá habría menos chocolate.",
+   "tipo": "sello",
+   "emojis": [
+    "🍫",
+    "💎"
+   ],
+   "sello": "¡ESO NO!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Así que la próxima vez que una mosca te moleste… invítala a chocolate.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪰",
+    "🍫"
+   ],
+   "rotulo": "Hacemos las paces",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

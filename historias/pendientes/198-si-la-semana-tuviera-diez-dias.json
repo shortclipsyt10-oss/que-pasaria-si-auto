@@ -1,0 +1,167 @@
+{
+ "id": "198-si-la-semana-tuviera-diez-dias",
+ "titulo": "¿Qué pasaría si la semana tuviera diez días? 📅",
+ "descripcion": "Tres días nuevos, un fin de semana lejísimos… y un país que lo probó de verdad durante doce años.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#calendario",
+  "#curiosidades",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "diez días",
+  "mil setecientos noventa y tres",
+  "Francia",
+  "treinta y seis",
+  "siete"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿SEMANA DE 10 DÍAS?",
+  "emojis": [
+   "📅",
+   "😩"
+  ]
+ },
+ "nota_veracidad": "El calendario republicano francés se adoptó en octubre de 1793 y se abandonó el 1 de enero de 1806. Tenía meses de 30 días divididos en tres \"décadas\" de diez días, con el décimo como descanso oficial (en la práctica hubo también medias jornadas y excepciones). También se decretó un día de 10 horas de 100 minutos, así que cada hora duraba 144 minutos de los nuestros; ese horario apenas se usó y su obligatoriedad se suspendió en 1795. Con diez días por semana salen 36 semanas al año y sobran 5 días. La semana de siete días es una convención antigua, relacionada con los siete astros visibles que dieron nombre a los días. El reparto de ocho días de trabajo y dos de descanso es una suposición para el juego.",
+ "fuentes": [
+  "World History Encyclopedia, \"French Republican Calendar\"",
+  "Fondation Napoléon (napoleon.org), \"The Republican Calendar\"",
+  "Zerubavel, E. (1985), \"The Seven Day Circle\""
+ ],
+ "claves": [
+  "diez días",
+  "mil setecientos noventa y tres",
+  "Francia",
+  "treinta y seis",
+  "siete"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la semana tuviera diez días?",
+   "tipo": "emoji",
+   "emojis": [
+    "📅",
+    "😮"
+   ],
+   "rotulo": "¡Tres días más!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Lunes, martes, miércoles, jueves, viernes… y todavía quedan tres antes del sábado.",
+   "tipo": "sello",
+   "emojis": [
+    "📅",
+    "😩"
+   ],
+   "sello": "¡NOOO!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "El año tendría solo treinta y seis semanas, y sobrarían cinco días.",
+   "tipo": "numero",
+   "valor": "36",
+   "unidad": "semanas al año",
+   "emojis": [
+    "🗓️"
+   ],
+   "rotulo": "Y cinco sueltos"
+  },
+  {
+   "texto": "Menos lunes al año, sí. Pero también menos fines de semana.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "🏖️"
+   ],
+   "rotulo": "Trato dudoso",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Una locura? Pues un país lo probó de verdad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤯",
+    "📜"
+   ],
+   "rotulo": "¡Va en serio!",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Francia, mil setecientos noventa y tres. Estrenan calendario nuevo, con semanas de diez días.",
+   "tipo": "fecha",
+   "anio": "1793",
+   "emojis": [
+    "🥖"
+   ],
+   "rotulo": "Calendario nuevo"
+  },
+  {
+   "texto": "El descanso oficial pasó de uno cada siete días a uno cada diez. Imagina la alegría.",
+   "tipo": "emoji",
+   "emojis": [
+    "😑",
+    "🛌"
+   ],
+   "rotulo": "Un día de diez",
+   "fondo": "campo",
+   "personajes": [
+    "granjero",
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y hasta inventaron relojes de diez horas. Cada hora duraba ciento cuarenta y cuatro minutos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕙",
+    "😵"
+   ],
+   "rotulo": "Clase de una hora…",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "El reloj apenas se usó. El calendario aguantó unos doce años, hasta que Napoleón lo quitó.",
+   "tipo": "sello",
+   "emojis": [
+    "🗑️",
+    "📅"
+   ],
+   "sello": "¡FUERA!",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "¿Y por qué siete? Probablemente por los siete astros que se ven moverse a simple vista. Lunes viene de Luna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "☀️"
+   ],
+   "rotulo": "Siete astros",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Si hubiera tres días más, ¿cómo los llamarías? Te leo en comentarios.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "✏️"
+   ],
+   "rotulo": "Ponles nombre",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
