@@ -1,0 +1,176 @@
+{
+ "id": "201-si-no-tuvieras-huellas-dactilares",
+ "titulo": "¿Qué pasaría si no tuvieras huellas dactilares? 👆",
+ "descripcion": "Hay familias que nacen con los dedos totalmente lisos. Y su mayor problema está en el aeropuerto.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "huellas",
+  "dedos lisos",
+  "aeropuerto",
+  "treinta y tres por ciento",
+  "koalas"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SIN HUELLAS?",
+  "emojis": [
+   "👆",
+   "🔍"
+  ]
+ },
+ "nota_veracidad": "La adermatoglifia es una condición genética real y muy rara, ligada al gen SMARCAD1; se ha descrito en muy pocas familias y suele ser benigna, con algo menos de sudor en las manos. La apodaron \"enfermedad del retraso en inmigración\". El experimento de Warman y Ennos se hizo con dedos sobre vidrio acrílico seco: el área de contacto era un 33 % menor que con piel lisa. En superficies mojadas o rugosas el resultado puede ser distinto. Para qué sirven las huellas sigue en debate: tacto, evitar ampollas o regular la humedad son hipótesis. El parecido de las huellas del koala lo describió Maciej Henneberg en los años noventa.",
+ "fuentes": [
+  "Nousbeck, J. et al. (2011), American Journal of Human Genetics 89",
+  "Warman, P. H. y Ennos, A. R. (2009), Journal of Experimental Biology 212",
+  "Scheibert, J. et al. (2009), Science 323",
+  "MedlinePlus Genetics, \"Adermatoglyphia\"",
+  "PBS NOVA, \"Koalas have fingerprints almost identical to ours\""
+ ],
+ "claves": [
+  "huellas",
+  "dedos lisos",
+  "aeropuerto",
+  "treinta y tres por ciento",
+  "koalas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si no tuvieras huellas dactilares?",
+   "tipo": "pregunta",
+   "emojis": [
+    "👆",
+    "🔍"
+   ]
+  },
+  {
+   "texto": "Mírate la yema de un dedo. Ahora imagina que mañana amanece lisa como una canica.",
+   "tipo": "emoji",
+   "emojis": [
+    "👆",
+    "😮"
+   ],
+   "rotulo": "¿Dónde están?",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Primer susto: el móvil no te reconoce. Y es tuyo.",
+   "tipo": "sello",
+   "emojis": [
+    "📱",
+    "🔒"
+   ],
+   "sello": "¡DEDO DESCONOCIDO!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "Segundo susto: el aeropuerto. Pones el dedo en el lector y no sale nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "✈️",
+    "🛂"
+   ],
+   "rotulo": "Pruebe otra vez",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "No es un invento. Unas pocas familias en el mundo nacen con los dedos lisos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧬",
+    "👨‍👩‍👧"
+   ],
+   "rotulo": "Pasa de verdad",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Los científicos lo apodaron la enfermedad del retraso en inmigración.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧳",
+    "⏳"
+   ],
+   "rotulo": "Vaya nombre",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Pero al menos se te caerían los vasos, ¿no? Eso creíamos todos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "😬"
+   ],
+   "rotulo": "¿Manos de mantequilla?",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "En un experimento con plástico liso, las huellas reducían el contacto un treinta y tres por ciento.",
+   "tipo": "numero",
+   "valor": "33",
+   "unidad": "% menos de contacto",
+   "emojis": [
+    "👆"
+   ],
+   "rotulo": "¡Agarran menos!"
+  },
+  {
+   "texto": "Entonces, ¿para qué sirven? Quizá para sentir mejor las texturas o evitar ampollas. Aún se discute.",
+   "tipo": "duda",
+   "emojis": [
+    "🤔",
+    "🖐️"
+   ],
+   "sello": "¿PARA QUÉ SIRVEN?"
+  },
+  {
+   "texto": "Y no somos los únicos: los koalas tienen huellas casi idénticas a las nuestras.",
+   "tipo": "sello",
+   "emojis": [
+    "🐨",
+    "🔍"
+   ],
+   "sello": "¡SOSPECHOSO!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Así que si falta el último trozo de pastel, no descartes al koala.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍰",
+    "🐨"
+   ],
+   "rotulo": "Caso abierto",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

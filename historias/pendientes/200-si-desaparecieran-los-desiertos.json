@@ -1,0 +1,171 @@
+{
+ "id": "200-si-desaparecieran-los-desiertos",
+ "titulo": "¿Qué pasaría si desaparecieran todos los desiertos? 🏜️",
+ "descripcion": "Parece una gran noticia: todo verde. Hasta que la selva del Amazonas echa de menos al Sahara.",
+ "hashtags": [
+  "#quepasariasi",
+  "#desierto",
+  "#tierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "desiertos",
+  "cuarta parte",
+  "veintisiete millones de toneladas",
+  "fósforo",
+  "hipopótamos"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿SIN DESIERTOS?",
+  "emojis": [
+   "🏜️",
+   "🌴"
+  ]
+ },
+ "nota_veracidad": "Es un experimento mental. Los desiertos ocupan aproximadamente una cuarta parte de la tierra firme según el PNUMA (la cifra cambia con la definición) y viven en ellos unos 500 millones de personas. Medidas del satélite CALIPSO (2007-2013) estiman que caen sobre la cuenca del Amazonas 27,7 millones de toneladas de polvo africano al año, con unas 22.000 toneladas de fósforo, una cantidad parecida a la que se pierde por lluvias e inundaciones; varía mucho de un año a otro. Que la selva se debilitaría sin ese polvo es una deducción razonable a largo plazo, no algo medido, y sería un proceso lento. El Sahara fue verde hace unos 11.000-5.000 años.",
+ "fuentes": [
+  "NASA (2015), \"NASA Satellite Reveals How Much Saharan Dust Feeds Amazon's Plants\"",
+  "Yu, H. et al. (2015), Geophysical Research Letters 42",
+  "PNUMA (2006), Global Deserts Outlook",
+  "deMenocal, P. y Tierney, J. (2012), \"Green Sahara\", Nature Education Knowledge"
+ ],
+ "claves": [
+  "desiertos",
+  "cuarta parte",
+  "veintisiete millones de toneladas",
+  "fósforo",
+  "hipopótamos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana desaparecieran todos los desiertos?",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "🌵"
+   ],
+   "rotulo": "¡Adiós, arena!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Te despiertas y el Sahara es un prado. Los camellos no entienden nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐪",
+    "🌼"
+   ],
+   "rotulo": "¿Y mi arena?",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Suena genial: una cuarta parte de la tierra firme, de repente verde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🌍"
+   ],
+   "rotulo": "Todo verde",
+   "fondo": "bosque",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero al otro lado del océano, alguien pone mala cara: la selva del Amazonas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "😟"
+   ],
+   "rotulo": "¿La selva?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Porque el viento levanta polvo del Sahara y lo lleva volando sobre el Atlántico.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🏜️"
+   ],
+   "rotulo": "Correo aéreo",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Cada año caen allí unos veintisiete millones de toneladas. La NASA lo midió desde el espacio.",
+   "tipo": "numero",
+   "valor": "27.000.000",
+   "unidad": "toneladas de polvo",
+   "emojis": [
+    "🛰️"
+   ],
+   "rotulo": "Cada año"
+  },
+  {
+   "texto": "Y ese polvo trae fósforo, un abono natural que la lluvia le va robando a la selva.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🌿"
+   ],
+   "rotulo": "Comida para plantas",
+   "fondo": "bosque",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Sin desiertos, probablemente la selva se iría quedando sin parte de su abono. Muy despacio.",
+   "tipo": "duda",
+   "emojis": [
+    "🌳",
+    "🥀"
+   ],
+   "sello": "¿SELVA CON HAMBRE?"
+  },
+  {
+   "texto": "También perderían su casa los fénecs, los cactus y los escorpiones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦊",
+    "🌵",
+    "🦂"
+   ],
+   "rotulo": "Sin hogar",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "¿Y un Sahara verde? Ya existió: hace unos nueve mil años tenía lagos e hipopótamos.",
+   "tipo": "sello",
+   "emojis": [
+    "🦛",
+    "💧"
+   ],
+   "sello": "¡PASÓ DE VERDAD!",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Así que el desierto no está vacío. Está trabajando para un bosque que nunca verá.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏜️",
+    "💚"
+   ],
+   "rotulo": "¡Buen trabajo!",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "204-si-te-quedaras-totalmente-quieto-un-minuto",
+ "titulo": "¿Qué pasaría si te quedaras totalmente quieto un minuto? 🧍",
+ "descripcion": "Prueba a no moverte mientras ves este video. Spoiler: vas a viajar miles de kilómetros.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#reto",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "quieto",
+  "veintiocho kilómetros",
+  "mil ochocientos kilómetros",
+  "doce mil kilómetros",
+  "galaxia"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿QUIETO DEL TODO?",
+  "emojis": [
+   "🧍",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Cálculos propios con valores medios. En el ecuador, la rotación terrestre ronda los 1.670 km/h (28 km por minuto); hacia los polos es menor. La Tierra orbita el Sol a unos 107.000 km/h (casi 1.800 km por minuto). El Sistema Solar gira alrededor de la galaxia a una velocidad que las fuentes sitúan entre 200 y 230 km/s: de 12.000 a 13.800 km por minuto. No se suman porque van en direcciones distintas y dependen de respecto a qué se mida. El latido en reposo de un adulto suele estar entre 60 y 100 por minuto. No notamos el movimiento porque es casi uniforme.",
+ "fuentes": [
+  "Scientific American, \"How fast is the earth moving?\"",
+  "Space.com, \"How fast is Earth moving?\"",
+  "American Heart Association, \"All About Heart Rate\""
+ ],
+ "claves": [
+  "quieto",
+  "veintiocho kilómetros",
+  "mil ochocientos kilómetros",
+  "doce mil kilómetros",
+  "galaxia"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te quedaras totalmente quieto durante un minuto?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🧍",
+    "⏱️"
+   ]
+  },
+  {
+   "texto": "Vamos a probarlo. Congélate ahora mismo. Puedes respirar, que no somos tan malos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗿",
+    "😐"
+   ],
+   "rotulo": "¡Estatua!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "¿Ya estás quieto? Mentira. Tu corazón late más de sesenta veces por minuto.",
+   "tipo": "emoji",
+   "emojis": [
+    "💓",
+    "🥁"
+   ],
+   "rotulo": "Pum, pum",
+   "fondo": "casa",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Bueno, quieto por fuera. Pero el suelo se mueve, porque la Tierra está girando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "🔄"
+   ],
+   "rotulo": "¡Agárrate!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Si estás en el ecuador, en un minuto ya has recorrido unos veintiocho kilómetros.",
+   "tipo": "numero",
+   "valor": "28",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Sin dar un paso"
+  },
+  {
+   "texto": "Y la Tierra corre alrededor del Sol: otro viaje de casi mil ochocientos kilómetros. En pijama.",
+   "tipo": "numero",
+   "valor": "1.800",
+   "unidad": "kilómetros por minuto",
+   "emojis": [
+    "🚀"
+   ],
+   "rotulo": "Más que un cohete"
+  },
+  {
+   "texto": "¿Y el Sol? Tampoco se está quieto: da vueltas a la galaxia y nos lleva con él.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌌",
+    "☀️"
+   ],
+   "rotulo": "Excursión en grupo",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "En ese minuto avanzas, como poco, unos doce mil kilómetros más.",
+   "tipo": "sello",
+   "emojis": [
+    "🌌",
+    "💨"
+   ],
+   "sello": "¡12.000 KM!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Entonces, ¿por qué no te despeinas? Porque el viaje es suave y el aire se mueve contigo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💇",
+    "✈️"
+   ],
+   "rotulo": "Vuelo sin baches",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Así que cuando te digan que no haces nada en el sofá, responde: estoy cruzando la galaxia.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛋️",
+    "🌌"
+   ],
+   "rotulo": "Muy ocupado",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "¿Aguantaste sin moverte? Confiésalo en los comentarios.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "😅"
+   ],
+   "rotulo": "¿Lo lograste?",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

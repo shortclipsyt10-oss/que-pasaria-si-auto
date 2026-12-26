@@ -1,0 +1,183 @@
+{
+ "id": "203-si-pagaras-la-compra-con-cacao",
+ "titulo": "¿Qué pasaría si pagaras la compra con granos de cacao? 🍫",
+ "descripcion": "En el México antiguo el dinero crecía en los árboles. Y sí: también había quien lo falsificaba.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#mexico",
+  "#chocolate",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cacao",
+  "un tomate",
+  "tres granos",
+  "cien granos",
+  "falsificadores"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿PAGAR CON CACAO?",
+  "emojis": [
+   "🍫",
+   "💰"
+  ]
+ },
+ "nota_veracidad": "El cacao se usó como moneda en Mesoamérica antes y después de la llegada de los españoles. Los precios proceden de una lista de Tlaxcala de 1545, ya en época colonial; las fuentes que la citan no coinciden en todo (la pava aparece a 100 granos y el pavo a 200), por eso se dice \"unos cien\". Las falsificaciones, con cáscaras vaciadas y rellenadas, están documentadas. Humboldt recogió que aún se usaban granos como calderilla hacia 1800. La escena de la compra es una recreación.",
+ "fuentes": [
+  "Biblioteca de la Universidad de Cornell, \"Chocolate: Food of the Gods\", \"When money grew on trees\"",
+  "World History Encyclopedia, \"Chocolate in Mesoamerica\"",
+  "Giráldez, A., \"Cacao Beans in Colonial Mexico\", en Money in the Pre-Industrial World"
+ ],
+ "claves": [
+  "cacao",
+  "un tomate",
+  "tres granos",
+  "cien granos",
+  "falsificadores"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tuvieras que pagar la compra con granos de cacao?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍫",
+    "💰"
+   ]
+  },
+  {
+   "texto": "Abres la cartera y no hay billetes. Hay semillas. Y huele de maravilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "👛",
+    "🍫"
+   ],
+   "rotulo": "Dinero con aroma",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "No es fantasía. En Tlaxcala, México, hubo una lista de precios en cacao en mil quinientos cuarenta y cinco.",
+   "tipo": "fecha",
+   "anio": "1545",
+   "emojis": [
+    "📜"
+   ],
+   "rotulo": "Precios en cacao"
+  },
+  {
+   "texto": "Un tomate grande: un grano. Un aguacate maduro: otro. Un huevo de pava: tres.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍅",
+     "1 grano"
+    ],
+    [
+     "🥑",
+     "1 grano"
+    ],
+    [
+     "🥚",
+     "3 granos"
+    ]
+   ]
+  },
+  {
+   "texto": "¿Y la pava entera? Unos cien granos. Hoy toca aguacate.",
+   "tipo": "sello",
+   "emojis": [
+    "🦃",
+    "💸"
+   ],
+   "sello": "¡QUÉ CARO!",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "El problema: cada taza de chocolate es dinero que te bebes.",
+   "tipo": "emoji",
+   "emojis": [
+    "☕",
+    "💰"
+   ],
+   "rotulo": "Beberse el sueldo",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y ahorrar tampoco es fácil: los granos se estropean y a los ratones les encantan.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐭",
+    "🍫"
+   ],
+   "rotulo": "Ladrón de bancos",
+   "fondo": "casa"
+  },
+  {
+   "texto": "¿Trampas? Claro. Los falsificadores vaciaban las cáscaras y las rellenaban, por ejemplo, con arena.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕵️",
+    "🏜️"
+   ],
+   "rotulo": "Cacao falso",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que el tendero miraría bien cada grano antes de darte tus tomates.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔍",
+    "🍅"
+   ],
+   "rotulo": "A ver, a ver",
+   "fondo": "pueblo",
+   "personajes": [
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y funcionó durante siglos: hacia mil ochocientos todavía servía como calderilla.",
+   "tipo": "sello",
+   "emojis": [
+    "🍫",
+    "⏳"
+   ],
+   "sello": "¡SIGLOS!",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Al final, el dinero sí crecía en los árboles. Dime: ¿tú lo gastarías o te lo comerías?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🍫"
+   ],
+   "rotulo": "¿Gastar o comer?",
+   "fondo": "bosque",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

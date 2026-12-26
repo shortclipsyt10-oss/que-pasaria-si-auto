@@ -1,0 +1,174 @@
+{
+ "id": "202-si-el-dia-durara-48-horas",
+ "titulo": "¿Qué pasaría si el día durara 48 horas? ⏰",
+ "descripcion": "El doble de horas para todo... menos para tu cuerpo, que no se deja engañar. Y la Luna ya está en ello.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#tiempo",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cuarenta y ocho horas",
+  "ciento ochenta y tres días",
+  "reloj interno",
+  "dieciocho horas",
+  "Luna"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿48 HORAS?",
+  "emojis": [
+   "⏰",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Es un experimento mental: la Tierra giraría a la mitad de velocidad. El año duraría lo mismo, con unos 183 días de 48 horas. Que los días serían más calurosos y las noches más frías es una consecuencia física general; cuánto cambiaría depende de nubes, viento y océanos. El reloj interno humano tiene un periodo medio de 24,18 horas (Czeisler et al., 1999) y en ese estudio no se adaptó a días de 28 horas. Hace 1.400 millones de años el día duraba algo más de 18 horas. Con un frenado de unos 1,8 milisegundos por siglo, llegar a 48 horas llevaría unos 4.800 millones de años; es una extrapolación simple, porque el ritmo cambia con el tiempo, y para entonces el Sol estará cerca del final de su vida actual.",
+ "fuentes": [
+  "Czeisler, C. A. et al. (1999), Science 284",
+  "Meyers, S. R. y Malinverno, A. (2018), PNAS 115",
+  "Stephenson, F. R., Morrison, L. V. y Hohenkerk, C. Y. (2016), Proc. R. Soc. A 472"
+ ],
+ "claves": [
+  "cuarenta y ocho horas",
+  "ciento ochenta y tres días",
+  "reloj interno",
+  "dieciocho horas",
+  "Luna"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si el día durara cuarenta y ocho horas?",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "🌞"
+   ],
+   "rotulo": "¡El doble!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "La Tierra empieza a girar a la mitad de velocidad. Por fin tienes tiempo para todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📚",
+    "🎮"
+   ],
+   "rotulo": "¡Qué maravilla!",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero el Sol tarda unas veinticuatro horas en ponerse. Tardes eternas y muy calurosas.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🥵"
+   ],
+   "rotulo": "¿Aún es de día?",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y después, otras veinticuatro de noche, mucho más fría que ahora.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🥶"
+   ],
+   "rotulo": "Noche doble",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "El año duraría lo mismo, pero el calendario tendría solo ciento ochenta y tres días.",
+   "tipo": "numero",
+   "valor": "183",
+   "unidad": "días al año",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Medio calendario"
+  },
+  {
+   "texto": "¿Y dormir? Tu cuerpo lleva un reloj interno, y marca unas veinticuatro horas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧠",
+    "⏰"
+   ],
+   "rotulo": "Tictac",
+   "fondo": "casa",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "En un laboratorio probaron con días de veintiocho horas. El reloj interno no se adaptó.",
+   "tipo": "sello",
+   "emojis": [
+    "😴",
+    "⏰"
+   ],
+   "sello": "¡NI CON 28!",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Seguramente acabarías durmiendo dos veces al día: una siesta con pijama y todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛌",
+    "😴"
+   ],
+   "rotulo": "Siesta oficial",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Y ojo: el día ya se está alargando. La Luna frena la Tierra con las mareas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🌕"
+   ],
+   "rotulo": "¡Pillada!",
+   "fondo": "luna"
+  },
+  {
+   "texto": "Hace mil cuatrocientos millones de años, un día duraba unas dieciocho horas.",
+   "tipo": "numero",
+   "valor": "18",
+   "unidad": "horas",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "Días cortitos"
+  },
+  {
+   "texto": "A este ritmo, para cuarenta y ocho faltan casi cinco mil millones de años. Paciencia.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏳",
+    "🐌"
+   ],
+   "rotulo": "Ya casi",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

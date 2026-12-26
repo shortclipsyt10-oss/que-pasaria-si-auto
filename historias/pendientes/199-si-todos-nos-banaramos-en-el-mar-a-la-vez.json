@@ -1,0 +1,176 @@
+{
+ "id": "199-si-todos-nos-banaramos-en-el-mar-a-la-vez",
+ "titulo": "¿Qué pasaría si todos nos bañáramos en el mar a la vez? 🏖️",
+ "descripcion": "Ocho mil millones de personas al agua. ¿Se desborda el mar? La respuesta es ridículamente pequeña.",
+ "hashtags": [
+  "#quepasariasi",
+  "#mar",
+  "#humanidad",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "al agua",
+  "veintitrés personas",
+  "milésima de milímetro",
+  "mil piscinas olímpicas"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿TODOS AL AGUA?",
+  "emojis": [
+   "🌊",
+   "🏖️"
+  ]
+ },
+ "nota_veracidad": "Cálculo propio y aproximado. Con unos 8.200 millones de personas y unos 55 litros desplazados por persona (la media adulta es de 62 kg, y los niños pesan menos) salen unos 0,45 km³ de agua. Repartidos entre unos 361 millones de km² de océano, el nivel subiría en torno a 1,2 micras; un pelo mide unas 70. La costa mundial (unos 356.000 km según el CIA World Factbook) depende mucho de la escala con que se mida, así que los 23 bañistas por metro son orientativos, y se ignora que hay costas heladas o con acantilados. Lo del pis supone 0,3 litros por persona y piscinas olímpicas de 2.500 m³: unas 980.",
+ "fuentes": [
+  "Walpole, S. C. et al. (2012), \"The weight of nations\", BMC Public Health 12:439",
+  "CIA, The World Factbook: World (coastline)",
+  "NOAA NCEI, \"Volumes of the World's Oceans from ETOPO1\"",
+  "ONU, World Population Prospects 2024"
+ ],
+ "claves": [
+  "al agua",
+  "veintitrés personas",
+  "milésima de milímetro",
+  "mil piscinas olímpicas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todas las personas del mundo se bañaran en el mar a la vez?",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "🌊"
+   ],
+   "rotulo": "¡Todos al agua!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Suena un silbato y ocho mil millones de personas corren hacia la orilla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩴",
+    "🏊"
+   ],
+   "rotulo": "¡Tonto el último!",
+   "fondo": "playa",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Primer problema: la toalla. ¿Cabemos todos en la costa?",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "🤔"
+   ],
+   "rotulo": "¿Hay sitio?",
+   "fondo": "playa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Repartidos por todas las costas del planeta, tocaríamos a unas veintitrés personas por metro.",
+   "tipo": "numero",
+   "valor": "23",
+   "unidad": "personas por metro",
+   "emojis": [
+    "🏖️"
+   ],
+   "rotulo": "Codo con codo"
+  },
+  {
+   "texto": "Así que toca hacer filas. Con un metro cuadrado cada uno, bastaría una franja de veintitrés metros de ancho.",
+   "tipo": "emoji",
+   "emojis": [
+    "📏",
+    "🩳"
+   ],
+   "rotulo": "¡Pues sí cabemos!",
+   "fondo": "playa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y ahora, todos dentro. ¿Se desborda el mar? ¿Se inundan las ciudades?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "😱"
+   ],
+   "rotulo": "¿Tsunami?",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Pues no. El nivel subiría poco más de una milésima de milímetro.",
+   "tipo": "sello",
+   "emojis": [
+    "🌊",
+    "📏"
+   ],
+   "sello": "¡NI SE NOTA!",
+   "fondo": "playa"
+  },
+  {
+   "texto": "Eso es unas cincuenta veces menos que el grosor de un pelo.",
+   "tipo": "versus",
+   "emojis": [
+    "🌊",
+    "💇"
+   ],
+   "rotulos": [
+    "La subida",
+    "Un pelo"
+   ],
+   "rotulo": "Gana el pelo"
+  },
+  {
+   "texto": "Ahora la pregunta incómoda: ¿y si a todos se nos escapa el pis?",
+   "tipo": "emoji",
+   "emojis": [
+    "😳",
+    "💦"
+   ],
+   "rotulo": "Yo no he sido",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Serían unas mil piscinas olímpicas. Para el océano, una gotita.",
+   "tipo": "numero",
+   "valor": "1.000",
+   "unidad": "piscinas olímpicas",
+   "emojis": [
+    "🏊"
+   ],
+   "rotulo": "Aproximadamente"
+  },
+  {
+   "texto": "Al mar no lo llenamos ni entre todos. Eso sí: suerte encontrando tus chanclas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩴",
+    "🩴"
+   ],
+   "rotulo": "¿Y las mías?",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
