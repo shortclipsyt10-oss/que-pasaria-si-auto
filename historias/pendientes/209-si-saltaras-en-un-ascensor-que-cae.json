@@ -1,0 +1,183 @@
+{
+ "id": "209-si-saltaras-en-un-ascensor-que-cae",
+ "titulo": "¿Qué pasaría si saltaras justo a tiempo en un ascensor que cae? 🛗",
+ "descripcion": "El truco de las películas, puesto a prueba con física. Y la historia del hombre que mandó cortar su propia cuerda.",
+ "hashtags": [
+  "#quepasariasi",
+  "#fisica",
+  "#mitos",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "saltar",
+  "cincuenta",
+  "cuarenta",
+  "Elisha Otis",
+  "frenos"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿SALTAR TE SALVA?",
+  "emojis": [
+   "🛗",
+   "🤸"
+  ]
+ },
+ "nota_veracidad": "Caída libre ideal de 10 metros: √(2gh) da unos 14 m/s (50 km/h). Un salto muy bueno en reposo despega a unos 3 m/s (unos 10 km/h), que es lo máximo que se podría restar; el físico Christopher Baird obtiene cifras parecidas (de 31 a 25 millas por hora). En la práctica saltar flotando sería aún más difícil. El número de cables (de cuatro a ocho) y que uno suela bastar para sostener la cabina se refiere a ascensores de tracción habituales; los hidráulicos funcionan de otra forma. Sobre la demostración de Otis en Nueva York (1854), las fuentes difieren en si la cuerda se cortó con hacha o cuchillo. Si te quedas encerrado: botón de alarma y esperar.",
+ "fuentes": [
+  "Baird, C. S., West Texas A&M University, \"Science Questions with Surprising Answers\" (2012)",
+  "The Conversation (2018), \"If you're in a falling elevator, can you really save yourself by jumping?\"",
+  "ASME, \"Elisha Graves Otis\"",
+  "PBS, They Made America, \"Elisha Otis\""
+ ],
+ "claves": [
+  "saltar",
+  "cincuenta",
+  "cuarenta",
+  "Elisha Otis",
+  "frenos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si saltaras justo a tiempo en un ascensor que cae?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🛗",
+    "🤸"
+   ]
+  },
+  {
+   "texto": "Lo has visto en las películas: esperas, esperas... y saltar en el último segundo te salva.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎬",
+    "🍿"
+   ],
+   "rotulo": "Plan maestro",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Vamos a hacer la cuenta. Un ascensor imaginario cae diez metros, sin frenos ni nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛗",
+    "⬇️"
+   ],
+   "rotulo": "Solo en la pizarra",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Llegaría abajo a unos cincuenta kilómetros por hora.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "kilómetros por hora",
+   "emojis": [
+    "🛗"
+   ],
+   "rotulo": "Como un coche"
+  },
+  {
+   "texto": "Tú saltas con todas tus fuerzas. Un salto buenísimo resta unos diez.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤸",
+    "💪"
+   ],
+   "rotulo": "¡Hop!",
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así que llegas a cuarenta. Y encima te das con el techo.",
+   "tipo": "sello",
+   "emojis": [
+    "🤕",
+    "📐"
+   ],
+   "sello": "¡MAL PLAN!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Además, estarías flotando: casi no tendrías suelo en el que apoyarte.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "👟"
+   ],
+   "rotulo": "¿Y el suelo?",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Ahora, la buena noticia. Muchos ascensores cuelgan de cuatro a ocho cables, y suele bastar con uno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛗",
+    "✅"
+   ],
+   "rotulo": "Cables de sobra",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Y si fallaran todos? Lo resolvió Elisha Otis en Nueva York.",
+   "tipo": "fecha",
+   "anio": "1854",
+   "emojis": [
+    "🗽"
+   ],
+   "rotulo": "El gran truco"
+  },
+  {
+   "texto": "Se subió a una plataforma, bien alto, y mandó cortar la cuerda. El público gritó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪓",
+    "😱"
+   ],
+   "rotulo": "¡Está loco!",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Bajó unos centímetros y los frenos la clavaron. Tu ascensor lleva un heredero de ese invento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛑",
+    "🎩"
+   ],
+   "rotulo": "Todo a salvo",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

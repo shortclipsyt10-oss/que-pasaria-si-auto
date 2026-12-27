@@ -1,0 +1,178 @@
+{
+ "id": "206-si-lloviera-en-todo-el-planeta-a-la-vez",
+ "titulo": "¿Qué pasaría si lloviera en todo el planeta a la vez? 🌧️",
+ "descripcion": "Exprimimos el cielo entero hasta la última gota. ¿Se inunda el mundo? Saca una regla, no una barca.",
+ "hashtags": [
+  "#quepasariasi",
+  "#lluvia",
+  "#tierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "última gota",
+  "dos centímetros y medio",
+  "lago Baikal",
+  "nueve días",
+  "vapor"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿LLUEVE EN TODO EL MUNDO?",
+  "emojis": [
+   "🌧️",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "El USGS calcula que la atmósfera guarda unos 12.900 km³ de agua y que, si cayera toda a la vez, cubriría el planeta con unos 2,5 cm. Es una media: el aire tropical guarda bastante más y el polar muy poco. El lago Baikal tiene unos 23.600 km³. La reposición en unos nueve días sale de que por la atmósfera pasan unos 495.000 km³ al año (NASA), casi 40 renovaciones anuales. Que caiga todo a la vez es físicamente imposible, y los efectos posteriores (cielo sin nubes, noches más frías) son un razonamiento cualitativo a partir del papel del vapor de agua como gas de efecto invernadero.",
+ "fuentes": [
+  "USGS Water Science School, \"The Atmosphere and the Water Cycle\"",
+  "USGS, \"How Much Water is There on Earth?\"",
+  "NASA Earth Observatory, \"The Water Cycle\"",
+  "NASA, \"Steamy Relationships: How Atmospheric Water Vapor Amplifies Earth's Greenhouse Effect\""
+ ],
+ "claves": [
+  "última gota",
+  "dos centímetros y medio",
+  "lago Baikal",
+  "nueve días",
+  "vapor"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si lloviera en todo el planeta a la vez?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "☔"
+   ],
+   "rotulo": "¡Paraguas!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Alguien exprime el cielo como una esponja, hasta la última gota.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧽",
+    "💦"
+   ],
+   "rotulo": "¡A escurrir!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Llueve en tu calle, en el Sáhara y en medio del océano. No se libra nadie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌧️",
+    "🐪"
+   ],
+   "rotulo": "¿Lluvia? ¿Aquí?",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Tú, por si acaso, ya estás inflando la barca.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛶",
+    "🌧️"
+   ],
+   "rotulo": "Hombre prevenido",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Para de llover y mides el agua. Dos centímetros y medio.",
+   "tipo": "numero",
+   "valor": "2,5",
+   "unidad": "centímetros de agua",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "¿Ya está?"
+  },
+  {
+   "texto": "Ni diluvio ni barca. Te llega, con suerte, al tobillo de un pato.",
+   "tipo": "sello",
+   "emojis": [
+    "🦆",
+    "💧"
+   ],
+   "sello": "¡QUÉ CHASCO!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Toda el agua del aire es más o menos la mitad del lago Baikal.",
+   "tipo": "versus",
+   "emojis": [
+    "☁️",
+    "🏞️"
+   ],
+   "rotulos": [
+    "Todo el cielo",
+    "Un solo lago"
+   ],
+   "rotulo": "Gana el lago"
+  },
+  {
+   "texto": "Pero ahora mira arriba: ni una nube. Has dejado el aire completamente seco.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "👀"
+   ],
+   "rotulo": "Cielo vacío",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Y el vapor de agua es la manta del planeta. Sin él, las noches serían, probablemente, mucho más frías.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥶",
+    "🧣"
+   ],
+   "rotulo": "¿Y la manta?",
+   "fondo": "noche",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Tranquilo: el mar se pone a trabajar. Sube vapor, nacen nubes y vuelta a empezar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "☁️"
+   ],
+   "rotulo": "Turno de noche",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Al ritmo normal, el cielo se rellena en unos nueve días. Justo cuando acabas de tender la ropa.",
+   "tipo": "emoji",
+   "emojis": [
+    "👕",
+    "🌧️"
+   ],
+   "rotulo": "Siempre igual",
+   "fondo": "pueblo",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "207-si-te-aguantaras-los-pedos",
+ "titulo": "¿Qué pasaría si te aguantaras todos los pedos? 💨",
+ "descripcion": "Todos lo hemos hecho en un ascensor. Lo que nadie te contó es por dónde pueden salir después.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "catorce veces",
+  "tres cuartos de litro",
+  "bacterias",
+  "sangre",
+  "pulmones"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI TE LOS AGUANTAS?",
+  "emojis": [
+   "💨",
+   "😳"
+  ]
+ },
+ "nota_veracidad": "Las veces al día (de 8 a 14 de media, y hasta 25 se considera normal) son del NIDDK. El volumen, de 476 a 1.491 ml en 24 horas con mediana de 705 ml, viene de un estudio con solo diez voluntarios que además comían alubias (Tomlin et al., 1991). Parte del gas intestinal pasa a la sangre y se exhala: en eso se basan las pruebas de hidrógeno en el aliento. No es un \"pedo por la boca\": sale mezclado con el aire y sin apenas olor. Cuánto gas sigue ese camino al aguantarse varía y no se da cifra. Aguantarse de vez en cuando suele dar solo molestias; quien tenga dolor o hinchazón persistente debe consultar a un médico.",
+ "fuentes": [
+  "NIDDK, \"Symptoms & Causes of Gas in the Digestive Tract\"",
+  "Tomlin, J., Lowis, C. y Read, N. W. (1991), \"Investigation of normal flatus production in healthy volunteers\", Gut 32: 665-669",
+  "Collins, C. (University of Newcastle), The Conversation, sobre qué ocurre al aguantarse los gases"
+ ],
+ "claves": [
+  "catorce veces",
+  "tres cuartos de litro",
+  "bacterias",
+  "sangre",
+  "pulmones"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te aguantaras todos los pedos?",
+   "tipo": "pregunta",
+   "emojis": [
+    "💨",
+    "😳"
+   ]
+  },
+  {
+   "texto": "Estás en un ascensor lleno. Notas que viene uno. Decides ser un héroe.",
+   "tipo": "emoji",
+   "emojis": [
+    "😬",
+    "🛗"
+   ],
+   "rotulo": "Aguanta, campeón",
+   "fondo": "ciudad",
+   "personajes": [
+    "chico",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Lo normal es soltar gases entre ocho y catorce veces al día. Sí, tú también.",
+   "tipo": "numero",
+   "valor": "14",
+   "unidad": "veces al día",
+   "emojis": [
+    "💨"
+   ],
+   "rotulo": "Y tu abuela"
+  },
+  {
+   "texto": "En un estudio con voluntarios y muchas alubias, salió casi tres cuartos de litro diario.",
+   "tipo": "emoji",
+   "emojis": [
+    "🫘",
+    "🧪"
+   ],
+   "rotulo": "Ciencia valiente",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Quién los fabrica? Sobre todo, tus bacterias, mientras celebran un banquete con tu comida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦠",
+    "🥦"
+   ],
+   "rotulo": "¡Fiesta abajo!",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Así que cierras la puerta. Primero, la barriga se hincha y protesta.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "😖"
+   ],
+   "rotulo": "Grrrr",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero el gas es listo y busca otra salida. Una parte atraviesa la pared del intestino.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🚪"
+   ],
+   "rotulo": "Plan B",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Pasa a la sangre, viaja por tu cuerpo y llega a los pulmones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🩸",
+    "🫁"
+   ],
+   "rotulo": "Próxima parada",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y entonces lo echas al respirar. Por la boca. Hablando con tu jefe.",
+   "tipo": "sello",
+   "emojis": [
+    "👄",
+    "💨"
+   ],
+   "sello": "¡SORPRESA!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Calma: sale poquito a poco y casi sin olor. Nadie se entera.",
+   "tipo": "emoji",
+   "emojis": [
+    "😌",
+    "👃"
+   ],
+   "rotulo": "Crimen perfecto",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Y el resto? Ese esperará a que te relajes. Normalmente, en clase de yoga.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧘",
+    "💥"
+   ],
+   "rotulo": "Namasté",
+   "fondo": "casa",
+   "personajes": [
+    "mujer",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

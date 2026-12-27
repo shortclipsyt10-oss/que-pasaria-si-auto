@@ -1,0 +1,192 @@
+{
+ "id": "205-si-todos-plantaramos-un-arbol-hoy",
+ "titulo": "¿Qué pasaría si todos plantáramos un árbol hoy? 🌳",
+ "descripcion": "Ocho mil millones de personas con una pala. ¿Salvamos el planeta en una tarde? La cuenta te va a sorprender.",
+ "hashtags": [
+  "#quepasariasi",
+  "#arboles",
+  "#humanidad",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "un árbol",
+  "Austria",
+  "seis meses",
+  "dos días",
+  "tres billones"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿UN ÁRBOL CADA UNO?",
+  "emojis": [
+   "🌳",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Cálculo propio con unos 8.200 millones de personas. Crowther et al. (2015) estiman 3,04 billones de árboles y una pérdida bruta de más de 15.000 millones al año; no descuenta los que vuelven a crecer. 8.200 / 15.000 millones equivale a unos seis meses y medio. El terreno supone unos 1.000 árboles por hectárea (82.000 km²; Austria tiene unos 84.000). Lo del CO₂ usa una cifra orientativa de 22 kg por árbol adulto y año (Agencia Europea de Medio Ambiente), que varía mucho según especie y clima, frente a unos 37.000 millones de toneladas anuales de emisiones fósiles: menos de dos días. Se supone que todos sobreviven, y en la realidad muchos plantones mueren.",
+ "fuentes": [
+  "Crowther, T. W. et al. (2015), \"Mapping tree density at a global scale\", Nature 525: 201-205",
+  "Agencia Europea de Medio Ambiente, \"Forests, health and climate change\"",
+  "Global Carbon Project, Global Carbon Budget 2024",
+  "ONU, World Population Prospects 2024"
+ ],
+ "claves": [
+  "un árbol",
+  "Austria",
+  "seis meses",
+  "dos días",
+  "tres billones"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todas las personas del mundo plantaran un árbol hoy?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🌱"
+   ],
+   "rotulo": "¡Todos con la pala!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Son las nueve de la mañana. Ocho mil millones de personas salen de casa con un arbolito.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🪣"
+   ],
+   "rotulo": "¿Quién trae el agua?",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Primer problema: ¿dónde los ponemos? En una maceta no van a caber.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪴",
+    "🤔"
+   ],
+   "rotulo": "Muy justo",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Bien repartidos, llenarían un bosque casi tan grande como Austria.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🌲"
+   ],
+   "rotulo": "Un país entero",
+   "fondo": "bosque",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Suena enorme. Pero en la Tierra ya hay unos tres billones de árboles.",
+   "tipo": "versus",
+   "emojis": [
+    "🌱",
+    "🌳"
+   ],
+   "rotulos": [
+    "Los de hoy",
+    "Los que ya hay"
+   ],
+   "rotulo": "Pequeña diferencia"
+  },
+  {
+   "texto": "Tocamos a más de trescientos cincuenta por cabeza. Saluda a los tuyos.",
+   "tipo": "numero",
+   "valor": "350",
+   "unidad": "árboles por persona",
+   "emojis": [
+    "🌳"
+   ],
+   "rotulo": "Y sin regarlos"
+  },
+  {
+   "texto": "Ahora, la mala noticia. Cada año perdemos unos quince mil millones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪵",
+    "📉"
+   ],
+   "rotulo": "Uy",
+   "fondo": "bosque",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que nuestra plantación mundial solo compensaría unos seis meses.",
+   "tipo": "sello",
+   "emojis": [
+    "📅",
+    "🌳"
+   ],
+   "sello": "¡MEDIO AÑO!",
+   "fondo": "campo"
+  },
+  {
+   "texto": "¿Y el aire? Ya adultos, en un año absorberían, más o menos, lo que emitimos en menos de dos días.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🏭"
+   ],
+   "rotulo": "Se hace corto",
+   "fondo": "ciudad",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Entonces, ¿no sirve? Claro que sí: dan sombra, frenan el agua y alojan a media fauna del barrio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐿️",
+    "🐦"
+   ],
+   "rotulo": "Vecinos nuevos",
+   "fondo": "bosque",
+   "personajes": [
+    "chica",
+    "oso"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La trampa es hacerlo un solo día. Y cuidar los que ya están de pie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "💚"
+   ],
+   "rotulo": "Ese es el truco",
+   "fondo": "bosque",
+   "personajes": [
+    "anciano",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

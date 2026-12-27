@@ -1,0 +1,187 @@
+{
+ "id": "208-si-subieras-a-toda-la-humanidad-a-una-bascula",
+ "titulo": "¿Qué pasaría si subieras a toda la humanidad a una báscula? ⚖️",
+ "descripcion": "Pesamos a los ocho mil millones de humanos y luego a los animales. El resultado de los perros es una locura.",
+ "hashtags": [
+  "#quepasariasi",
+  "#humanidad",
+  "#animales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "trescientos noventa millones",
+  "ganado",
+  "mamíferos salvajes",
+  "perros",
+  "gatos"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿CUÁNTO PESAMOS TODOS?",
+  "emojis": [
+   "⚖️",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Las cifras son estimaciones de Greenspoon et al. (2023): humanos, unos 390 millones de toneladas; mamíferos domésticos, unos 630; mamíferos salvajes terrestres, unos 20 (con un margen amplio, de 13 a 38); perros, unos 20; gatos, unos 2, casi el doble que los elefantes africanos de sabana. No se cuentan aves, peces ni insectos. Repartir 20 millones de toneladas entre todos da unos 3 kg por persona, según los propios autores. La comparación con la Tierra (5,97 × 10²⁴ kg) es un cálculo propio: unos 15 billones de veces la humanidad.",
+ "fuentes": [
+  "Greenspoon, L. et al. (2023), \"The global biomass of wild mammals\", PNAS 120(10): e2204892120",
+  "Weizmann Institute of Science, \"The Weight of Responsibility: Biomass of Livestock Dwarfs That of Wild Mammals\"",
+  "NASA, Earth Fact Sheet"
+ ],
+ "claves": [
+  "trescientos noventa millones",
+  "ganado",
+  "mamíferos salvajes",
+  "perros",
+  "gatos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si subieras a toda la humanidad a una báscula?",
+   "tipo": "emoji",
+   "emojis": [
+    "⚖️",
+    "🧍"
+   ],
+   "rotulo": "¿Quién va primero?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Ocho mil millones de personas suben a la vez. Algunos se quitan los zapatos, por si ayuda.",
+   "tipo": "emoji",
+   "emojis": [
+    "👟",
+    "⚖️"
+   ],
+   "rotulo": "Eso no cuenta",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Resultado: unos trescientos noventa millones de toneladas.",
+   "tipo": "numero",
+   "valor": "390.000.000",
+   "unidad": "toneladas",
+   "emojis": [
+    "⚖️"
+   ],
+   "rotulo": "Desayunados"
+  },
+  {
+   "texto": "Parece una barbaridad. La Tierra ni se entera: pesa unos quince billones de veces más.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "😴"
+   ],
+   "rotulo": "¿Decías algo?",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ahora bajamos nosotros y suben los animales. Primero, el ganado: vacas, cerdos, ovejas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "🐖",
+    "🐑"
+   ],
+   "rotulo": "¡Con cuidado!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Más de seiscientos millones de toneladas. Nos ganan de paliza.",
+   "tipo": "versus",
+   "emojis": [
+    "🐄",
+    "🧍"
+   ],
+   "rotulos": [
+    "Ganado",
+    "Humanos"
+   ],
+   "rotulo": "Muuucho más"
+  },
+  {
+   "texto": "Turno de los mamíferos salvajes de tierra: ciervos, leones, elefantes, jabalíes. Todos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦌",
+    "🦁",
+    "🐘"
+   ],
+   "rotulo": "¡Que no falte nadie!",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Solo unos veinte millones de toneladas. Unos tres kilos por cada humano.",
+   "tipo": "numero",
+   "valor": "20.000.000",
+   "unidad": "toneladas",
+   "emojis": [
+    "🦌"
+   ],
+   "rotulo": "¿Nada más?"
+  },
+  {
+   "texto": "Y ahora agárrate: los perros del mundo, ellos solos, pesan más o menos lo mismo.",
+   "tipo": "sello",
+   "emojis": [
+    "🐕",
+    "🐾"
+   ],
+   "sello": "¡GUAU!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Hasta los gatos domésticos pesan casi el doble que todos los elefantes de la sabana africana.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🐘"
+   ],
+   "rotulo": "Lo sabía, dice el gato",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Son estimaciones, pero el mensaje es claro: lo salvaje es poquísimo. Merece la pena cuidarlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦌",
+    "💚"
+   ],
+   "rotulo": "Peso pluma",
+   "fondo": "bosque",
+   "personajes": [
+    "nino",
+    "oso"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

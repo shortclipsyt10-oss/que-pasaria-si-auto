@@ -1,0 +1,190 @@
+{
+ "id": "210-si-nadie-pudiera-mentir-durante-un-dia",
+ "titulo": "¿Qué pasaría si nadie pudiera mentir durante un día? 🤥",
+ "descripcion": "Veinticuatro horas de sinceridad total. La ciencia ha contado nuestras mentiras, y casi todas son de unos pocos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#psicologia",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "mentir",
+  "dos al día",
+  "seis de cada diez",
+  "cinco por ciento",
+  "juguete"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿UN DÍA SIN MENTIR?",
+  "emojis": [
+   "🤥",
+   "🤐"
+  ]
+ },
+ "nota_veracidad": "La situación es inventada y las escenas del día son humor. Los datos: DePaulo et al. (1996) pidieron a voluntarios anotar sus mentiras en un diario; los estudiantes registraron unas dos al día y el resto de participantes, una. Eran muestras pequeñas de Estados Unidos y mentiras declaradas por ellos mismos. Serota, Levine y Boster (2010), con mil adultos estadounidenses, hallaron que el 60 % decía no haber mentido en el día y que cerca de la mitad de las mentiras venía del 5 % de las personas. En los experimentos de Evans y Lee (2013) los niños mienten sobre si han mirado un juguete, y lo hacen más cuanto mayores son. El final es especulación.",
+ "fuentes": [
+  "DePaulo, B. M. et al. (1996), \"Lying in everyday life\", Journal of Personality and Social Psychology 70: 979-995",
+  "Serota, K. B., Levine, T. R. y Boster, F. J. (2010), \"The Prevalence of Lying in America\", Human Communication Research 36: 2-25",
+  "Evans, A. D. y Lee, K. (2013), \"Emergence of lying in very young children\", Developmental Psychology 49: 1958-1963"
+ ],
+ "claves": [
+  "mentir",
+  "dos al día",
+  "seis de cada diez",
+  "cinco por ciento",
+  "juguete"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si nadie pudiera mentir durante un día entero?",
+   "tipo": "emoji",
+   "emojis": [
+    "🤥",
+    "🤐"
+   ],
+   "rotulo": "Ay, ay, ay",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Ocho de la mañana. Tu amiga estrena corte de pelo y te pregunta qué tal.",
+   "tipo": "emoji",
+   "emojis": [
+    "💇",
+    "😬"
+   ],
+   "rotulo": "Peligro",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Abres la boca y sale la verdad: pareces una alcachofa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "😳"
+   ],
+   "rotulo": "¡Se me escapó!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "En la oficina nadie estaba en un atasco. Todos se quedaron dormidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "🚗"
+   ],
+   "rotulo": "Misterio resuelto",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Tanto mentimos? En un estudio, los estudiantes anotaron unas dos al día.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "mentiras al día",
+   "emojis": [
+    "📓"
+   ],
+   "rotulo": "Las que confesaron"
+  },
+  {
+   "texto": "Pero hay sorpresa. En otra encuesta, seis de cada diez adultos no habían mentido en todo el día.",
+   "tipo": "emoji",
+   "emojis": [
+    "😇",
+    "📋"
+   ],
+   "rotulo": "Bien por ellos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Casi la mitad de las mentiras salía de el cinco por ciento de la gente.",
+   "tipo": "sello",
+   "emojis": [
+    "🤥",
+    "🏆"
+   ],
+   "sello": "¡PROFESIONALES!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Y empezamos pronto: hay niños de tres años que miran el juguete prohibido y juran que no.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧸",
+    "👀"
+   ],
+   "rotulo": "Yo no he sido",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ]
+  },
+  {
+   "texto": "Volvamos a tu día. Por la noche, tu abuela pregunta si te gustó su sopa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍲",
+    "👵"
+   ],
+   "rotulo": "No, por favor",
+   "fondo": "casa",
+   "personajes": [
+    "mujer",
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Silencio. Probablemente ahí descubriríamos que algunas mentirijillas son solo cariño mal disfrazado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤐",
+    "💛"
+   ],
+   "rotulo": "Con amor",
+   "fondo": "casa",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "¿Tú sobrevivirías a ese día? Cuéntalo en los comentarios. Sin mentir.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "🤞"
+   ],
+   "rotulo": "La verdad, ¿eh?",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
