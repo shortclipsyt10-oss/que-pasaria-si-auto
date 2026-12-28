@@ -1,0 +1,174 @@
+{
+ "id": "211-si-desapareciera-la-capa-de-ozono",
+ "titulo": "¿Qué pasaría si desapareciera la capa de ozono? 🧴",
+ "descripcion": "La Tierra lleva puesta una crema solar invisible. Casi la perdemos, y esta vez la historia acaba bien.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#nasa",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "capa de ozono",
+  "tres milímetros",
+  "cinco minutos",
+  "dos tercios",
+  "dos mil sesenta y seis"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI SE VA EL OZONO?",
+  "emojis": [
+   "🌍",
+   "🧴"
+  ]
+ },
+ "nota_veracidad": "Los tres milímetros son la equivalencia habitual de 300 unidades Dobson: el grosor que tendría todo el ozono de la columna a la presión y temperatura del suelo; en realidad está muy repartido en la estratosfera. Los datos de 2065 vienen de una simulación de la NASA (Newman et al., 2009) con los CFC creciendo un 3 % al año: se perderían unos dos tercios del ozono, no todo, y en verano en latitudes medias, como Washington, la piel se quemaría en unos cinco minutos. La desaparición total es una hipótesis: el efecto sobre plantas y plancton se cuenta de forma cualitativa. La recuperación hacia 2040 (media casi global), 2045 (Ártico) y 2066 (Antártida) es la previsión de la OMM y el PNUMA si se mantienen las políticas actuales. El Protocolo de Montreal se firmó en 1987.",
+ "fuentes": [
+  "Newman, P. A. et al. (2009), \"What would have happened to the ozone layer if chlorofluorocarbons (CFCs) had not been regulated?\", Atmospheric Chemistry and Physics 9: 2113-2128",
+  "NASA Earth Observatory, \"The World We Avoided by Protecting the Ozone Layer\"",
+  "OMM y PNUMA (2022), Scientific Assessment of Ozone Depletion"
+ ],
+ "claves": [
+  "capa de ozono",
+  "tres milímetros",
+  "cinco minutos",
+  "dos tercios",
+  "dos mil sesenta y seis"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si desapareciera la capa de ozono?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧴",
+    "☀️"
+   ],
+   "rotulo": "¡Mi crema!",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "El ozono es la crema solar de la Tierra. Y es ridículamente fina.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧴",
+    "😎"
+   ],
+   "rotulo": "Factor planeta",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Si la bajaras al suelo y la aplastaras, mediría unos tres milímetros.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "milímetros",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "Todo tu escudo"
+  },
+  {
+   "texto": "Primer minuto sin ella: el cielo sigue igual de azul. Nadie nota nada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏖️",
+    "😌"
+   ],
+   "rotulo": "Todo tranquilo",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Pero los rayos ultravioleta entran sin llamar a la puerta.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🚪"
+   ],
+   "rotulo": "¡Hola, hola!",
+   "fondo": "playa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "La NASA simuló perder dos tercios del ozono: en verano te quemarías en unos cinco minutos.",
+   "tipo": "numero",
+   "valor": "5",
+   "unidad": "minutos al sol",
+   "emojis": [
+    "🦞"
+   ],
+   "rotulo": "Modo langosta"
+  },
+  {
+   "texto": "Sin nada de ozono, sería aún peor. Comerías el helado de noche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍦",
+    "🌙"
+   ],
+   "rotulo": "Nuevo horario",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Las plantas y el plancton lo pasarían fatal. Y de ellos come casi todo el mundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌱",
+    "🦐"
+   ],
+   "rotulo": "Menú en peligro",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Lo increíble es que íbamos hacia ahí, por culpa de los gases de aerosoles y neveras.",
+   "tipo": "sello",
+   "emojis": [
+    "🧊",
+    "💨"
+   ],
+   "sello": "¡CASI!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Pero los países se pusieron de acuerdo y firmaron dejar de usarlos.",
+   "tipo": "fecha",
+   "anio": "1987",
+   "emojis": [
+    "🤝"
+   ],
+   "rotulo": "Protocolo de Montreal"
+  },
+  {
+   "texto": "Y funciona. Hacia dos mil sesenta y seis, hasta el agujero de la Antártida estaría curado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐧",
+    "🩹"
+   ],
+   "rotulo": "¡Bien hecho!",
+   "fondo": "nieve",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

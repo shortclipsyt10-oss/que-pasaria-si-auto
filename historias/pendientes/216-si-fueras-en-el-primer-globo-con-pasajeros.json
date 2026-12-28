@@ -1,0 +1,170 @@
+{
+ "id": "216-si-fueras-en-el-primer-globo-con-pasajeros",
+ "titulo": "¿Qué pasaría si viajaras en el primer globo con pasajeros de la historia? 🎈",
+ "descripcion": "Versalles, mil setecientos ochenta y tres. Tus compañeros de vuelo son una oveja, un pato y un gallo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "primer globo",
+  "una oveja, un pato y un gallo",
+  "ocho minutos",
+  "quinientos metros",
+  "dos meses"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿VUELAS CON UNA OVEJA?",
+  "emojis": [
+   "🎈",
+   "🐑"
+  ]
+ },
+ "nota_veracidad": "La demostración de los Montgolfier en Versalles fue el 19 de septiembre de 1783, ante Luis XVI, con una oveja, un pato y un gallo. Que tú vayas en la cesta es la parte inventada. El vuelo duró unos ocho minutos; la altura (unos 500 m) es una estimación y las fuentes dan entre 1,6 y algo más de 3 km de distancia. El ala dañada del gallo aparece en crónicas de la época; varios testigos culparon a una coz de la oveja antes de despegar. El palacio de Versalles cuenta que los animales acabaron en la casa de fieras real. El primer vuelo libre con personas fue el 21 de noviembre de 1783, con Pilâtre de Rozier y el marqués de Arlandes. El motivo de cada animal es la explicación tradicional.",
+ "fuentes": [
+  "Château de Versailles, \"First hot air balloon flight\"",
+  "Guinness World Records, \"First living creatures to take flight in a man-made craft\"",
+  "Smithsonian National Air and Space Museum, \"Sending Humans Aloft\" (2017)",
+  "Carta de Benjamin Franklin a Joseph Banks, 8 de octubre de 1783 (Founders Online)"
+ ],
+ "claves": [
+  "primer globo",
+  "una oveja, un pato y un gallo",
+  "ocho minutos",
+  "quinientos metros",
+  "dos meses"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si viajaras en el primer globo con pasajeros de la historia?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🎈",
+    "🐑"
+   ]
+  },
+  {
+   "texto": "Aterrizas en el palacio de Versalles. El rey de Francia espera, y hay una multitud.",
+   "tipo": "fecha",
+   "anio": "1783",
+   "emojis": [
+    "👑"
+   ],
+   "rotulo": "Versalles"
+  },
+  {
+   "texto": "Buscas tu asiento en la cesta. Está ocupado por una oveja, un pato y un gallo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐑",
+    "🦆",
+    "🐓"
+   ],
+   "rotulo": "Clase turista",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "No es broma: nadie sabía si allá arriba se podía respirar. Mejor preguntar a la oveja.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐑",
+    "❓"
+   ],
+   "rotulo": "Voluntaria",
+   "fondo": "palacio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "El pato era la trampa del experimento: él ya sabía volar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "😎"
+   ],
+   "rotulo": "Pan comido",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Encienden el fuego, el globo se hincha y... ¡arriba! El público se vuelve loco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔥",
+    "🎈"
+   ],
+   "rotulo": "¡Despegue!",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "reina",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Suben a unos quinientos metros de altura.",
+   "tipo": "numero",
+   "valor": "500",
+   "unidad": "metros",
+   "emojis": [
+    "🎈"
+   ],
+   "rotulo": "¡Beee!"
+  },
+  {
+   "texto": "Ocho minutos después, el globo baja suavemente en un bosque.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🌳"
+   ],
+   "rotulo": "Aterrizaje rural",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Todos vivos. El gallo tenía un ala dañada. ¿El viaje? No: una coz de la oveja.",
+   "tipo": "sello",
+   "emojis": [
+    "🐓",
+    "🐑"
+   ],
+   "sello": "¡CULPABLE!",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "El rey los premió con una casa en su colección de animales.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "🏡"
+   ],
+   "rotulo": "Jubilación real",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dos meses después volaron las primeras personas. Pero la primera clase la estrenó una oveja.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐑",
+    "🏅"
+   ],
+   "rotulo": "Capitana Beee",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

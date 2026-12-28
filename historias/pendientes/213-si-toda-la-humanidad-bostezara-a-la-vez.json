@@ -1,0 +1,183 @@
+{
+ "id": "213-si-toda-la-humanidad-bostezara-a-la-vez",
+ "titulo": "¿Qué pasaría si toda la humanidad bostezara a la vez? 🥱",
+ "descripcion": "Aviso: es casi imposible ver este video sin abrir la boca. Y hay una razón científica.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "bostezara",
+  "seis mil piscinas",
+  "veintiuno",
+  "enfriar el cerebro",
+  "contagia"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿BOSTEZAMOS TODOS?",
+  "emojis": [
+   "🥱",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "El bostezo mundial es imaginario. Los datos: en estudios de laboratorio suele contagiarse aproximadamente a la mitad de la gente o algo más, según el método (en un estudio de campo en Arizona fue el 34 %). Joly-Mascheroni et al. (2008) vieron bostezar a 21 de 29 perros tras ver bostezar a una persona; estudios posteriores hallaron efectos más débiles. Las ecografías de Reissland et al. (2012) muestran bostezos en fetos desde las 24 semanas. Que bostezar enfríe el cerebro es una hipótesis con apoyo experimental (Gallup), pero discutida. El cálculo del aire supone unos 2 litros por bostezo (orden de magnitud, cálculo propio) y 8.000 millones de personas: 16.000 millones de litros, unas 6.400 piscinas olímpicas de 2,5 millones de litros. Es una parte ínfima de la atmósfera.",
+ "fuentes": [
+  "Joly-Mascheroni, R. M., Senju, A. y Shepherd, A. J. (2008), \"Dogs catch human yawns\", Biology Letters 4: 446-448",
+  "Reissland, N., Francis, B. y Mason, J. (2012), \"Development of Fetal Yawn Compared with Non-Yawn Mouth Openings from 24-36 Weeks Gestation\", PLoS ONE 7: e50569",
+  "Gallup, A. C. y Eldakar, O. T. (2011), \"Contagious yawning and seasonal climate variation\", Frontiers in Evolutionary Neuroscience 3: 3"
+ ],
+ "claves": [
+  "bostezara",
+  "seis mil piscinas",
+  "veintiuno",
+  "enfriar el cerebro",
+  "contagia"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si toda la humanidad bostezara a la vez?",
+   "tipo": "emoji",
+   "emojis": [
+    "🥱",
+    "😴"
+   ],
+   "rotulo": "Uaaaah",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Tres, dos, uno... Ocho mil millones de bocas se abren de par en par.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥱",
+    "👄"
+   ],
+   "rotulo": "¡Aaaah!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Con unos dos litros de aire cada una, tragaríamos más de seis mil piscinas olímpicas.",
+   "tipo": "numero",
+   "valor": "6.400",
+   "unidad": "piscinas de aire",
+   "emojis": [
+    "🏊"
+   ],
+   "rotulo": "De un bocado"
+  },
+  {
+   "texto": "¿Se acaba el aire? Ni de lejos. La atmósfera ni se entera.",
+   "tipo": "sello",
+   "emojis": [
+    "🌬️",
+    "😌"
+   ],
+   "sello": "¡NADA!",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Lo divertido llega después, porque el bostezo se contagia. Suele bastar con verlo.",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "🥱"
+   ],
+   "rotulo": "¡Peligro!",
+   "fondo": "casa",
+   "personajes": [
+    "chica",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Un estudio probó con perros: veintiuno de veintinueve bostezaron al ver bostezar a una persona.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "🥱"
+   ],
+   "rotulo": "Guaaah",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ni los bebés se libran: bostezan ya dentro de la barriga.",
+   "tipo": "emoji",
+   "emojis": [
+    "👶",
+    "🥱"
+   ],
+   "rotulo": "Qué cansancio",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ]
+  },
+  {
+   "texto": "¿Y para qué sirve? Todavía se discute.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "📚"
+   ],
+   "rotulo": "Misterio",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Una idea es que ayuda a enfriar el cerebro, como el ventilador de un ordenador.",
+   "tipo": "duda",
+   "emojis": [
+    "🧠",
+    "❄️"
+   ],
+   "sello": "¿SERÁ ESO?",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Así que, después del gran bostezo, quizá tendríamos ocho mil millones de cabezas fresquitas.",
+   "tipo": "emoji",
+   "emojis": [
+    "😎",
+    "🧊"
+   ],
+   "rotulo": "Recién enfriadas",
+   "fondo": "playa",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Confiesa en los comentarios: ¿cuántas veces has bostezado ya?",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "🥱"
+   ],
+   "rotulo": "Te he visto",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

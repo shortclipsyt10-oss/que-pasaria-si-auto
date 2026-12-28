@@ -1,0 +1,183 @@
+{
+ "id": "214-si-tuvieras-pelo-por-todo-el-cuerpo",
+ "titulo": "¿Qué pasaría si tuvieras el cuerpo peludo como un chimpancé? 🦍",
+ "descripcion": "Mírate el brazo: tienes tantos pelos como corresponde a un simio de tu tamaño. Solo que casi no se ven.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#evolucion",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "peludo",
+  "sudar",
+  "piojos",
+  "ciento setenta mil",
+  "piel de gallina"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI FUERAS PELUDO?",
+  "emojis": [
+   "🦍",
+   "🪮"
+  ]
+ },
+ "nota_veracidad": "La densidad de folículos del cuerpo humano es la esperable en un simio de nuestro tamaño (Schwartz y Rosenblum, 1981, citado por Dean y Siva-Jothy, 2012); la diferencia es que la mayoría de nuestros pelos son finos y cortos. Que perdimos el pelaje para sudar y refrescarnos mejor es la hipótesis más extendida, no la única. La separación entre piojos de la cabeza y de la ropa se estima en unos 170.000 años con mucho margen (Toups et al., 2011) y da una pista de cuándo empezamos a vestirnos. En el experimento de 2012 los voluntarios notaban antes a las chinches en el brazo sin afeitar. La piel de gallina, sin apenas pelo que levantar, se considera un resto evolutivo. Las escenas de peluquería son humor.",
+ "fuentes": [
+  "Dean, I. y Siva-Jothy, M. T. (2012), \"Human fine body hair enhances ectoparasite detection\", Biology Letters 8: 358-361",
+  "Toups, M. A. et al. (2011), \"Origin of Clothing Lice Indicates Early Clothing Use by Anatomically Modern Humans in Africa\", Molecular Biology and Evolution 28: 29-32",
+  "Schwartz, G. G. y Rosenblum, L. A. (1981), American Journal of Physical Anthropology 55: 9-12"
+ ],
+ "claves": [
+  "peludo",
+  "sudar",
+  "piojos",
+  "ciento setenta mil",
+  "piel de gallina"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana amanecieras peludo como un chimpancé?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦍",
+    "🪮"
+   ]
+  },
+  {
+   "texto": "Te miras al espejo y gritas. Luego notas lo calentito que estás.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪞",
+    "😱"
+   ],
+   "rotulo": "¡Qué abrigo!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Primera sorpresa: casi no has ganado pelos. Ya tenías tantos como un simio de tu tamaño.",
+   "tipo": "sello",
+   "emojis": [
+    "🔍",
+    "💪"
+   ],
+   "sello": "¡YA ESTABAN!",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Solo que los tuyos son tan finos y cortos que ni los ves.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "👀"
+   ],
+   "rotulo": "Pelo invisible",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Ahora sales a correr. Al rato, estás asado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥵",
+    "☀️"
+   ],
+   "rotulo": "Horno con patas",
+   "fondo": "campo",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Por eso, según la idea más extendida, perdimos el pelaje: para sudar y enfriarnos mejor.",
+   "tipo": "emoji",
+   "emojis": [
+    "💦",
+    "🏃"
+   ],
+   "rotulo": "Aire acondicionado",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Después nos entró frío y nos vestimos. Los piojos de la ropa apuntan a hace unos ciento setenta mil años.",
+   "tipo": "numero",
+   "valor": "170.000",
+   "unidad": "años",
+   "emojis": [
+    "👕"
+   ],
+   "rotulo": "El chivato"
+  },
+  {
+   "texto": "Sí: el piojo de la ropa solo pudo aparecer cuando hubo ropa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧥",
+    "🕵️"
+   ],
+   "rotulo": "Caso resuelto",
+   "fondo": "noche",
+   "personajes": [
+    "explorador"
+   ]
+  },
+  {
+   "texto": "Y el poco pelo que te queda trabaja. En un experimento, ayudó a notar antes a las chinches.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚨",
+    "🐜"
+   ],
+   "rotulo": "Alarma antibichos",
+   "fondo": "laboratorio",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Hasta la piel de gallina es un recuerdo: tu cuerpo intenta erizar un abrigo que ya no tiene.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐔",
+    "🥶"
+   ],
+   "rotulo": "Buen intento",
+   "fondo": "nieve",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Lo peor sería otra cosa: la cuenta de la peluquería.",
+   "tipo": "emoji",
+   "emojis": [
+    "💈",
+    "💸"
+   ],
+   "rotulo": "¿Todo entero?",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

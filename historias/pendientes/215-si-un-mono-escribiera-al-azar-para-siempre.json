@@ -1,0 +1,175 @@
+{
+ "id": "215-si-un-mono-escribiera-al-azar-para-siempre",
+ "titulo": "¿Qué pasaría si un mono escribiera a máquina para siempre? 🐒",
+ "descripcion": "Dicen que acabaría escribiendo a Shakespeare. Unos matemáticos hicieron la cuenta, y un zoo lo probó de verdad.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Shakespeare",
+  "cinco por ciento",
+  "bananas",
+  "seis macacos",
+  "la letra ese"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿MONO ESCRITOR?",
+  "emojis": [
+   "🐒",
+   "📖"
+  ]
+ },
+ "nota_veracidad": "El teorema del mono infinito es correcto con tiempo infinito. Woodcock y Falletta (2024) lo calcularon con tiempo finito: una tecla por segundo, un teclado de 30 teclas y los cerca de 200.000 chimpancés actuales hasta el final del universo; la probabilidad de lograr las obras completas de Shakespeare es prácticamente cero. Un solo chimpancé tendría alrededor de un 5 % de probabilidades de teclear \"bananas\" en toda su vida. La prueba del zoo de Paignton (Inglaterra, 2002-2003, seis macacos crestados, Universidad de Plymouth) fue un proyecto artístico, no un experimento científico: se contó que salieron unas cinco páginas, sobre todo con la letra S, y que golpearon el teclado con una piedra. En la narración \"monos\" se usa en sentido amplio: los chimpancés son simios.",
+ "fuentes": [
+  "Woodcock, S. y Falletta, J. (2024), \"A numerical evaluation of the Finite Monkeys Theorem\", Franklin Open 9: 100171",
+  "University of Technology Sydney (2024), nota de prensa sobre el estudio",
+  "Universidad de Plymouth, \"Notes Towards the Complete Works of Shakespeare\" (2002)"
+ ],
+ "claves": [
+  "Shakespeare",
+  "cinco por ciento",
+  "bananas",
+  "seis macacos",
+  "la letra ese"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un mono escribiera a máquina para siempre?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐒",
+    "⌨️"
+   ]
+  },
+  {
+   "texto": "Hay una idea famosa: con tiempo infinito, acabaría escribiendo todo Shakespeare. Por pura casualidad.",
+   "tipo": "emoji",
+   "emojis": [
+    "📖",
+    "🎭"
+   ],
+   "rotulo": "¿Ser o no ser?",
+   "fondo": "palacio",
+   "personajes": [
+    "rey"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y en matemáticas es verdad. El problema es la palabra infinito.",
+   "tipo": "emoji",
+   "emojis": [
+    "♾️",
+    "🧮"
+   ],
+   "rotulo": "Letra pequeña",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Dos matemáticos hicieron la cuenta con un chimpancé que pulsa una tecla por segundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐒",
+    "⏱️"
+   ],
+   "rotulo": "Tac, tac, tac",
+   "fondo": "laboratorio"
+  },
+  {
+   "texto": "Escribir solo la palabra bananas le saldría en toda su vida con un cinco por ciento de probabilidad.",
+   "tipo": "numero",
+   "valor": "5",
+   "unidad": "por ciento",
+   "emojis": [
+    "🍌"
+   ],
+   "rotulo": "Una palabra"
+  },
+  {
+   "texto": "Vale, pues llamemos a todos los chimpancés del mundo. Unos doscientos mil.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐒",
+    "🐒",
+    "🐒"
+   ],
+   "rotulo": "Refuerzos",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Tecleando hasta el final del universo, tampoco llegarían a Shakespeare. Ni de lejos.",
+   "tipo": "sello",
+   "emojis": [
+    "🌌",
+    "📖"
+   ],
+   "sello": "¡IMPOSIBLE!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Pero alguien lo probó de verdad. Un zoo inglés dejó un ordenador a seis macacos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖥️",
+    "🐒"
+   ],
+   "rotulo": "¡A trabajar!",
+   "fondo": "bosque",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Un mes después había unas cinco páginas. Casi todo era la letra ese.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "🐍"
+   ],
+   "rotulo": "Sssssss",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y el jefe del grupo atacó el teclado con una piedra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪨",
+    "⌨️"
+   ],
+   "rotulo": "Crítico literario",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Así que tranquilos, escritores: su trabajo está a salvo. Su teclado, no.",
+   "tipo": "emoji",
+   "emojis": [
+    "✍️",
+    "😅"
+   ],
+   "rotulo": "Fin de la obra",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

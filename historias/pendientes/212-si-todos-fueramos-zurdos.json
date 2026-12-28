@@ -1,0 +1,185 @@
+{
+ "id": "212-si-todos-fueramos-zurdos",
+ "titulo": "¿Qué pasaría si todos fuéramos zurdos? ✋",
+ "descripcion": "Una de cada diez personas vive en un mundo hecho al revés. Hoy les damos la vuelta a las tijeras.",
+ "hashtags": [
+  "#quepasariasi",
+  "#zurdos",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "zurdos",
+  "una de cada diez",
+  "ochocientos millones",
+  "treinta por ciento",
+  "canguros"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SI TODOS ZURDOS?",
+  "emojis": [
+   "✋",
+   "✂️"
+  ]
+ },
+ "nota_veracidad": "El metaanálisis de Papadatou-Pastou et al. (2020), con más de dos millones de personas, da un 10,6 % de zurdos, con un rango del 9,3 % al 18,1 % según cómo se mida; \"ochocientos millones\" es ese 10 % aplicado a unos 8.200 millones de habitantes. En tenis de mesa se ha publicado que hasta el 30 % de la élite es zurda. La ventaja por ser pocos (rivales menos acostumbrados) es la explicación más aceptada, no la única, y depende del deporte. La preferencia por la izquierda se observó en canguros rojos y grises orientales, no en todos los marsupiales. No se sabe del todo por qué la mayoría somos diestros. El mundo totalmente zurdo es imaginación.",
+ "fuentes": [
+  "Papadatou-Pastou, M. et al. (2020), \"Human handedness: A meta-analysis\", Psychological Bulletin 146: 481-524",
+  "Loffing, F. (2017), \"Left-handedness and time pressure in elite interactive ball games\", Biology Letters 13: 20170446",
+  "Giljov, A. et al. (2015), \"Parallel emergence of true handedness in the evolution of marsupials and placentals\", Current Biology 25: 1878-1884"
+ ],
+ "claves": [
+  "zurdos",
+  "una de cada diez",
+  "ochocientos millones",
+  "treinta por ciento",
+  "canguros"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si mañana todos fuéramos zurdos?",
+   "tipo": "emoji",
+   "emojis": [
+    "✋",
+    "✂️"
+   ],
+   "rotulo": "¡Cambio de mano!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Te despiertas, coges el cepillo con la izquierda y, por primera vez, te sale bien.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪥",
+    "✨"
+   ],
+   "rotulo": "¡Magia!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Hoy, más o menos una de cada diez personas es zurda. Son unos ochocientos millones.",
+   "tipo": "numero",
+   "valor": "800.000.000",
+   "unidad": "zurdos",
+   "emojis": [
+    "✋"
+   ],
+   "rotulo": "Un club enorme"
+  },
+  {
+   "texto": "Y llevan toda la vida peleándose con tijeras, abrelatas y cuadernos de anillas.",
+   "tipo": "emoji",
+   "emojis": [
+    "✂️",
+    "📒"
+   ],
+   "rotulo": "Hecho al revés",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Ahora las fábricas dan la vuelta a todo. Los zurdos de siempre se ríen muchísimo.",
+   "tipo": "sello",
+   "emojis": [
+    "🏭",
+    "😂"
+   ],
+   "sello": "¡POR FIN!",
+   "fondo": "ciudad_color"
+  },
+  {
+   "texto": "Adiós también a la mano manchada de tinta al escribir.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖊️",
+    "🧼"
+   ],
+   "rotulo": "Limpísima",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Pero perderían su arma secreta: ser pocos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥷",
+    "🤫"
+   ],
+   "rotulo": "El truco",
+   "fondo": "ciudad",
+   "personajes": [
+    "atleta"
+   ]
+  },
+  {
+   "texto": "En la élite del tenis de mesa, se ha visto hasta un treinta por ciento de zurdos.",
+   "tipo": "numero",
+   "valor": "30",
+   "unidad": "por ciento",
+   "emojis": [
+    "🏓"
+   ],
+   "rotulo": "¡Zas!"
+  },
+  {
+   "texto": "Sus rivales no están acostumbrados a ellos. Si todos fuéramos zurdos, se acabó la sorpresa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏓",
+    "😐"
+   ],
+   "rotulo": "Empate",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "atleta",
+    "chico"
+   ]
+  },
+  {
+   "texto": "Y tendríamos nuevos compañeros: los canguros rojos ya prefieren la mano izquierda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦘",
+    "🤝"
+   ],
+   "rotulo": "¡Choca esa!",
+   "fondo": "desierto",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Y tú, zurdo o diestro? Cuéntalo en los comentarios. Con la otra mano.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "😜"
+   ],
+   "rotulo": "A ver si puedes",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
