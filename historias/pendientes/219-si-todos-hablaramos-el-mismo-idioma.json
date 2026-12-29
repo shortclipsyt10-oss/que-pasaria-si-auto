@@ -1,0 +1,191 @@
+{
+ "id": "219-si-todos-hablaramos-el-mismo-idioma",
+ "titulo": "¿Qué pasaría si todos habláramos el mismo idioma? 🗣️",
+ "descripcion": "Te despiertas y entiendes a todo el planeta. Suena perfecto, hasta que pasan unos siglos.",
+ "hashtags": [
+  "#quepasariasi",
+  "#idiomas",
+  "#humanidad",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "mismo idioma",
+  "siete mil",
+  "ochocientos",
+  "silbando",
+  "latín",
+  "diecisiete idiomas"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿UN SOLO IDIOMA?",
+  "emojis": [
+   "🗣️",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "El idioma único es imaginario. Ethnologue cuenta algo más de 7.100 lenguas vivas (la cifra cambia un poco en cada edición) y unas 840 en Papúa Nueva Guinea. Coupé et al. (2019) midieron 17 idiomas: unos se hablan más rápido que otros, pero todos transmiten alrededor de 39 bits de información por segundo. El silbo gomero está en la lista de Patrimonio Inmaterial de la UNESCO desde 2009. Que el idioma único volvería a dividirse es una deducción probable a partir de casos como el latín, que dio lugar al español, el francés o el italiano; hoy internet y los viajes podrían frenarlo. El ritmo es una suposición.",
+ "fuentes": [
+  "Ethnologue, \"How many languages are there in the world?\"",
+  "Coupé, C. et al. (2019), \"Different languages, similar encoding efficiency\", Science Advances 5(9): eaaw2594",
+  "UNESCO, \"Whistled language of the island of La Gomera (Canary Islands), the Silbo Gomero\" (2009)"
+ ],
+ "claves": [
+  "mismo idioma",
+  "siete mil",
+  "ochocientos",
+  "silbando",
+  "latín",
+  "diecisiete idiomas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todos habláramos el mismo idioma?",
+   "tipo": "emoji",
+   "emojis": [
+    "🗣️",
+    "💬"
+   ],
+   "rotulo": "¡Hola a todos!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Te despiertas y entiendes a todo el planeta. Hasta al turista que pregunta por el museo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "😃"
+   ],
+   "rotulo": "¡Te entiendo!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Hoy existen unos siete mil idiomas.",
+   "tipo": "numero",
+   "valor": "7.000",
+   "unidad": "idiomas",
+   "emojis": [
+    "💬"
+   ],
+   "rotulo": "Y subiendo la voz"
+  },
+  {
+   "texto": "Solo Papúa Nueva Guinea tiene más de ochocientos. Un traductor allí no duerme.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏝️",
+    "🥵"
+   ],
+   "rotulo": "Horas extra",
+   "fondo": "bosque",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Hablaríamos más rápido? Unos científicos compararon diecisiete idiomas.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏱️",
+    "👄"
+   ],
+   "rotulo": "Bla, bla, bla",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Unos van a toda velocidad y otros despacio, pero todos cuentan casi lo mismo por segundo.",
+   "tipo": "versus",
+   "emojis": [
+    "🐇",
+    "🐢"
+   ],
+   "rotulos": [
+    "Rápidos",
+    "Lentos"
+   ],
+   "rotulo": "¡Empate!"
+  },
+  {
+   "texto": "Lo malo es lo que perderíamos. En la isla de La Gomera se habla silbando entre montañas.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛰️",
+    "🎶"
+   ],
+   "rotulo": "¡Fiu, fiuuu!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Adiós a eso, y a miles de canciones, chistes e insultos preciosos.",
+   "tipo": "sello",
+   "emojis": [
+    "🎵",
+    "😢"
+   ],
+   "sello": "¡QUÉ PENA!",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "Y el invento probablemente no duraría. Ya pasó con el latín.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "📜"
+   ],
+   "rotulo": "Spoiler",
+   "fondo": "palacio",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cada región lo fue cambiando, y nacieron el español, el francés y el italiano.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥘",
+    "🥐",
+    "🍕"
+   ],
+   "rotulo": "Tres hijos",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dime en comentarios una palabra de tu país que nadie más entienda.",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "🤯"
+   ],
+   "rotulo": "Te leo",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

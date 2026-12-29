@@ -1,0 +1,175 @@
+{
+ "id": "221-si-cayeran-miles-de-patos-de-goma-al-mar",
+ "titulo": "¿Qué pasaría si miles de patos de goma cayeran al océano? 🦆",
+ "descripcion": "No hace falta imaginarlo: ocurrió en mil novecientos noventa y dos, y acabó ayudando a la ciencia.",
+ "hashtags": [
+  "#quepasariasi",
+  "#oceano",
+  "#historiareal",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "patos de goma",
+  "veintiocho mil ochocientos",
+  "tres mil kilómetros",
+  "Alaska",
+  "corrientes",
+  "tres años"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿PATOS AL AGUA?",
+  "emojis": [
+   "🦆",
+   "🌊"
+  ]
+ },
+ "nota_veracidad": "Historia real. El 10 de enero de 1992 un barco perdió en el Pacífico Norte un contenedor con unos 28.800 juguetes de bañera (los \"Friendly Floatees\"): patos amarillos, castores rojos, tortugas azules y ranas verdes; patos eran más o menos una cuarta parte. Eran de plástico, no de goma. Llegaron a la zona de Sitka (Alaska), a unos 3.200 km; las fuentes sitúan los primeros hallazgos entre agosto y noviembre de 1992. Los oceanógrafos Curtis Ebbesmeyer y James Ingraham usaron los hallazgos para probar un modelo de corrientes (OSCURS); la vuelta al Pacífico Norte dura unos tres años. Hasta agosto de 1993 se habían recuperado unos 400, alrededor del 1,4 %. Los diálogos de los patos, por desgracia, son inventados.",
+ "fuentes": [
+  "Ebbesmeyer, C. C. e Ingraham, W. J. (1994), \"Pacific toy spill fuels ocean current pathways research\", Eos 75(37): 425-430",
+  "Science Museum Group, colección, \"Friendly Floatee plastic duck, 1990-1992\"",
+  "Johns Hopkins Magazine (2021), artículo sobre los patos de goma en el océano",
+  "Universidad de Alaska Fairbanks, \"Accidental and intentional plastic rides the ocean\""
+ ],
+ "claves": [
+  "patos de goma",
+  "veintiocho mil ochocientos",
+  "tres mil kilómetros",
+  "Alaska",
+  "corrientes",
+  "tres años"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si miles de patos de goma cayeran al océano?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦆",
+    "🌊"
+   ]
+  },
+  {
+   "texto": "Pues que ya pasó. Enero, Pacífico Norte, una tormenta enorme.",
+   "tipo": "fecha",
+   "anio": "1992",
+   "emojis": [
+    "⛈️"
+   ],
+   "rotulo": "Caso real"
+  },
+  {
+   "texto": "Un barco se inclina y un contenedor cae al agua.",
+   "tipo": "sello",
+   "emojis": [
+    "🚢",
+    "📦"
+   ],
+   "sello": "¡PLOF!",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Dentro iban veintiocho mil ochocientos juguetes de bañera.",
+   "tipo": "numero",
+   "valor": "28.800",
+   "unidad": "juguetes",
+   "emojis": [
+    "🛁"
+   ],
+   "rotulo": "¡A nadar!"
+  },
+  {
+   "texto": "Patos amarillos, castores rojos, tortugas azules y ranas verdes. Libres por fin.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🐢",
+    "🐸"
+   ],
+   "rotulo": "La gran fuga",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Flotan durante meses, sin mapa y sin quejarse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🌊"
+   ],
+   "rotulo": "¿Falta mucho?",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Hasta que aparecen en las playas de Alaska, a más de tres mil kilómetros.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🏔️"
+   ],
+   "rotulo": "¡Cuac!",
+   "fondo": "playa",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Dos oceanógrafos se frotan las manos. Cada pato es un mensajero de las corrientes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🗺️"
+   ],
+   "rotulo": "Agente Cuac",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Piden ayuda a los paseantes de las playas, y apuntan dónde sale cada juguete.",
+   "tipo": "emoji",
+   "emojis": [
+    "📋",
+    "🐸"
+   ],
+   "rotulo": "Se busca",
+   "fondo": "playa",
+   "personajes": [
+    "mujer",
+    "nino"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Así comprobaron que dar la vuelta al Pacífico Norte lleva unos tres años.",
+   "tipo": "numero",
+   "valor": "3",
+   "unidad": "años por vuelta",
+   "emojis": [
+    "🔄"
+   ],
+   "rotulo": "Tiovivo gigante"
+  },
+  {
+   "texto": "La parte menos graciosa: el plástico dura muchísimo. Los patos, mejor en la bañera.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛁",
+    "🦆"
+   ],
+   "rotulo": "En casa, mejor",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

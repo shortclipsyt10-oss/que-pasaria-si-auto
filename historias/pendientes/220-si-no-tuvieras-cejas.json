@@ -1,0 +1,189 @@
+{
+ "id": "220-si-no-tuvieras-cejas",
+ "titulo": "¿Qué pasaría si te despertaras sin cejas? 🤨",
+ "descripcion": "Parecen dos adornos peludos. Quítalas y ni tus amigos te reconocen igual de bien.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sin cejas",
+  "sudor",
+  "sin ojos",
+  "saludar",
+  "Mona Lisa"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿Y SIN CEJAS?",
+  "emojis": [
+   "🤨",
+   "🪞"
+  ]
+ },
+ "nota_veracidad": "Sadr, Jarudi y Sinha (2003) borraron digitalmente las cejas o los ojos en fotos de caras famosas: reconocerlas empeoró más sin cejas que sin ojos. Un estudio posterior (2004) matiza que importan sobre todo por la disposición general de la cara. Que las cejas desvían el sudor y la lluvia es la explicación habitual, aunque se ha probado poco. Godinho, Spikins y O'Higgins (2018) proponen que la frente más vertical de nuestra especie permitió cejas más móviles y expresivas; es una hipótesis. El saludo de cejas se ha observado en culturas muy distintas. En la Mona Lisa hoy no se aprecian cejas; un análisis de Pascal Cotte (2007) sugiere que Leonardo sí las pintó y que se perdieron con el tiempo. Unas cejas afeitadas suelen volver a crecer en unos meses.",
+ "fuentes": [
+  "Sadr, J., Jarudi, I. y Sinha, P. (2003), \"The role of eyebrows in face recognition\", Perception 32: 285-293",
+  "Godinho, R. M., Spikins, P. y O'Higgins, P. (2018), \"Supraorbital morphology and social dynamics in human evolution\", Nature Ecology & Evolution 2: 956-961",
+  "Universidad de York (2018), \"Research to raise a few eyebrows\""
+ ],
+ "claves": [
+  "sin cejas",
+  "sudor",
+  "sin ojos",
+  "saludar",
+  "Mona Lisa"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te despertaras sin cejas?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🤨",
+    "🪞"
+   ]
+  },
+  {
+   "texto": "Vas al espejo y algo falla. Pareces tú, pero en versión huevo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥚",
+    "🪞"
+   ],
+   "rotulo": "¿Quién eres?",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Sales a correr, y el sudor baja directo a los ojos. Las cejas hacían de tejadillo.",
+   "tipo": "emoji",
+   "emojis": [
+    "💦",
+    "👀"
+   ],
+   "rotulo": "¡Pica, pica!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Llegas a clase y tus amigos dudan. ¿Tú no eras otro?",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "❓"
+   ],
+   "rotulo": "¿Nos conocemos?",
+   "fondo": "ciudad",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Unos científicos borraron partes de caras famosas en fotos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "✂️"
+   ],
+   "rotulo": "Tijera digital",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Sorpresa: costaba más reconocerlas sin cejas que sin ojos.",
+   "tipo": "versus",
+   "emojis": [
+    "🤨",
+    "👀"
+   ],
+   "rotulos": [
+    "Sin cejas",
+    "Sin ojos"
+   ],
+   "rotulo": "¡Ganan las cejas!"
+  },
+  {
+   "texto": "Y ahora intenta parecer sorprendido. O enfadado. Nadie se entera.",
+   "tipo": "emoji",
+   "emojis": [
+    "😐",
+    "😐",
+    "😐"
+   ],
+   "rotulo": "Mis tres emociones",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "Subir las cejas un instante sirve para saludar en muchísimas culturas. Es un hola sin palabras.",
+   "tipo": "emoji",
+   "emojis": [
+    "👋",
+    "😊"
+   ],
+   "rotulo": "¡Hola!",
+   "fondo": "playa",
+   "personajes": [
+    "mujer",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Algunos investigadores creen que las cejas expresivas nos ayudaron a llevarnos bien.",
+   "tipo": "duda",
+   "emojis": [
+    "🤝",
+    "🦴"
+   ],
+   "sello": "¿SERÁ ESO?",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Consuelo: la Mona Lisa tampoco luce cejas, y tiene cola para verla.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖼️",
+    "😌"
+   ],
+   "rotulo": "Puro misterio",
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Y normalmente vuelven a crecer en unos meses. Mientras tanto, rotulador.",
+   "tipo": "emoji",
+   "emojis": [
+    "🖍️",
+    "🤨"
+   ],
+   "rotulo": "Demasiado altas",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

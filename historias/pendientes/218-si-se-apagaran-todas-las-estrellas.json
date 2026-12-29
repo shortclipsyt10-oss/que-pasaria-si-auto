@@ -1,0 +1,182 @@
+{
+ "id": "218-si-se-apagaran-todas-las-estrellas",
+ "titulo": "¿Qué pasaría si todas las estrellas se apagaran esta noche? 🌌",
+ "descripcion": "Se apagan todas menos el Sol. Sales a mirar el cielo y... pasa algo muy raro.",
+ "hashtags": [
+  "#quepasariasi",
+  "#espacio",
+  "#astronomia",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "estrellas",
+  "nueve mil",
+  "cuatro años",
+  "Sirio",
+  "cuatrocientos treinta",
+  "Vía Láctea"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿Y SI SE APAGAN?",
+  "emojis": [
+   "🌟",
+   "🌌"
+  ]
+ },
+ "nota_veracidad": "El apagón es imaginario y deja encendido el Sol. Lo demás es la velocidad de la luz: Alfa Centauri está a unos 4,4 años luz (se ve sobre todo desde el hemisferio sur y los trópicos), Sirio a unos 8,6 y la Estrella Polar a unos 430. La distancia de Deneb es incierta: entre unos 1.400 y 2.600 años luz. El Bright Star Catalogue de Yale recoge 9.096 estrellas visibles a simple vista en todo el cielo, contando los dos hemisferios y un cielo muy oscuro. Los planetas se seguirían viendo porque reflejan la luz del Sol. Los escarabajos Scarabaeus satyrus usan la Vía Láctea para rodar en línea recta (Dacke et al., 2013) y los azulillos índigo aprenden el norte mirando girar el cielo (Emlen, 1970). Que se despistaran si faltaran las estrellas es una deducción: tienen otras ayudas, como la Luna o el campo magnético.",
+ "fuentes": [
+  "Sky & Telescope (2014), \"How Many Stars in the Night Sky?\" (Yale Bright Star Catalogue)",
+  "EarthSky, \"Deneb: how do astronomers know distances to stars?\"",
+  "Dacke, M. et al. (2013), \"Dung Beetles Use the Milky Way for Orientation\", Current Biology 23: 298-300",
+  "Emlen, S. T. (1970), \"Celestial Rotation: Its Importance in the Development of Migratory Orientation\", Science 170: 1198-1201"
+ ],
+ "claves": [
+  "estrellas",
+  "nueve mil",
+  "cuatro años",
+  "Sirio",
+  "cuatrocientos treinta",
+  "Vía Láctea"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todas las estrellas se apagaran esta noche?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌟",
+    "🌌"
+   ],
+   "rotulo": "¿Quién apagó?",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Salvamos al Sol, que lo necesitamos. Las demás: ¡clic! Sales corriendo a mirar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌟",
+    "👀"
+   ],
+   "rotulo": "¡Clic!",
+   "fondo": "noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Y el cielo sigue exactamente igual.",
+   "tipo": "sello",
+   "emojis": [
+    "🌟",
+    "🤨"
+   ],
+   "sello": "¡NADA!",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Porque la luz tarda en llegar. No ves las estrellas: ves su pasado.",
+   "tipo": "emoji",
+   "emojis": [
+    "💌",
+    "🌟"
+   ],
+   "rotulo": "Correo muy lento",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Pasan más de cuatro años hasta que falta la primera: Alfa Centauri, nuestra vecina.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌟",
+    "👋"
+   ],
+   "rotulo": "Adiós, vecina",
+   "fondo": "campo",
+   "personajes": [
+    "chico",
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "A los ocho y medio desaparece Sirio, la más brillante de la noche. Ahora sí, pánico.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌟",
+    "😱"
+   ],
+   "rotulo": "¡Falta la grande!",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Y luego, goteo. A simple vista hay unas nueve mil en todo el cielo.",
+   "tipo": "numero",
+   "valor": "9.096",
+   "unidad": "estrellas visibles",
+   "emojis": [
+    "🌟"
+   ],
+   "rotulo": "Una a una"
+  },
+  {
+   "texto": "La Estrella Polar aguantaría unos cuatrocientos treinta años más.",
+   "tipo": "numero",
+   "valor": "430",
+   "unidad": "años",
+   "emojis": [
+    "🧭"
+   ],
+   "rotulo": "La cabezota"
+  },
+  {
+   "texto": "Algunos animales se despistarían. Hay escarabajos que se guían por la Vía Láctea.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪲",
+    "🌌"
+   ],
+   "rotulo": "¿Y ahora por dónde?",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Y ciertos pájaros aprenden dónde está el norte mirando girar el cielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "🧭"
+   ],
+   "rotulo": "Recalculando ruta",
+   "fondo": "noche"
+  },
+  {
+   "texto": "Lo mejor: tú te harías viejito y la mayoría seguiría brillando. Mira arriba esta noche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌟",
+    "💛"
+   ],
+   "rotulo": "Luz con historia",
+   "fondo": "noche",
+   "personajes": [
+    "anciano",
+    "nino"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

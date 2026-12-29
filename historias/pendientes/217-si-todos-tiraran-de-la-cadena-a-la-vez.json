@@ -1,0 +1,185 @@
+{
+ "id": "217-si-todos-tiraran-de-la-cadena-a-la-vez",
+ "titulo": "¿Qué pasaría si todo el mundo tirara de la cadena a la vez? 🚽",
+ "descripcion": "Ocho mil millones de cisternas y un solo botón. Una ciudad de Canadá ya hizo un pequeño ensayo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#humanidad",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cadena",
+  "cuarenta y ocho mil millones",
+  "Amazonas",
+  "cuatro minutos",
+  "Edmonton",
+  "veinte por ciento"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿Y SI TIRAMOS TODOS?",
+  "emojis": [
+   "🚽",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "El tirón mundial es imaginario: supone un inodoro por persona y 6 litros por descarga (una cisterna moderna habitual). 8.000 millones × 6 litros = 48 millones de m³; con un caudal medio del Amazonas de unos 209.000 m³/s (las estimaciones van de 200.000 a 230.000) son unos 4 minutos de río. Cálculo propio. En realidad 3.400 millones de personas no tienen saneamiento gestionado de forma segura (OMS/UNICEF, 2025). El caso de Edmonton (28 de febrero de 2010, final olímpica de hockey) sale del gráfico de la compañía EPCOR: de unos 370 a unos 450 megalitros en el primer descanso, alrededor de un 20 % más; el gráfico mide consumo total de agua, no solo inodoros. Los efectos en tuberías y alcantarillas se cuentan de forma cualitativa: dependerían de cada ciudad.",
+ "fuentes": [
+  "EPCOR (2010), gráfico de consumo de agua en Edmonton, recogido por el Environmental Finance Center de la Universidad de Carolina del Norte, \"The Big Flush\" (2014)",
+  "OMS y UNICEF (2025), Progress on Household Drinking Water and Sanitation 2000-2024",
+  "Hunter, R. B. (1940), \"Methods of Estimating Loads in Plumbing Systems\", National Bureau of Standards BMS65"
+ ],
+ "claves": [
+  "cadena",
+  "cuarenta y ocho mil millones",
+  "Amazonas",
+  "cuatro minutos",
+  "Edmonton",
+  "veinte por ciento"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si todo el mundo tirara de la cadena a la vez?",
+   "tipo": "emoji",
+   "emojis": [
+    "🚽",
+    "🌊"
+   ],
+   "rotulo": "¡Fluuush!",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Imagina un inodoro para cada persona. Tres, dos, uno... ¡ahora!",
+   "tipo": "emoji",
+   "emojis": [
+    "🚽",
+    "👇"
+   ],
+   "rotulo": "¡Todos juntos!",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "A seis litros por cisterna, salen cuarenta y ocho mil millones de litros.",
+   "tipo": "numero",
+   "valor": "48.000.000.000",
+   "unidad": "litros",
+   "emojis": [
+    "💧"
+   ],
+   "rotulo": "De un tirón"
+  },
+  {
+   "texto": "Parece un océano. Pero el río Amazonas suelta eso en unos cuatro minutos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "😎"
+   ],
+   "rotulo": "Aficionados",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que el planeta, tranquilo. Las tuberías, no tanto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔧",
+    "😰"
+   ],
+   "rotulo": "Uy, uy, uy",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Están pensadas contando con que nunca vamos todos a la vez.",
+   "tipo": "emoji",
+   "emojis": [
+    "📐",
+    "🚽"
+   ],
+   "rotulo": "Por turnos, por favor",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Las cisternas se rellenan de golpe, la presión baja, y alguien se queda enjabonado en la ducha.",
+   "tipo": "sello",
+   "emojis": [
+    "🚿",
+    "🧼"
+   ],
+   "sello": "¡EH!",
+   "fondo": "casa"
+  },
+  {
+   "texto": "¿Exagero? Edmonton, Canadá, final olímpica de hockey. Casi nadie se mueve del sofá.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏒",
+    "📺"
+   ],
+   "rotulo": "Aguantando",
+   "fondo": "nieve",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Llega el descanso, y el consumo de agua sube alrededor de un veinte por ciento.",
+   "tipo": "numero",
+   "valor": "20",
+   "unidad": "por ciento más",
+   "emojis": [
+    "🚽"
+   ],
+   "rotulo": "¡Corre, corre!"
+  },
+  {
+   "texto": "Luego vuelve el partido y el agua baja otra vez. La ciudad entera, sincronizada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏒",
+    "🤫"
+   ],
+   "rotulo": "Silencio en el baño",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ]
+  },
+  {
+   "texto": "Moraleja: en la próxima final, ve al baño antes que nadie.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏆",
+    "🧻"
+   ],
+   "rotulo": "Consejo de oro",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "222-si-no-existiera-el-cero",
+ "titulo": "¿Qué pasaría si no existiera el número cero? 0️⃣",
+ "descripcion": "Vale nada, pero sin él se cae casi todo. Y la humanidad vivió siglos sin tenerlo.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#historia",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "número cero",
+  "trece letras",
+  "Babilonia",
+  "la India",
+  "año cero",
+  "dos mil uno"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿Y SIN EL CERO?",
+  "emojis": [
+   "0️⃣",
+   "🤯"
+  ]
+ },
+ "nota_veracidad": "El sistema romano no tenía cifra para el cero: 1888 se escribe MDCCCLXXXVIII, trece letras. Los babilonios dejaron durante siglos un hueco donde faltaba una cifra, lo que creaba ambigüedades, antes de usar un signo de separación; los mayas también tuvieron su propio cero. El ejemplo de 205 y 25 es una simplificación en base diez (ellos usaban base sesenta). Brahmagupta escribió en la India, en 628, las primeras reglas conocidas para calcular con el cero. Fibonacci ayudó a difundir estas cifras en Europa con el Liber Abaci (1202). No hay año cero en el calendario: del 1 a. C. se pasa al 1 d. C., y por eso el siglo XXI empezó el 1 de enero de 2001 (Observatorio Naval de EE. UU.). Sin cero se podría construir otra forma de contar en dos símbolos: lo de los ordenadores se refiere a los nuestros, que trabajan con ceros y unos.",
+ "fuentes": [
+  "Universidad de St Andrews, MacTutor, \"A history of Zero\"",
+  "Scientific American, \"The Origin of Zero\"",
+  "U.S. Naval Observatory, \"The 21st Century and the 3rd Millennium\""
+ ],
+ "claves": [
+  "número cero",
+  "trece letras",
+  "Babilonia",
+  "la India",
+  "año cero",
+  "dos mil uno"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si no existiera el número cero?",
+   "tipo": "pregunta",
+   "emojis": [
+    "0️⃣",
+    "🤯"
+   ]
+  },
+  {
+   "texto": "Total, si no vale nada. Lo borras, y tu móvil se apaga: funciona con ceros y unos.",
+   "tipo": "emoji",
+   "emojis": [
+    "📱",
+    "💥"
+   ],
+   "rotulo": "Solo quedan unos",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Toca contar como los romanos, que no tenían cero.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏛️",
+    "🧮"
+   ],
+   "rotulo": "Plan B",
+   "fondo": "palacio",
+   "personajes": [
+    "soldado"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "El año mil ochocientos ochenta y ocho les ocuparía trece letras.",
+   "tipo": "numero",
+   "valor": "13",
+   "unidad": "letras para 1888",
+   "emojis": [
+    "✍️"
+   ],
+   "rotulo": "MDCCCLXXXVIII"
+  },
+  {
+   "texto": "En la antigua Babilonia, durante siglos, dejaban un hueco donde faltaba una cifra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧱",
+    "🤏"
+   ],
+   "rotulo": "Aquí va nada",
+   "fondo": "desierto",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Pero si el hueco se ve mal, doscientos cinco y veinticinco parecen iguales.",
+   "tipo": "versus",
+   "emojis": [
+    "🐑",
+    "🐑"
+   ],
+   "rotulos": [
+    "205 ovejas",
+    "25 ovejas"
+   ],
+   "rotulo": "Un pequeño lío"
+  },
+  {
+   "texto": "En la India, el matemático Brahmagupta escribió las reglas para calcular con el cero.",
+   "tipo": "fecha",
+   "anio": "628",
+   "emojis": [
+    "📜"
+   ],
+   "rotulo": "La nada, con reglas"
+  },
+  {
+   "texto": "Después viajó por el mundo árabe hasta Europa, y los comerciantes acabaron encantados.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐪",
+    "💰"
+   ],
+   "rotulo": "Cero problemas",
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Eso sí, nuestro calendario no tiene año cero. Salta del menos uno al uno.",
+   "tipo": "sello",
+   "emojis": [
+    "📅",
+    "🦘"
+   ],
+   "sello": "¡HUECO!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Por eso el siglo veintiuno empezó en dos mil uno. Mucha gente brindó un año antes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥂",
+    "🎆"
+   ],
+   "rotulo": "¡Ups!",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Así que respeta al cero. Solo no vale nada, pero bien colocado te hace millonario.",
+   "tipo": "emoji",
+   "emojis": [
+    "0️⃣",
+    "🤑"
+   ],
+   "rotulo": "Don Cero",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
