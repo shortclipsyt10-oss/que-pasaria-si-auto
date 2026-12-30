@@ -1,0 +1,176 @@
+{
+ "id": "223-si-el-oceano-fuera-transparente",
+ "titulo": "¿Qué pasaría si el océano fuera totalmente transparente? 🌊",
+ "descripcion": "Podrías ver el fondo desde un barco. Los peces, en cambio, se quedarían sin escondite.",
+ "hashtags": [
+  "#quepasariasi",
+  "#oceano",
+  "#tierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "transparente",
+  "doscientos metros",
+  "tres mil setecientos metros",
+  "falso fondo",
+  "plancton"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿MAR INVISIBLE?",
+  "emojis": [
+   "🌊",
+   "👀"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario. Según la NOAA, rara vez hay luz significativa por debajo de los 200 m y la luz del Sol no pasa de unos 1.000 m. La profundidad media del océano ronda los 3.700 m. La capa de dispersión profunda (300-500 m) engañó a los sonares en la Segunda Guerra Mundial: parecía un segundo fondo y eran animales, sobre todo peces pequeños. El fitoplancton produce cerca de la mitad del oxígeno del planeta, aunque el océano también consume una cantidad parecida. Lo que pasaría con la vida y con el calor es una deducción razonable, no un cálculo: si el agua no absorbiera nada de luz, la energía del Sol llegaría hasta el fondo y la superficie se calentaría menos. Se supone que solo el agua se vuelve transparente, no los animales.",
+ "fuentes": [
+  "NOAA National Ocean Service, \"How far does light travel in the ocean?\"",
+  "NOAA Ocean Exploration, \"What is the deep scattering layer?\"",
+  "Woods Hole Oceanographic Institution, \"Sunlit Zone\""
+ ],
+ "claves": [
+  "transparente",
+  "doscientos metros",
+  "tres mil setecientos metros",
+  "falso fondo",
+  "plancton"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si el océano fuera totalmente transparente?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌊",
+    "👀"
+   ]
+  },
+  {
+   "texto": "Estás en un barco, miras abajo y casi te caes del susto. Parece que vuelas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚢",
+    "😱"
+   ],
+   "rotulo": "¡No mires abajo!",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Bajo tus pies hay, de media, tres mil setecientos metros de nada visible.",
+   "tipo": "numero",
+   "valor": "3.700",
+   "unidad": "metros de media",
+   "emojis": [
+    "📏"
+   ],
+   "rotulo": "Vértigo marino"
+  },
+  {
+   "texto": "Hoy, a partir de doscientos metros, casi no queda luz. Ahora el Sol llega hasta el fondo.",
+   "tipo": "versus",
+   "emojis": [
+    "🌑",
+    "☀️"
+   ],
+   "rotulos": [
+    "Antes",
+    "Ahora"
+   ],
+   "rotulo": "Se hizo la luz"
+  },
+  {
+   "texto": "Aparecen montañas, volcanes y cañones que casi nadie había visto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌋",
+    "⛰️"
+   ],
+   "rotulo": "¡Vaya paisaje!",
+   "fondo": "oceano_profundo"
+  },
+  {
+   "texto": "Los peces de las profundidades buscan gafas de sol. Vivían a oscuras tan tranquilos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🕶️"
+   ],
+   "rotulo": "¿Quién encendió?",
+   "fondo": "oceano_profundo",
+   "personajes": [
+    "pulpo"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y hay muchísimos. En la Segunda Guerra Mundial, el sonar encontró un falso fondo.",
+   "tipo": "emoji",
+   "emojis": [
+    "📡",
+    "❓"
+   ],
+   "rotulo": "¿Ya es el fondo?",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "No era roca. Era una capa enorme de animales, que de noche subía.",
+   "tipo": "sello",
+   "emojis": [
+    "🐟",
+    "🦑",
+    "🦐"
+   ],
+   "sello": "¡SORPRESA!",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Suben a cenar a oscuras para que no los vean. Sin oscuridad, se acabó el escondite.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🦈"
+   ],
+   "rotulo": "Te veo",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "El plancton que flota arriba probablemente notaría el cambio, y fabrica cerca de la mitad del oxígeno.",
+   "tipo": "duda",
+   "emojis": [
+    "🦠",
+    "🫧"
+   ],
+   "sello": "¿Y EL AIRE?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Así que mejor un mar con secretos. Y tú, ¿te bañarías viendo el fondo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🏊",
+    "🤿"
+   ],
+   "rotulo": "Yo miro desde aquí",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

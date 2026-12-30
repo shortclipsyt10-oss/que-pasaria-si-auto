@@ -1,0 +1,172 @@
+{
+ "id": "225-si-el-cielo-dejara-de-ser-azul",
+ "titulo": "¿Qué pasaría si el cielo dejara de ser azul? 🌈",
+ "descripcion": "Negro, naranja, con la Luna azul... Algunos de esos cielos ya existieron.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cielo",
+  "#tierra",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "azul",
+  "cielo negro",
+  "Marte",
+  "naranja",
+  "Krakatoa"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿CIELO NARANJA?",
+  "emojis": [
+   "🌍",
+   "🎨"
+  ]
+ },
+ "nota_veracidad": "El cielo es azul porque las moléculas del aire dispersan mucho más la luz azul que la roja (dispersión de Rayleigh). Sin aire se vería negro de día, como en las fotos de la Luna; en la historia, el cambio es solo de color y seguimos respirando. En Marte el polvo da un cielo rojizo de día y un resplandor azul junto al Sol al atardecer (NASA, Curiosity, 2015). Arney y otros (2016) simularon una Tierra de hace más de 2.500 millones de años con una neblina orgánica anaranjada; las pruebas geológicas indican que aparecía y desaparecía, y sigue en estudio. Tras el Krakatoa (1883), cenizas de cerca de una micra dispersaron la luz roja y la Luna se vio azul, a veces verde.",
+ "fuentes": [
+  "NASA Space Place, \"Why Is the Sky Blue?\"",
+  "NASA (2015), \"NASA's Curiosity Sees Blue Sunset On Mars\"",
+  "Arney, G. y otros (2016), \"The Pale Orange Dot\", Astrobiology 16: 873-899",
+  "NASA Science, \"Blue Moon\" (Tony Phillips)"
+ ],
+ "claves": [
+  "azul",
+  "cielo negro",
+  "Marte",
+  "naranja",
+  "Krakatoa"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si el cielo dejara de ser azul?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌈",
+    "☁️"
+   ]
+  },
+  {
+   "texto": "El azul no es pintura. El aire desvía la luz azul en todas direcciones, y por eso la ves por todas partes.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔵",
+    "☀️"
+   ],
+   "rotulo": "Truco de luz",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Quitamos el truco. Cielo negro, en pleno mediodía y con el Sol encendido.",
+   "tipo": "sello",
+   "emojis": [
+    "☀️",
+    "🕶️"
+   ],
+   "sello": "¡CLIC!",
+   "fondo": "espacio"
+  },
+  {
+   "texto": "Así se ve el cielo desde la Luna, donde no hay aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🌑"
+   ],
+   "rotulo": "Día negro",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "No te convence. Probamos el modelo Marte: rojizo de día, por el polvo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎨",
+    "🔴"
+   ],
+   "rotulo": "Opción dos",
+   "fondo": "marte",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Y al atardecer, lo contrario que aquí: el brillo junto al Sol es azul.",
+   "tipo": "sello",
+   "emojis": [
+    "🌅",
+    "🔵"
+   ],
+   "sello": "¡AL REVÉS!",
+   "fondo": "marte"
+  },
+  {
+   "texto": "Siguiente color: naranja. Ese quizá lo tuvo la propia Tierra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🟠",
+    "😮"
+   ],
+   "rotulo": "Opción tres",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Según unas simulaciones, hace más de dos mil quinientos millones de años pudo cubrirnos una neblina anaranjada.",
+   "tipo": "duda",
+   "emojis": [
+    "🌫️",
+    "🦠"
+   ],
+   "sello": "¿PUNTO NARANJA?",
+   "fondo": "volcan"
+  },
+  {
+   "texto": "Y a veces cambia de verdad. Estalló el volcán Krakatoa, y sus cenizas filtraron la luz.",
+   "tipo": "fecha",
+   "anio": "1883",
+   "emojis": [
+    "🌋"
+   ],
+   "rotulo": "Caso real"
+  },
+  {
+   "texto": "En muchos lugares, la gente levantó la vista y vio una Luna azul. Algunas noches, verde.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌕",
+    "🔵"
+   ],
+   "rotulo": "¿La ves azul?",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Al final devuelves el azul de siempre. ¿Tú qué color elegirías?",
+   "tipo": "emoji",
+   "emojis": [
+    "🎨",
+    "💙"
+   ],
+   "rotulo": "Me quedo este",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

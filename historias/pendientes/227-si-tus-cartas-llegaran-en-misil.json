@@ -1,0 +1,180 @@
+{
+ "id": "227-si-tus-cartas-llegaran-en-misil",
+ "titulo": "¿Qué pasaría si tus cartas llegaran en misil? Ya se probó 🚀",
+ "descripcion": "Tres mil cartas, un submarino y veintidós minutos de vuelo. Ocurrió de verdad.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historiareal",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "misil",
+  "tres mil cartas",
+  "submarino",
+  "veintidós minutos",
+  "ocho días"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿CARTAS EN MISIL?",
+  "emojis": [
+   "✉️",
+   "🚀"
+  ]
+ },
+ "nota_veracidad": "Historia real. El 8 de junio de 1959, el submarino USS Barbero lanzó un misil Regulus I con 3.000 cartas, sin explosivos, hacia la base de Mayport (Florida), desde unas 100 millas (160 km) según el Servicio Postal de EE. UU. La mayoría de fuentes da 22 minutos de vuelo (alguna, 21). El director general de Correos, Arthur Summerfield, predijo que antes de llegar a la Luna habría correo por misil en horas entre Nueva York y California. No se repitió en Estados Unidos. Según Mental Floss, las cartas tardaron después unos ocho días en llegar a sus destinatarios. El primer alunizaje tripulado fue en 1969. La escena del buzón es broma.",
+ "fuentes": [
+  "Smithsonian National Postal Museum, \"Cruise Missile Mail\" y \"Regulus Missile Mail Letter\"",
+  "United States Postal Service, \"Missile Mail\" (PDF histórico)",
+  "Mental Floss, \"In 1959, the U.S. Postal Service Attempted to Deliver Mail via Missile\""
+ ],
+ "claves": [
+  "misil",
+  "tres mil cartas",
+  "submarino",
+  "veintidós minutos",
+  "ocho días"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tus cartas llegaran en misil?",
+   "tipo": "pregunta",
+   "emojis": [
+    "✉️",
+    "🚀"
+   ]
+  },
+  {
+   "texto": "Suena el timbre. Bueno, suena todo el barrio.",
+   "tipo": "emoji",
+   "emojis": [
+    "📬",
+    "💨"
+   ],
+   "rotulo": "¡Correo!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "anciano"
+   ]
+  },
+  {
+   "texto": "Pues alguien lo probó de verdad, en Estados Unidos.",
+   "tipo": "fecha",
+   "anio": "1959",
+   "emojis": [
+    "📮"
+   ],
+   "rotulo": "Caso real"
+  },
+  {
+   "texto": "Metieron tres mil cartas en un misil, justo donde solía ir la parte peligrosa.",
+   "tipo": "emoji",
+   "emojis": [
+    "✉️",
+    "🚀"
+   ],
+   "rotulo": "Carga amable",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y lo lanzaron desde un submarino, frente a la costa de Florida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "🚀"
+   ],
+   "rotulo": "¡Fuera sellos!",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ]
+  },
+  {
+   "texto": "Veintidós minutos después, el misil aterrizó en una base. Con las cartas intactas.",
+   "tipo": "numero",
+   "valor": "22",
+   "unidad": "minutos de vuelo",
+   "emojis": [
+    "⏱️"
+   ],
+   "rotulo": "¡Entregado!"
+  },
+  {
+   "texto": "El jefe de Correos estaba entusiasmado. Prometió cartas en misil antes de llegar a la Luna.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎩",
+    "🌕"
+   ],
+   "rotulo": "El futuro es hoy",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Y qué pasó? Que no se repitió nunca en el país. Demasiado lío para una postal.",
+   "tipo": "sello",
+   "emojis": [
+    "✉️",
+    "🚀"
+   ],
+   "sello": "¡CANCELADO!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Lo mejor viene ahora: tras aterrizar, las cartas siguieron su camino normal.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚚",
+    "✉️"
+   ],
+   "rotulo": "Y ahora, despacio",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Volaron en minutos, pero se cuenta que tardaron unos ocho días en llegar a los buzones.",
+   "tipo": "versus",
+   "emojis": [
+    "🚀",
+    "🐌"
+   ],
+   "rotulos": [
+    "22 minutos",
+    "8 días"
+   ],
+   "rotulo": "Vaya envío urgente"
+  },
+  {
+   "texto": "Diez años después, llegamos a la Luna. El cartero, por suerte, sigue llamando al timbre.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌍",
+    "📮"
+   ],
+   "rotulo": "Sin correo aquí",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

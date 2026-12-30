@@ -1,0 +1,192 @@
+{
+ "id": "228-si-te-dejaran-cambiar-de-puerta",
+ "titulo": "¿Y si te dejaran cambiar de puerta? Casi todos fallan 🚪",
+ "descripcion": "Tres puertas, un coche y dos cabras. Tu intuición te va a engañar.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#acertijo",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "puerta",
+  "cabra",
+  "dos de cada tres",
+  "cien puertas",
+  "palomas"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿CAMBIAS DE PUERTA?",
+  "emojis": [
+   "🚪",
+   "🐐"
+  ]
+ },
+ "nota_veracidad": "Es el problema de Monty Hall. Con las reglas habituales (el presentador sabe dónde está el coche, siempre abre una puerta con cabra y siempre ofrece cambiar), cambiar gana 2 de cada 3 veces y quedarse, 1 de cada 3. Si el presentador abriera al azar, la ventaja desaparecería. En 1990 la revista Parade publicó la respuesta correcta y recibió unas 10.000 cartas, muchas en contra, según contó su autora. Herbranson y Schroeder (2010) vieron que las palomas aprendían a cambiar casi siempre tras 30 sesiones, mientras que los estudiantes no llegaban a la estrategia óptima; un estudio posterior (Mazur y Kahlbaugh, 2012) encontró que las personas sí aprendían antes que las palomas a cambiar la mayoría de las veces.",
+ "fuentes": [
+  "Selvin, S. (1975), \"A problem in probability\", The American Statistician 29: 67",
+  "Herbranson, W. T. y Schroeder, J. (2010), \"Are birds smarter than mathematicians?\", Journal of Comparative Psychology 124: 1-13",
+  "Mazur, J. E. y Kahlbaugh, P. E. (2012), \"Choice behavior of pigeons and college students with the Monty Hall dilemma\", Learning & Behavior"
+ ],
+ "claves": [
+  "puerta",
+  "cabra",
+  "dos de cada tres",
+  "cien puertas",
+  "palomas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si te dejaran cambiar de puerta? ¿Lo harías?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🚪",
+    "🤔"
+   ]
+  },
+  {
+   "texto": "Estás en un concurso. Tres puertas: un coche y dos cabras.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🚗",
+     "Un coche"
+    ],
+    [
+     "🐐",
+     "Una cabra"
+    ],
+    [
+     "🐐",
+     "Otra cabra"
+    ]
+   ],
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Eliges la puerta uno. El presentador, que lo sabe todo, sonríe.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚪",
+    "1️⃣"
+   ],
+   "rotulo": "Mi favorita",
+   "fondo": "palacio",
+   "personajes": [
+    "chica",
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Abre la tres y sale una cabra. Siempre abre una con cabra.",
+   "tipo": "sello",
+   "emojis": [
+    "🚪",
+    "🐐"
+   ],
+   "sello": "¡BEEE!",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Y te pregunta: ¿te quedas con la uno, o cambias a la dos? Decide ya.",
+   "tipo": "emoji",
+   "emojis": [
+    "1️⃣",
+    "2️⃣"
+   ],
+   "rotulo": "Tic, tac",
+   "fondo": "palacio",
+   "personajes": [
+    "chica",
+    "hombre"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Casi todos piensan que da igual: mitad y mitad. Pues no.",
+   "tipo": "sello",
+   "emojis": [
+    "🤷",
+    "⚖️"
+   ],
+   "sello": "¡ERROR!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Si te quedas, ganas una de cada tres veces. Si cambias, dos de cada tres.",
+   "tipo": "versus",
+   "emojis": [
+    "🧍",
+    "🔄"
+   ],
+   "rotulos": [
+    "1 de 3",
+    "2 de 3"
+   ],
+   "rotulo": "¡Cambia!"
+  },
+  {
+   "texto": "¿No lo ves? Imagina cien puertas. Eliges una, y el presentador abre noventa y ocho con cabra.",
+   "tipo": "numero",
+   "valor": "98",
+   "unidad": "cabras a la vista",
+   "emojis": [
+    "🐐"
+   ],
+   "rotulo": "Menudo rebaño"
+  },
+  {
+   "texto": "Queda la tuya y otra. Ahora sí te cambiarías corriendo, ¿verdad?",
+   "tipo": "emoji",
+   "emojis": [
+    "🚪",
+    "🚗"
+   ],
+   "rotulo": "Ajá",
+   "fondo": "palacio",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En un experimento, hasta unas palomas aprendieron a cambiar casi siempre. Muchos estudiantes seguían dudando.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐦",
+    "🏆"
+   ],
+   "rotulo": "Paloma lista",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y si te toca la cabra, tampoco está tan mal. ¿Tú qué habrías hecho?",
+   "tipo": "emoji",
+   "emojis": [
+    "🐐",
+    "❤️"
+   ],
+   "rotulo": "Mi nueva amiga",
+   "fondo": "campo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

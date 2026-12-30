@@ -1,0 +1,185 @@
+{
+ "id": "226-si-tus-dientes-no-dejaran-de-crecer",
+ "titulo": "¿Qué pasaría si tus dientes no dejaran de crecer nunca? 🦷",
+ "descripcion": "A un conejo le pasa toda la vida. A ti te cambiaría hasta el menú.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "dientes",
+  "dos milímetros",
+  "diez centímetros",
+  "conejo",
+  "células madre"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿DIENTES INFINITOS?",
+  "emojis": [
+   "🦷",
+   "📏"
+  ]
+ },
+ "nota_veracidad": "Los incisivos de los conejos crecen toda la vida, unos 2-2,4 mm por semana según fuentes veterinarias; 2 mm por 52 semanas son unos 10 cm al año, que normalmente se compensan con el desgaste. Aplicar ese ritmo a una persona es una comparación imaginaria. En los roedores, los incisivos conservan en la base células madre que fabrican diente sin parar; en los humanos esa zona se transforma al formarse la raíz y el crecimiento termina. Tenemos dos denticiones: 20 dientes de leche y hasta 32 definitivos. Si a un conejo no le encajan bien los dientes, necesita un veterinario. No hay que limarse los dientes en casa.",
+ "fuentes": [
+  "VCA Animal Hospitals, \"Dental Disease in Rabbits\"",
+  "Graham, J., \"Dental Disease in Rabbits and Rodents\", Auburn University College of Veterinary Medicine",
+  "USC Stem Cell, \"One step closer to natural tooth restorations\""
+ ],
+ "claves": [
+  "dientes",
+  "dos milímetros",
+  "diez centímetros",
+  "conejo",
+  "células madre"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tus dientes no dejaran de crecer nunca?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦷",
+    "📏"
+   ]
+  },
+  {
+   "texto": "El lunes te miras al espejo y sonríes. Todo normal. De momento.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪞",
+    "😁"
+   ],
+   "rotulo": "Día uno",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ]
+  },
+  {
+   "texto": "Hay un animal que ya vive así: el conejo. Sus dientes delanteros crecen toda la vida.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥕",
+    "🦷"
+   ],
+   "rotulo": "El experto",
+   "fondo": "campo",
+   "personajes": [
+    "conejo"
+   ]
+  },
+  {
+   "texto": "Unos dos milímetros cada semana. Parece poquísimo.",
+   "tipo": "numero",
+   "valor": "2",
+   "unidad": "milímetros por semana",
+   "emojis": [
+    "🐰"
+   ],
+   "rotulo": "Sin prisa"
+  },
+  {
+   "texto": "Pero en un año, sin desgastarlos, serían unos diez centímetros de diente.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "centímetros al año",
+   "emojis": [
+    "🦷"
+   ],
+   "rotulo": "¡Uy!"
+  },
+  {
+   "texto": "Adiós a la sopa, a los besos y a silbar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍜",
+    "💋",
+    "🎶"
+   ],
+   "rotulo": "Menudo lío",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "La solución del conejo es masticar hierba durante horas. Un diente lima al otro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌿",
+    "🌿"
+   ],
+   "rotulo": "Lima natural",
+   "fondo": "bosque",
+   "personajes": [
+    "conejo"
+   ]
+  },
+  {
+   "texto": "Tu nueva oficina: reuniones, café y un buen montón de heno.",
+   "tipo": "emoji",
+   "emojis": [
+    "💼",
+    "🌾"
+   ],
+   "rotulo": "Menú del día",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Por qué a ti no te pasa? Sus dientes guardan células madre en la base. Los tuyos cierran la fábrica.",
+   "tipo": "versus",
+   "emojis": [
+    "🐰",
+    "🧑"
+   ],
+   "rotulos": [
+    "Abierta",
+    "Cerrada"
+   ],
+   "rotulo": "Fábrica de dientes"
+  },
+  {
+   "texto": "A cambio, estrenas dos juegos: los de leche y los definitivos. No hay tercero gratis.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦷",
+    "✌️"
+   ],
+   "rotulo": "Última entrega",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así que cuídalos esta noche. Es más fácil que comer heno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪥",
+    "✨"
+   ],
+   "rotulo": "¡A cepillar!",
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

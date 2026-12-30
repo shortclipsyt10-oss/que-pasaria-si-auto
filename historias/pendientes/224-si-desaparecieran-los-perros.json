@@ -1,0 +1,181 @@
+{
+ "id": "224-si-desaparecieran-los-perros",
+ "titulo": "¿Qué pasaría si desaparecieran todos los perros del mundo? 🐕",
+ "descripcion": "Setecientos millones de colas dejan de moverse. Y se rompe una amistad de catorce mil años.",
+ "hashtags": [
+  "#quepasariasi",
+  "#perros",
+  "#animales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "perros",
+  "setecientos millones",
+  "catorce mil años",
+  "oxitocina",
+  "ovejas"
+ ],
+ "paleta": "animales",
+ "miniatura": {
+  "texto": "¿SIN PERROS?",
+  "emojis": [
+   "🐕",
+   "💔"
+  ]
+ },
+ "nota_veracidad": "La Organización Mundial de Sanidad Animal (OMSA) calcula más de 700 millones de perros, y que alrededor del 75 % se mueve con libertad por calles y campos; otras estimaciones llegan a 900 millones. El perro de Bonn-Oberkassel (Alemania), enterrado junto a dos personas hace unos 14.000 años, había estado enfermo y los investigadores deducen que alguien lo cuidó; la domesticación puede ser más antigua. Nagasawa y otros (2015) midieron más oxitocina en dueños y perros que se miraban mucho; otros científicos discuten si eso viene de la evolución o de la convivencia. Que gatos, zorros u otros animales ocuparían parte de su hueco es una suposición. La escena final es imaginación.",
+ "fuentes": [
+  "Organización Mundial de Sanidad Animal (WOAH), página sobre poblaciones de perros",
+  "Janssens, L. y otros (2018), \"A new look at an old dog: Bonn-Oberkassel reconsidered\", Journal of Archaeological Science 92: 126-138",
+  "Nagasawa, M. y otros (2015), \"Oxytocin-gaze positive loop and the coevolution of human-dog bonds\", Science 348: 333-336"
+ ],
+ "claves": [
+  "perros",
+  "setecientos millones",
+  "catorce mil años",
+  "oxitocina",
+  "ovejas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si desaparecieran todos los perros del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐕",
+    "💔"
+   ]
+  },
+  {
+   "texto": "Abres la puerta de casa y nadie viene a recibirte. Raro. Muy raro.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚪",
+    "🦴"
+   ],
+   "rotulo": "¿Hola?",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Acaban de esfumarse más de setecientos millones de perros.",
+   "tipo": "numero",
+   "valor": "700.000.000",
+   "unidad": "de perros",
+   "emojis": [
+    "🐾"
+   ],
+   "rotulo": "¡Todos!"
+  },
+  {
+   "texto": "La mayoría no dormía en un sofá: unos tres de cada cuatro andaban sueltos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🐕",
+    "🐕"
+   ],
+   "rotulo": "Vecinos con patas",
+   "fondo": "pueblo"
+  },
+  {
+   "texto": "En el campo, las ovejas se miran. Hoy nadie manda.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐑",
+    "🐑",
+    "🐑"
+   ],
+   "rotulo": "¡Libertad!",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En los aeropuertos, las maletas pasan sin que nadie las huela.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧳",
+    "👃"
+   ],
+   "rotulo": "Falta un experto",
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ]
+  },
+  {
+   "texto": "Y sobra comida bajo la mesa. Gatos y zorros quizá pedirían el puesto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🦊"
+   ],
+   "rotulo": "Se busca sustituto",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "Se rompe una amistad antiquísima. En Alemania enterraron un perro junto a dos personas hace catorce mil años.",
+   "tipo": "numero",
+   "valor": "14.000",
+   "unidad": "años juntos",
+   "emojis": [
+    "🦴"
+   ],
+   "rotulo": "Amigos desde siempre"
+  },
+  {
+   "texto": "Había estado enfermo de cachorro, y parece que alguien lo cuidó.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "❤️"
+   ],
+   "rotulo": "Buen chico",
+   "fondo": "bosque",
+   "personajes": [
+    "mujer",
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Además, cuando tu perro y tú os miráis, a los dos puede subiros la oxitocina, ligada al cariño.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐶",
+    "👀"
+   ],
+   "rotulo": "Amor a primera vista",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Por suerte, solo era una pregunta. Ve a acariciar al tuyo, y dinos cómo se llama.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐕",
+    "🎾"
+   ],
+   "rotulo": "¡Ha vuelto!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
