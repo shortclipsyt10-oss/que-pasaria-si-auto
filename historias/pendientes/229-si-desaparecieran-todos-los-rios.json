@@ -1,0 +1,175 @@
+{
+ "id": "229-si-desaparecieran-todos-los-rios",
+ "titulo": "¿Qué pasaría si desaparecieran todos los ríos de la Tierra? 🏞️",
+ "descripcion": "Los ríos llevan muy poca agua, pero no paran nunca. Mira qué pasa si se detienen.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#rios",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "ríos",
+  "Amazonas",
+  "tres semanas",
+  "diez centímetros",
+  "lagos"
+ ],
+ "paleta": "oceano",
+ "miniatura": {
+  "texto": "¿SIN RÍOS?",
+  "emojis": [
+   "🏞️",
+   "🏜️"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario. El estudio dirigido por la NASA (Collins et al., 2024) calcula que los ríos contienen de media unos 2.246 km³ de agua y vierten al mar unos 37.411 km³ al año (promedio 1980-2009); dividiendo, el agua de los ríos se renueva cada tres semanas, más o menos. La cuenca del Amazonas guarda cerca del 38 % del agua fluvial. Repartir 37.411 km³ entre los 361 millones de km² de océano da unos 10 cm al año: es una cuenta propia, supone que esa agua se queda en tierra y que todo lo demás sigue igual. Lo de los lagos nuevos es una deducción, no una simulación.",
+ "fuentes": [
+  "Collins, E. L. et al. (2024), \"Global patterns in river water storage dependent on residence time\", Nature Geoscience",
+  "NASA Earth Observatory (2024), \"Global Accounting of Earth's Rivers\"",
+  "NOAA, superficie y volumen de los océanos"
+ ],
+ "claves": [
+  "ríos",
+  "Amazonas",
+  "tres semanas",
+  "diez centímetros",
+  "lagos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si desaparecieran todos los ríos de la Tierra?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🏞️",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Primer segundo: miles de patos se quedan sentados en el barro, muy ofendidos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦆",
+    "🦆"
+   ],
+   "rotulo": "¿Y mi agua?",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Los puentes ya no cruzan nada, y los pescadores disimulan.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌉",
+    "🎣"
+   ],
+   "rotulo": "Aquí no pica nadie",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Lo raro es que los ríos llevan poquísima agua. Casi toda está en el mar.",
+   "tipo": "versus",
+   "emojis": [
+    "🏞️",
+    "🌊"
+   ],
+   "rotulos": [
+    "Un poquito",
+    "Casi toda"
+   ],
+   "rotulo": "Reparto desigual"
+  },
+  {
+   "texto": "Más de un tercio del agua de los ríos está en una sola cuenca: la del Amazonas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦜",
+    "💧"
+   ],
+   "rotulo": "El campeón",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Su secreto es que no paran. El agua de los ríos se renueva cada tres semanas, más o menos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔄",
+    "💧"
+   ],
+   "rotulo": "Siempre nueva",
+   "fondo": "campo"
+  },
+  {
+   "texto": "Pero sigue lloviendo. Y ahora la lluvia no tiene camino de vuelta al mar.",
+   "tipo": "sello",
+   "emojis": [
+    "🌧️",
+    "⛰️"
+   ],
+   "fondo": "pueblo",
+   "personajes": [
+    "gente"
+   ],
+   "sello": "¡ATASCO!"
+  },
+  {
+   "texto": "Se amontona en los valles. Probablemente nacerían lagos por todas partes, quizá uno en tu calle.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛶",
+    "🏠"
+   ],
+   "rotulo": "Vistas al lago",
+   "fondo": "pueblo",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Mientras tanto, el mar perdería unos diez centímetros cada año.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "centímetros menos al año",
+   "emojis": [
+    "📉"
+   ],
+   "rotulo": "El mar baja"
+  },
+  {
+   "texto": "¿Y el final? Los lagos se llenarían, rebosarían y el agua correría cuesta abajo.",
+   "tipo": "sello",
+   "emojis": [
+    "💧",
+    "⛰️"
+   ],
+   "fondo": "volcan",
+   "sello": "¡UN RÍO!"
+  },
+  {
+   "texto": "Vamos, que la Tierra volvería a inventar los ríos. ¿Cuál es el más cercano a tu casa?",
+   "tipo": "emoji",
+   "emojis": [
+    "🏞️",
+    "🦆"
+   ],
+   "rotulo": "¡Han vuelto!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "id": "230-si-tuvieras-la-sangre-fria-como-un-lagarto",
+ "titulo": "¿Qué pasaría si tuvieras la sangre fría como un lagarto? 🦎",
+ "descripcion": "Comerías mucho menos, pero no podrías salir de casa sin tomar el sol.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#animales",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "sangre fría",
+  "diez veces",
+  "cuatro veces",
+  "iguanas",
+  "Sol"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SANGRE FRÍA?",
+  "emojis": [
+   "🦎",
+   "☀️"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario. \"Sangre fría\" es una forma popular de decir ectotermo: un animal que depende del calor del ambiente; su sangre puede estar caliente. Las ecuaciones de gasto energético de Nagy (2005) dan, para un animal de 250 g, un gasto unas 10-12 veces mayor en mamíferos que en reptiles. La diferencia baja con el tamaño: extrapolando las mismas ecuaciones a 70 kg sale unas 4 veces, y es solo una estimación orientativa para una persona. Las iguanas verdes de Florida se quedan aletargadas y pueden caer de los árboles con temperaturas de unos 4-9 °C; muchas se recuperan al calentarse, aunque un frío prolongado puede matarlas. Que una persona pudiera vivir así es fantasía.",
+ "fuentes": [
+  "Nagy, K. A. (2005), \"Field metabolic rate and body size\", Journal of Experimental Biology 208: 1621-1625",
+  "NPR (2020), \"When Winter Hits Florida, Iguanas Fall From Trees\"",
+  "Servicio Meteorológico Nacional de EE. UU. (NWS Miami), aviso de enero de 2020"
+ ],
+ "claves": [
+  "sangre fría",
+  "diez veces",
+  "cuatro veces",
+  "iguanas",
+  "Sol"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tuvieras la sangre fría como un lagarto?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🦎",
+    "🥶"
+   ]
+  },
+  {
+   "texto": "Suena el despertador. Quieres apagarlo, pero tu brazo tarda un minuto en llegar.",
+   "tipo": "emoji",
+   "emojis": [
+    "⏰",
+    "🐌"
+   ],
+   "rotulo": "Cargando...",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Tu cuerpo ya no fabrica bastante calor. Necesitas enchufarte al Sol.",
+   "tipo": "emoji",
+   "emojis": [
+    "☀️",
+    "🔌"
+   ],
+   "rotulo": "Modo solar",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Media hora en el balcón y ya puedes atarte los zapatos.",
+   "tipo": "emoji",
+   "emojis": [
+    "👟",
+    "☀️"
+   ],
+   "rotulo": "¡Batería llena!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Tiene una ventaja enorme: casi no gastas energía en calentarte.",
+   "tipo": "sello",
+   "emojis": [
+    "🔥",
+    "💸"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "sello": "¡AHORRO!"
+  },
+  {
+   "texto": "Un lagarto pequeño gasta unas diez veces menos que un mamífero de su peso.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "veces menos energía",
+   "emojis": [
+    "🦎"
+   ],
+   "rotulo": "Bajo consumo"
+  },
+  {
+   "texto": "A tu tamaño, según una estimación, serían unas cuatro veces menos. Adiós a la merienda.",
+   "tipo": "duda",
+   "emojis": [
+    "🥪",
+    "🍌"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "nino"
+   ],
+   "accion": "triste",
+   "sello": "¿CUATRO?"
+  },
+  {
+   "texto": "Lo malo llega en invierno. En Florida, cuando hace mucho frío, algunas iguanas se quedan paralizadas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦎",
+    "🥶"
+   ],
+   "rotulo": "Pausa",
+   "fondo": "nieve"
+  },
+  {
+   "texto": "Y se caen de los árboles. Hasta el servicio del tiempo ha avisado.",
+   "tipo": "sello",
+   "emojis": [
+    "🌴",
+    "🦎"
+   ],
+   "fondo": "bosque",
+   "sello": "¡PLOF!"
+  },
+  {
+   "texto": "Muchas despiertan al calentarse y se van como si nada. Tú harías eso en la oficina.",
+   "tipo": "emoji",
+   "emojis": [
+    "💼",
+    "☕"
+   ],
+   "rotulo": "Vuelvo en abril",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "tumbado"
+  },
+  {
+   "texto": "Así que tu calor cuesta comida, pero te deja vivir de noche. ¿Lo cambiarías?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌙",
+    "🍕"
+   ],
+   "rotulo": "Gracias, cuerpo",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

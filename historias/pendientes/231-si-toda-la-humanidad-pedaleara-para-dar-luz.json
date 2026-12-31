@@ -1,0 +1,188 @@
+{
+ "id": "231-si-toda-la-humanidad-pedaleara-para-dar-luz",
+ "titulo": "¿Qué pasaría si toda la humanidad pedaleara para dar luz al mundo? 🚴",
+ "descripcion": "Más de ocho mil millones de bicis contra todos los enchufes del planeta.",
+ "hashtags": [
+  "#quepasariasi",
+  "#humanidad",
+  "#energia",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "pedaleara",
+  "cien vatios",
+  "tostada",
+  "cuarta parte",
+  "céntimos"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿TODOS A PEDALEAR?",
+  "emojis": [
+   "🚴",
+   "💡"
+  ]
+ },
+ "nota_veracidad": "Cuenta propia. Se supone que cada persona mantiene 100 vatios, un ritmo razonable para un adulto pero muy generoso para bebés y mayores, y que no se pierde nada por el camino. 8.200 millones x 100 W = 0,82 teravatios. Según Ember, el mundo usó unos 31.779 TWh de electricidad en 2025, una media de 3,6 teravatios: pedaleando se cubriría cerca del 23 %. Una hora a 100 W son 0,1 kWh; el precio depende del país, pero suele ser de céntimos. El vídeo del ciclista olímpico y la tostadora de 700 W es de 2015; fue una demostración, no un experimento científico. El cuerpo convierte en pedaleo solo alrededor de una cuarta parte de la energía de la comida.",
+ "fuentes": [
+  "Ember (2026), Global Electricity Review 2026",
+  "Naciones Unidas, World Population Prospects 2024",
+  "Cycling Weekly (2015), \"Olympic cyclist versus toaster\""
+ ],
+ "claves": [
+  "pedaleara",
+  "cien vatios",
+  "tostada",
+  "cuarta parte",
+  "céntimos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si toda la humanidad pedaleara para dar luz al mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🚴",
+    "💡"
+   ]
+  },
+  {
+   "texto": "Se apagan las centrales y nos reparten una bici a cada uno. Incluso a tu abuelo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚲",
+    "🚲"
+   ],
+   "rotulo": "Sin excusas",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "anciano",
+    "chica"
+   ]
+  },
+  {
+   "texto": "Más de ocho mil millones de personas, todas pedaleando.",
+   "tipo": "numero",
+   "valor": "8.200.000.000",
+   "unidad": "ciclistas",
+   "emojis": [
+    "🚴"
+   ],
+   "rotulo": "¡Menudo pelotón!"
+  },
+  {
+   "texto": "Digamos que cada una mantiene unos cien vatios. Es un ritmo alegre, de los que hacen sudar.",
+   "tipo": "emoji",
+   "emojis": [
+    "💦",
+    "⚡"
+   ],
+   "rotulo": "Cien vatios",
+   "fondo": "campo",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Es mucho? Un ciclista olímpico probó a mover una tostadora de setecientos.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚴",
+    "🍞"
+   ],
+   "rotulo": "Reto desayuno",
+   "fondo": "laboratorio",
+   "personajes": [
+    "atleta",
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Lo dio todo, acabó agotado… y consiguió una tostada.",
+   "tipo": "sello",
+   "emojis": [
+    "🍞",
+    "😮‍💨"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "tumbado",
+   "sello": "¡UNA!"
+  },
+  {
+   "texto": "Ahora, todos juntos. Tres, dos, uno… ¡a pedalear!",
+   "tipo": "emoji",
+   "emojis": [
+    "🚴",
+    "🌍"
+   ],
+   "rotulo": "¡Vamos!",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Y no llega. Cubriríamos menos de la cuarta parte de la electricidad que usa el mundo.",
+   "tipo": "versus",
+   "emojis": [
+    "🚴",
+    "🔌"
+   ],
+   "rotulos": [
+    "Lo que damos",
+    "Lo que usamos"
+   ],
+   "rotulo": "Faltan piernas"
+  },
+  {
+   "texto": "Además, nadie puede parar. Ni para dormir, ni para ir al baño.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚽",
+    "😴"
+   ],
+   "rotulo": "Turno infinito",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y con tanto ejercicio, tendríamos un hambre de lobo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍝",
+    "🍌",
+    "🥪"
+   ],
+   "rotulo": "¡Más pasta!",
+   "fondo": "casa",
+   "personajes": [
+    "hombre",
+    "nino"
+   ]
+  },
+  {
+   "texto": "Lo mejor: una hora de tu pedaleo valdría unos céntimos. ¿Qué enchufe apagarías tú primero?",
+   "tipo": "emoji",
+   "emojis": [
+    "🪙",
+    "🔌"
+   ],
+   "rotulo": "Gran sueldo",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

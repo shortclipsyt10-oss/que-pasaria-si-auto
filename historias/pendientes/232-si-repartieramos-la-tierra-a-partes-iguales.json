@@ -1,0 +1,182 @@
+{
+ "id": "232-si-repartieramos-la-tierra-a-partes-iguales",
+ "titulo": "¿Qué pasaría si repartiéramos la Tierra a partes iguales? 🌍",
+ "descripcion": "Te toca un trozo de tierra, otro de mar y dos millones y medio de hormigas.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#humanidad",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "partes iguales",
+  "campos de fútbol",
+  "mar",
+  "hormigas",
+  "vecino"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿TU TROZO DE TIERRA?",
+  "emojis": [
+   "🌍",
+   "🍰"
+  ]
+ },
+ "nota_veracidad": "Reparto imaginario con cuentas propias para 8.200 millones de personas. Tierra firme: 149 millones de km², unas 1,8 hectáreas por persona, equivalentes a 2,5 campos de fútbol de 105 x 68 m. Océano: 361 millones de km², unas 4,4 hectáreas, más de seis campos. El volumen del mar (unos 1.335 millones de km³) da 0,16 km³ por persona, un cubo de unos 550 m de lado. Cerca de una décima parte de la tierra está cubierta de hielo. Hay al menos 20.000 billones de hormigas, unos 2,5 millones por persona (Schultheiss et al., 2022). Si las parcelas fueran cuadradas e iguales, los vecinos estarían a unos 135 m. No es una propuesta: solo sirve para hacerse una idea del tamaño del planeta.",
+ "fuentes": [
+  "NOAA (ETOPO1), \"Volumes of the World's Oceans\"",
+  "Schultheiss, P. et al. (2022), \"The abundance, biomass, and distribution of ants on Earth\", PNAS",
+  "Naciones Unidas, World Population Prospects 2024"
+ ],
+ "claves": [
+  "partes iguales",
+  "campos de fútbol",
+  "mar",
+  "hormigas",
+  "vecino"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si repartiéramos la Tierra a partes iguales?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌍",
+    "🍰"
+   ]
+  },
+  {
+   "texto": "Cortamos el planeta como una tarta. Un trozo por persona, y sin pelearse.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍰",
+    "🔪"
+   ],
+   "rotulo": "¿Quién reparte?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "De tierra firme te tocan unos dos campos de fútbol y medio.",
+   "tipo": "numero",
+   "valor": "2,5",
+   "unidad": "campos de fútbol",
+   "emojis": [
+    "⚽"
+   ],
+   "rotulo": "Todo tuyo"
+  },
+  {
+   "texto": "Parece un chollo. Pero antes de poner la piscina, mira bien el mapa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🗺️",
+    "🏊"
+   ],
+   "rotulo": "Letra pequeña",
+   "fondo": "campo",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Una décima parte de tu terreno está bajo el hielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧊",
+    "🐧"
+   ],
+   "rotulo": "Zona fresquita",
+   "fondo": "nieve",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Otro buen pedazo es desierto. Y otro, montaña con cabras.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌵",
+    "🐐"
+   ],
+   "rotulo": "Con encanto",
+   "fondo": "desierto",
+   "personajes": [
+    "chico"
+   ]
+  },
+  {
+   "texto": "También te toca mar: más de seis campos de fútbol.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌊",
+    "⚽"
+   ],
+   "rotulo": "Parcela con olas",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Y es profundo. Tu agua llenaría un cubo de medio kilómetro de lado.",
+   "tipo": "sello",
+   "emojis": [
+    "🌊",
+    "🧊"
+   ],
+   "fondo": "oceano_profundo",
+   "sello": "¡ENORME!"
+  },
+  {
+   "texto": "El lote incluye mascotas: unos dos millones y medio de hormigas.",
+   "tipo": "numero",
+   "valor": "2.500.000",
+   "unidad": "hormigas para ti",
+   "emojis": [
+    "🐜"
+   ],
+   "rotulo": "Ponles nombre"
+  },
+  {
+   "texto": "¿Y el vecino? A unos ciento treinta metros. Lo oirías cantar en la ducha.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚿",
+    "🎤"
+   ],
+   "rotulo": "¡Baja la voz!",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "mujer"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Somos muchos, pero el planeta es enorme. ¿Tú qué pondrías en tu trozo?",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "🏡"
+   ],
+   "rotulo": "Mi parcela",
+   "fondo": "bosque",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

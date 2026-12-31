@@ -1,0 +1,184 @@
+{
+ "id": "233-si-alguien-vendiera-la-torre-eiffel",
+ "titulo": "¿Qué pasaría si alguien vendiera la Torre Eiffel? Ya pasó 🗼",
+ "descripcion": "París, 1925. Un falso funcionario, un hotel elegante y un comprador muy ilusionado.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#curiosidades",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Torre Eiffel",
+  "chatarreros",
+  "siete mil toneladas",
+  "vergüenza",
+  "antena"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿TORRE EN VENTA?",
+  "emojis": [
+   "🗼",
+   "💰"
+  ]
+ },
+ "nota_veracidad": "Historia real, pero contada muchas veces y con detalles que cambian según la fuente. Victor Lustig se hizo pasar en 1925 por funcionario y ofreció la Torre Eiffel como chatarra a varios comerciantes en un hotel de París; el comprador suele llamarse André Poisson. Las cifras de dinero no son seguras y por eso no se dan. Se cuenta que el comprador no denunció por vergüenza y que Lustig repitió el truco, esta vez con aviso a la policía; hay versiones distintas. La torre tiene unas 7.300 toneladas de hierro. Se inauguró en 1889 con permiso para 20 años y se salvó en gran parte por su utilidad como antena. Los diálogos son inventados.",
+ "fuentes": [
+  "Smithsonian Magazine, \"The Smoothest Con Man That Ever Lived\"",
+  "Maysh, J. (2016), \"The Man Who Sold the Eiffel Tower. Twice.\", Smithsonian Magazine",
+  "Sitio oficial de la Torre Eiffel, \"Who sold the Eiffel Tower?\""
+ ],
+ "claves": [
+  "Torre Eiffel",
+  "chatarreros",
+  "siete mil toneladas",
+  "vergüenza",
+  "antena"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si alguien vendiera la Torre Eiffel? Pues ya pasó.",
+   "tipo": "pregunta",
+   "emojis": [
+    "🗼",
+    "💰"
+   ]
+  },
+  {
+   "texto": "París, mil novecientos veinticinco. Victor Lustig lee que la torre está vieja y cuesta mucho cuidarla.",
+   "tipo": "fecha",
+   "anio": "1925",
+   "emojis": [
+    "📰"
+   ],
+   "rotulo": "Una idea terrible"
+  },
+  {
+   "texto": "Se inventa un cargo: ahora es funcionario del gobierno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎩",
+    "📜"
+   ],
+   "rotulo": "Muy oficial",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ]
+  },
+  {
+   "texto": "Reúne a varios chatarreros en un hotel de lujo y les susurra un secreto.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤫",
+    "🏨"
+   ],
+   "rotulo": "Chsss...",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "La torre se desmonta. Y se vende por piezas.",
+   "tipo": "sello",
+   "emojis": [
+    "🗼",
+    "🔩"
+   ],
+   "fondo": "ciudad",
+   "personajes": [
+    "gente"
+   ],
+   "sello": "¡EN VENTA!"
+  },
+  {
+   "texto": "Son más de siete mil toneladas de hierro. Menuda oferta.",
+   "tipo": "numero",
+   "valor": "7.300",
+   "unidad": "toneladas de hierro",
+   "emojis": [
+    "🗼"
+   ],
+   "rotulo": "Envío no incluido"
+  },
+  {
+   "texto": "Un comprador pica y paga. Lustig hace la maleta y desaparece.",
+   "tipo": "emoji",
+   "emojis": [
+    "💼",
+    "🚂"
+   ],
+   "rotulo": "¡Hasta nunca!",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Cuando el comprador descubre el engaño, cuentan que no lo denunció. Le daba demasiada vergüenza.",
+   "tipo": "emoji",
+   "emojis": [
+    "🙈",
+    "🗼"
+   ],
+   "rotulo": "Ni una palabra",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que, según la leyenda, Lustig volvió e intentó venderla otra vez.",
+   "tipo": "duda",
+   "emojis": [
+    "🗼",
+    "🗼"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "hombre"
+   ],
+   "sello": "¿DOS VECES?"
+  },
+  {
+   "texto": "Lo curioso es que la torre nació con permiso para solo veinte años. La salvó ser una gran antena.",
+   "tipo": "emoji",
+   "emojis": [
+    "📡",
+    "🗼"
+   ],
+   "rotulo": "Trabajo fijo",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Moraleja: si te ofrecen un monumento barato, pide el recibo. ¿Cuál comprarías tú?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧾",
+    "🗽"
+   ],
+   "rotulo": "Sin devolución",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "234-si-buscaras-a-cualquier-persona-con-33-preguntas",
+ "titulo": "¿Y si pudiera encontrarte entre toda la humanidad con 33 preguntas? 🔎",
+ "descripcion": "Solo preguntas de sí o no. Las matemáticas hacen el resto.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#acertijo",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "treinta y tres",
+  "la mitad",
+  "un millón",
+  "sí o no",
+  "preguntas"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿33 PREGUNTAS?",
+  "emojis": [
+   "🔎",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Es la búsqueda binaria: cada respuesta de sí o no puede descartar la mitad de los candidatos. Con 10 preguntas se distinguen 1.024 opciones; con 20, 1.048.576; con 33, 8.589.934.592, más que la población mundial actual (unos 8.300 millones a finales de 2026, según las proyecciones de la ONU). Solo funciona si cada pregunta divide al grupo justo por la mitad y todos dicen la verdad; en la práctica harían falta más. Cuando la población supere los 8.590 millones, probablemente en la década de 2030, el mínimo será 34.",
+ "fuentes": [
+  "Shannon, C. E. (1948), \"A Mathematical Theory of Communication\", Bell System Technical Journal",
+  "Naciones Unidas, World Population Prospects 2024"
+ ],
+ "claves": [
+  "treinta y tres",
+  "la mitad",
+  "un millón",
+  "sí o no",
+  "preguntas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si pudiera encontrarte entre toda la humanidad con treinta y tres preguntas?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🔎",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Solo vale contestar sí o no. Y nada de mentir.",
+   "tipo": "emoji",
+   "emojis": [
+    "✅",
+    "❌"
+   ],
+   "rotulo": "Las reglas",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Empezamos con más de ocho mil millones de sospechosos. Tú eres uno.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔎",
+    "👀"
+   ],
+   "rotulo": "¿Dónde estás?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Primera pregunta: ¿vives en esta mitad del mundo? Dices que no.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌏",
+    "❌"
+   ],
+   "rotulo": "Media humanidad fuera",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¡Puf! Cuatro mil millones de personas se van a merendar.",
+   "tipo": "sello",
+   "emojis": [
+    "🥪",
+    "👋"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "andar",
+   "sello": "¡DESCARTADOS!"
+  },
+  {
+   "texto": "Ese es el truco: cada pregunta buena elimina a la mitad de los que quedan.",
+   "tipo": "versus",
+   "emojis": [
+    "👥",
+    "👤"
+   ],
+   "rotulos": [
+    "Antes",
+    "Después"
+   ],
+   "rotulo": "Siempre la mitad"
+  },
+  {
+   "texto": "Hazlo al revés. Con diez preguntas distingues a unas mil personas: un colegio.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏫",
+    "🔟"
+   ],
+   "rotulo": "Un cole entero",
+   "fondo": "pueblo",
+   "personajes": [
+    "nino",
+    "gente"
+   ]
+  },
+  {
+   "texto": "Con veinte, a más de un millón. Una ciudad enorme.",
+   "tipo": "numero",
+   "valor": "1.048.576",
+   "unidad": "personas",
+   "emojis": [
+    "🏙️"
+   ],
+   "rotulo": "Solo 20 preguntas"
+  },
+  {
+   "texto": "Y con treinta y tres, a más de ocho mil quinientos millones.",
+   "tipo": "numero",
+   "valor": "8.589.934.592",
+   "unidad": "personas",
+   "emojis": [
+    "🌍"
+   ],
+   "rotulo": "¡Cabemos todos!"
+  },
+  {
+   "texto": "Lo difícil es inventar preguntas que partan al grupo justo por la mitad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤔",
+    "✂️"
+   ],
+   "rotulo": "Ahí está el lío",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ]
+  },
+  {
+   "texto": "Te toca. ¿Qué pregunta de sí o no harías primero?",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "❓"
+   ],
+   "rotulo": "¡Escríbela!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
