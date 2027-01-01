@@ -1,0 +1,187 @@
+{
+ "id": "236-si-desapareciera-toda-la-hierba",
+ "titulo": "¿Qué pasaría si desapareciera toda la hierba del mundo? 🌱",
+ "descripcion": "Parece que solo perderíamos el césped. Luego abres la despensa.",
+ "hashtags": [
+  "#quepasariasi",
+  "#naturaleza",
+  "#comida",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "hierba",
+  "trigo",
+  "arroz",
+  "maíz",
+  "bambú",
+  "la mitad"
+ ],
+ "paleta": "comida",
+ "miniatura": {
+  "texto": "¿SIN HIERBA?",
+  "emojis": [
+   "🌱",
+   "🍞"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario. «Hierba» se usa aquí en sentido botánico: la familia de las gramíneas (Poaceae), con unas 12.000 especies, que incluye trigo, arroz, maíz, avena, cebada, caña de azúcar y bambú. Las estimaciones de cuántas calorías de la humanidad vienen de ellas varían según el método: alrededor de la mitad contando solo el consumo directo. El 40 % de la tierra firme (sin Groenlandia ni la Antártida) es una definición amplia de pastizal que incluye sabanas, matorral y tundra, donde no todo son gramíneas. La reacción de los animales y el menú final son humor; el azúcar también puede salir de la remolacha.",
+ "fuentes": [
+  "White, R., Murray, S. y Rohweder, M. (2000), \"Pilot Analysis of Global Ecosystems: Grassland Ecosystems\", World Resources Institute",
+  "Peterson, P. M. (2013), \"Poaceae (Gramineae)\", eLS, Smithsonian"
+ ],
+ "claves": [
+  "hierba",
+  "trigo",
+  "arroz",
+  "maíz",
+  "bambú",
+  "la mitad"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si desapareciera toda la hierba del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌱",
+    "❓"
+   ]
+  },
+  {
+   "texto": "Primer segundo: los futbolistas resbalan en el barro y una vaca mira al suelo, indignada.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐄",
+    "⚽"
+   ],
+   "rotulo": "¿Y mi almuerzo?",
+   "fondo": "campo",
+   "personajes": [
+    "atleta"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Piensas: bueno, un césped menos que cortar. Y te vas a desayunar.",
+   "tipo": "emoji",
+   "emojis": [
+    "😌",
+    "☕"
+   ],
+   "rotulo": "Sin problema",
+   "fondo": "casa",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "Pero no hay pan. Porque el trigo es una hierba.",
+   "tipo": "sello",
+   "emojis": [
+    "🍞",
+    "🌾"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste",
+   "sello": "¡SORPRESA!"
+  },
+  {
+   "texto": "El arroz, también. Y el maíz. Despídete de las palomitas.",
+   "tipo": "lista",
+   "items": [
+    [
+     "🍞",
+     "Trigo"
+    ],
+    [
+     "🍚",
+     "Arroz"
+    ],
+    [
+     "🍿",
+     "Maíz"
+    ]
+   ],
+   "rotulo": "Todo era hierba"
+  },
+  {
+   "texto": "De esa familia sale más o menos la mitad de las calorías que come la humanidad.",
+   "tipo": "numero",
+   "valor": "50",
+   "unidad": "% de las calorías, más o menos",
+   "emojis": [
+    "🍽️"
+   ],
+   "rotulo": "Medio plato vacío"
+  },
+  {
+   "texto": "La caña de azúcar es otra hierba. Las tartas empiezan a sudar.",
+   "tipo": "emoji",
+   "emojis": [
+    "🍰",
+    "🍬"
+   ],
+   "rotulo": "Menos dulce",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "nino"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Y el bambú? Una hierba gigante. El panda exige hablar con el encargado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐼",
+    "🎋"
+   ],
+   "rotulo": "Queja formal",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Praderas, sabanas y similares cubren cerca del cuarenta por ciento de la tierra firme.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦓",
+    "🦒"
+   ],
+   "rotulo": "Comedor cerrado",
+   "fondo": "desierto"
+  },
+  {
+   "texto": "Sin raíces que lo sujeten, muchísimo suelo saldría volando con el viento.",
+   "tipo": "sello",
+   "emojis": [
+    "💨",
+    "🟤"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "triste",
+   "sello": "¡POLVO!"
+  },
+  {
+   "texto": "Nos quedarían patatas, lentejas y mucho respeto por el césped. ¿Qué echarías más de menos?",
+   "tipo": "emoji",
+   "emojis": [
+    "🥔",
+    "🌱"
+   ],
+   "rotulo": "Perdón, hierba",
+   "fondo": "tierra",
+   "animo": "triste"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

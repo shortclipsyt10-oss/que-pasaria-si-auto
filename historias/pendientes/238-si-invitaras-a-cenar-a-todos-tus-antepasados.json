@@ -1,0 +1,184 @@
+{
+ "id": "238-si-invitaras-a-cenar-a-todos-tus-antepasados",
+ "titulo": "¿Y si invitaras a cenar a todos tus antepasados? 🍽️",
+ "descripcion": "Empiezas con dos sillas. Treinta generaciones después, no cabéis en el planeta.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#familia",
+  "#matematicas",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "antepasados",
+  "mil millones",
+  "el doble",
+  "repetidos",
+  "primos"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿CUÁNTOS SON?",
+  "emojis": [
+   "🍽️",
+   "👵"
+  ]
+ },
+ "nota_veracidad": "El número de antepasados se duplica en cada generación: 2 padres, 4 abuelos, 1.024 en la décima, 1.048.576 en la vigésima y 1.073.741.824 en la trigésima. Treinta generaciones son unos 750-900 años (a 25-30 años cada una), cuando la población mundial se estima en unos 400 millones. Como no puede haber más antepasados que personas, muchos ocupan varias ramas del árbol a la vez (colapso genealógico). El modelo de Rohde, Olson y Chang calcula que el antepasado común más reciente de toda la humanidad vivió hace solo unos pocos miles de años; es una simulación con supuestos simplificados, no una persona identificada.",
+ "fuentes": [
+  "Rohde, D. L. T., Olson, S. y Chang, J. T. (2004), \"Modelling the recent common ancestry of all living humans\", Nature",
+  "Oficina del Censo de EE. UU., Historical Estimates of World Population"
+ ],
+ "claves": [
+  "antepasados",
+  "mil millones",
+  "el doble",
+  "repetidos",
+  "primos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si invitaras a cenar a todos tus antepasados?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🍽️",
+    "👵"
+   ]
+  },
+  {
+   "texto": "Llegan tus padres: dos sillas. Luego tus abuelos: cuatro. Todo bajo control.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪑",
+    "🍲"
+   ],
+   "rotulo": "Cena tranquila",
+   "fondo": "casa",
+   "personajes": [
+    "mujer",
+    "hombre",
+    "anciano"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Cada generación hacia atrás trae el doble de gente. Y todos opinan de tu peinado.",
+   "tipo": "emoji",
+   "emojis": [
+    "💇",
+    "🗣️"
+   ],
+   "rotulo": "Uy, uy",
+   "fondo": "casa",
+   "personajes": [
+    "anciano",
+    "chica",
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Diez generaciones atrás ya necesitas mil veinticuatro sillas.",
+   "tipo": "numero",
+   "valor": "1.024",
+   "unidad": "sillas",
+   "emojis": [
+    "🪑"
+   ],
+   "rotulo": "Alquila un salón"
+  },
+  {
+   "texto": "Veinte atrás: más de un millón de invitados. Solo en esa fila.",
+   "tipo": "numero",
+   "valor": "1.048.576",
+   "unidad": "invitados",
+   "emojis": [
+    "🍕"
+   ],
+   "rotulo": "Pide más pizza"
+  },
+  {
+   "texto": "Y treinta atrás, hacia la Edad Media, más de mil millones.",
+   "tipo": "numero",
+   "valor": "1.073.741.824",
+   "unidad": "invitados",
+   "emojis": [
+    "🏰"
+   ],
+   "rotulo": "¡Socorro!"
+  },
+  {
+   "texto": "Pero hay un problema: entonces no vivía tanta gente en todo el mundo.",
+   "tipo": "sello",
+   "emojis": [
+    "🌍",
+    "🤨"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "reina",
+    "soldado"
+   ],
+   "sello": "¡IMPOSIBLE!"
+  },
+  {
+   "texto": "Serían unos cuatrocientos millones. ¿De dónde salen los demás?",
+   "tipo": "versus",
+   "emojis": [
+    "🪑",
+    "🧍"
+   ],
+   "rotulos": [
+    "Sillas",
+    "Personas"
+   ],
+   "rotulo": "No cuadra"
+  },
+  {
+   "texto": "De ninguna parte: están repetidos. La misma persona sale en muchas ramas de tu árbol.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "👯"
+   ],
+   "rotulo": "Silla doble",
+   "fondo": "bosque",
+   "personajes": [
+    "granjero",
+    "granjero"
+   ]
+  },
+  {
+   "texto": "Y según un modelo, toda la humanidad comparte un antepasado de hace solo unos miles de años.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤝",
+    "🧬"
+   ],
+   "rotulo": "Familia numerosa",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "O sea, que somos primos lejanos. ¿A qué antepasado sentarías a tu lado?",
+   "tipo": "emoji",
+   "emojis": [
+    "🥂",
+    "💬"
+   ],
+   "rotulo": "Hola, primo",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

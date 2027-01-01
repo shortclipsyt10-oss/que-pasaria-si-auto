@@ -1,0 +1,195 @@
+{
+ "id": "240-si-llegaras-a-un-hotel-infinito-y-estuviera-lleno",
+ "titulo": "¿Y si llegaras a un hotel infinito y estuviera lleno? 🏨",
+ "descripcion": "Está completo, pero siempre hay sitio. El acertijo más famoso sobre el infinito.",
+ "hashtags": [
+  "#quepasariasi",
+  "#matematicas",
+  "#acertijo",
+  "#infinito",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "infinito",
+  "infinitas",
+  "lleno",
+  "impares",
+  "Hilbert"
+ ],
+ "paleta": "rareza",
+ "miniatura": {
+  "texto": "¿LLENO? ¡PASA!",
+  "emojis": [
+   "🏨",
+   "🔑"
+  ]
+ },
+ "nota_veracidad": "Es el «hotel de Hilbert», un experimento mental que David Hilbert contó en sus clases de 1924-1925 para mostrar lo raro que es el infinito; lo popularizó George Gamow en 1947. Es matemática correcta, pero un hotel así no puede existir. Para un huésped nuevo, cada uno pasa de la habitación n a la n+1. Para infinitos huéspedes, cada uno pasa de la n a la 2n y quedan libres todas las impares. Funciona con infinitos «numerables», los que se pueden poner en fila; hay infinitos mayores, como el de los números reales, que no cabrían.",
+ "fuentes": [
+  "Hilbert, D. (1924-1925), lecciones \"Über das Unendliche\", Universidad de Gotinga",
+  "Gamow, G. (1947), \"One Two Three... Infinity\""
+ ],
+ "claves": [
+  "infinito",
+  "infinitas",
+  "lleno",
+  "impares",
+  "Hilbert"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si llegaras a un hotel infinito y estuviera lleno?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🏨",
+    "♾️"
+   ]
+  },
+  {
+   "texto": "Es de noche, llueve y hay infinitas habitaciones. Todas ocupadas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏨",
+    "🌧️"
+   ],
+   "rotulo": "Completo",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Pero el recepcionista sonríe: «Tranquila, siempre hay sitio».",
+   "tipo": "emoji",
+   "emojis": [
+    "🛎️",
+    "😏"
+   ],
+   "rotulo": "¿Cómo?",
+   "fondo": "palacio",
+   "personajes": [
+    "hombre",
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Pide a cada huésped que se mude a la habitación siguiente.",
+   "tipo": "emoji",
+   "emojis": [
+    "📢",
+    "🧳"
+   ],
+   "rotulo": "Todos al pasillo",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "El de la uno pasa a la dos. El de la dos, a la tres. Y así siempre.",
+   "tipo": "versus",
+   "emojis": [
+    "🚪",
+    "🚪"
+   ],
+   "rotulos": [
+    "Tu puerta",
+    "La siguiente"
+   ],
+   "rotulo": "Un pasito"
+  },
+  {
+   "texto": "No hay última habitación, así que nadie se queda fuera. ¡Y la uno está libre!",
+   "tipo": "sello",
+   "emojis": [
+    "🔑",
+    "🛏️"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar",
+   "sello": "¡TUYA!"
+  },
+  {
+   "texto": "Te duermes. Y entonces llega un autobús con infinitos turistas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚌",
+    "📸"
+   ],
+   "rotulo": "Ay, madre",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Nuevo truco: cada huésped multiplica su número por dos y se muda ahí.",
+   "tipo": "emoji",
+   "emojis": [
+    "✖️",
+    "🧳"
+   ],
+   "rotulo": "Otra mudanza",
+   "fondo": "palacio",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Ahora ocupan solo las pares. Quedan libres las impares, que también son infinitas.",
+   "tipo": "sello",
+   "emojis": [
+    "🔑",
+    "🔑"
+   ],
+   "fondo": "palacio",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar",
+   "sello": "¡CABEN TODOS!"
+  },
+  {
+   "texto": "Lo imaginó el matemático David Hilbert para enseñar lo raro que es el infinito.",
+   "tipo": "emoji",
+   "emojis": [
+    "♾️",
+    "🎓"
+   ],
+   "rotulo": "No existe, pero funciona",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Eso sí, pobre quien limpie. ¿Te quedarías, sabiendo que te despiertan en cada mudanza?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧹",
+    "😴"
+   ],
+   "rotulo": "Cero estrellas",
+   "fondo": "palacio",
+   "personajes": [
+    "mujer",
+    "chica"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

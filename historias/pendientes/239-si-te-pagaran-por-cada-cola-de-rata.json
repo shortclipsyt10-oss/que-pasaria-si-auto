@@ -1,0 +1,182 @@
+{
+ "id": "239-si-te-pagaran-por-cada-cola-de-rata",
+ "titulo": "¿Qué pasaría si te pagaran por cada cola de rata? 🐀",
+ "descripcion": "Pasó de verdad en Hanói, en 1902. El plan era perfecto… hasta que apareció una rata sin cola.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#curiosidades",
+  "#historiareal",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "colas",
+  "rata",
+  "Hanói",
+  "un céntimo",
+  "criaderos"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿PAGAR POR COLAS?",
+  "emojis": [
+   "🐀",
+   "🪙"
+  ]
+ },
+ "nota_veracidad": "Historia real: Hanói, 1902, durante la administración colonial francesa y en plena campaña contra la peste. La documentó el historiador Michael Vann a partir de archivos coloniales. Primero se pagó a cuadrillas de cazadores, con un máximo de 20.114 ratas contadas el 12 de junio de 1902; después se ofreció a la población un céntimo por cola. Se vieron ratas vivas sin cola y se descubrieron criaderos en las afueras, y el pago se canceló. La explicación de por qué las soltaban (para que criaran) es la interpretación habitual. El diálogo y los gestos son recreación humorística.",
+ "fuentes": [
+  "Vann, M. G. (2003), \"Of Rats, Rice, and Race: The Great Hanoi Rat Massacre\", French Colonial History",
+  "Vann, M. G. y Clarke, L. (2018), \"The Great Hanoi Rat Hunt\", Oxford University Press"
+ ],
+ "claves": [
+  "colas",
+  "rata",
+  "Hanói",
+  "un céntimo",
+  "criaderos"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si te pagaran por cada cola de rata?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🐀",
+    "🪙"
+   ]
+  },
+  {
+   "texto": "No hace falta imaginarlo. Pasó en Hanói, en mil novecientos dos.",
+   "tipo": "fecha",
+   "anio": "1902",
+   "emojis": [
+    "🐀"
+   ],
+   "rotulo": "Historia real"
+  },
+  {
+   "texto": "La ciudad estrenaba alcantarillas modernas. A las ratas les encantaron.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "🐀"
+   ],
+   "rotulo": "Hotel de lujo",
+   "fondo": "ciudad_noche"
+  },
+  {
+   "texto": "Contrataron cazadores. En un solo día contaron más de veinte mil ratas.",
+   "tipo": "numero",
+   "valor": "20.114",
+   "unidad": "ratas en un día",
+   "emojis": [
+    "🐀"
+   ],
+   "rotulo": "Y seguían saliendo"
+  },
+  {
+   "texto": "Entonces el gobierno tuvo una idea: un céntimo por cola para cualquier vecino.",
+   "tipo": "emoji",
+   "emojis": [
+    "🪙",
+    "📜"
+   ],
+   "rotulo": "Se busca: cola",
+   "fondo": "pueblo",
+   "personajes": [
+    "hombre",
+    "gente"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Solo la cola, porque nadie quería la oficina llena de ratas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏢",
+    "🤢"
+   ],
+   "rotulo": "Muy sensato",
+   "fondo": "ciudad",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Las colas llegaban a montones. ¡Qué éxito!",
+   "tipo": "sello",
+   "emojis": [
+    "📈",
+    "🎉"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar",
+   "sello": "¡FUNCIONA!"
+  },
+  {
+   "texto": "Hasta que alguien vio pasar una rata muy viva y sin cola. Y luego otra.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐀",
+    "👀"
+   ],
+   "rotulo": "Un momento…",
+   "fondo": "pueblo_noche",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "La gente cortaba la cola y soltaba la rata, para que tuviera más ratitas.",
+   "tipo": "emoji",
+   "emojis": [
+    "✂️",
+    "🐀"
+   ],
+   "rotulo": "Negocio redondo",
+   "fondo": "pueblo",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "En las afueras descubrieron incluso criaderos de ratas.",
+   "tipo": "sello",
+   "emojis": [
+    "🐀",
+    "🏠"
+   ],
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "sello": "¡GRANJAS!"
+  },
+  {
+   "texto": "Se acabó el pago. Moraleja: cuidado con lo que premias. ¿Tú habrías hecho trampa?",
+   "tipo": "emoji",
+   "emojis": [
+    "🏆",
+    "🤔"
+   ],
+   "rotulo": "Di la verdad",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

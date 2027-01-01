@@ -1,0 +1,182 @@
+{
+ "id": "237-si-tuvieras-cuatro-brazos",
+ "titulo": "¿Qué pasaría si tuvieras cuatro brazos? 💪",
+ "descripcion": "Suena a superpoder. Y la ciencia ya ha probado algo parecido, con un pulgar de más.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#cerebro",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "cuatro brazos",
+  "pulgar",
+  "cerebro",
+  "sesenta",
+  "pez"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿CUATRO BRAZOS?",
+  "emojis": [
+   "💪",
+   "🧠"
+  ]
+ },
+ "nota_veracidad": "Nadie ha tenido cuatro brazos funcionales: el escenario es imaginario. Cada brazo (con antebrazo y mano) tiene 30 huesos y pesa cerca del 5 % del cuerpo, así que dos más serían 60 huesos y unos 7 kg en una persona de 70. El «tercer pulgar» robótico, diseñado por Dani Clode, es real y se maneja con los dedos de los pies: en una prueba con 596 personas de 3 a 96 años, cerca del 98 % logró mover objetos con él en el primer minuto. En otro estudio, tras cinco días de uso, cambió ligeramente la representación de la mano en el cerebro. Suponer que aprenderíamos a usar brazos enteros es especulación. Los vertebrados terrestres descienden de peces con dos pares de aletas.",
+ "fuentes": [
+  "Clode, D. et al. (2024), \"Evaluating initial usability of a hand augmentation device across a large and diverse sample\", Science Robotics",
+  "Kieliba, P. et al. (2021), \"Robotic hand augmentation drives changes in neural body representation\", Science Robotics",
+  "de Leva, P. (1996), Journal of Biomechanics"
+ ],
+ "claves": [
+  "cuatro brazos",
+  "pulgar",
+  "cerebro",
+  "sesenta",
+  "pez"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si tuvieras cuatro brazos?",
+   "tipo": "pregunta",
+   "emojis": [
+    "💪",
+    "💪"
+   ]
+  },
+  {
+   "texto": "Primer segundo: intentas ponerte la camiseta. Sigues ahí media hora después.",
+   "tipo": "emoji",
+   "emojis": [
+    "👕",
+    "😵"
+   ],
+   "rotulo": "Faltan agujeros",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Llevas sesenta huesos nuevos. Cada brazo trae treinta.",
+   "tipo": "numero",
+   "valor": "60",
+   "unidad": "huesos más",
+   "emojis": [
+    "🦴"
+   ],
+   "rotulo": "Esqueleto ampliado"
+  },
+  {
+   "texto": "Y pesan. En una persona de setenta kilos, unos siete kilos extra colgando.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚖️",
+    "🎒"
+   ],
+   "rotulo": "Mochila incluida",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "andar"
+  },
+  {
+   "texto": "¿Sabrías moverlos? Científicos probaron algo parecido: un pulgar robótico de más.",
+   "tipo": "emoji",
+   "emojis": [
+    "👍",
+    "🤖"
+   ],
+   "rotulo": "El tercer pulgar",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Se controla con los dedos de los pies. Sí, de los pies.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦶",
+    "👍"
+   ],
+   "rotulo": "En serio",
+   "fondo": "laboratorio",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Lo probaron casi seiscientas personas. El noventa y ocho por ciento movió objetos en un minuto.",
+   "tipo": "numero",
+   "valor": "98",
+   "unidad": "% lo consiguió",
+   "emojis": [
+    "🤏"
+   ],
+   "rotulo": "¡A la primera!"
+  },
+  {
+   "texto": "Y tras cinco días de práctica, el cerebro ya representaba la mano un poco distinta.",
+   "tipo": "sello",
+   "emojis": [
+    "🧠",
+    "✋"
+   ],
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "sello": "¡SE ADAPTA!"
+  },
+  {
+   "texto": "Con dos brazos enteros, quizá también aprenderías. Pero eso nadie lo ha probado.",
+   "tipo": "duda",
+   "emojis": [
+    "🧠",
+    "💪"
+   ],
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "sello": "¿QUIÉN SABE?"
+  },
+  {
+   "texto": "¿Y por qué tenemos cuatro extremidades? Por un pez antiguo con cuatro aletas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐟",
+    "🦴"
+   ],
+   "rotulo": "Gracias, abuelo",
+   "fondo": "bajo_agua"
+  },
+  {
+   "texto": "Pudo salirnos peor. ¿Qué harías tú con dos brazos más?",
+   "tipo": "emoji",
+   "emojis": [
+    "🎸",
+    "🍕"
+   ],
+   "rotulo": "¡Cuéntalo!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "235-si-la-tierra-fuera-la-mitad-de-grande",
+ "titulo": "¿Qué pasaría si la Tierra fuera la mitad de grande? 🌍",
+ "descripcion": "Saltarías el doble y darías antes la vuelta al mundo. Pero el planeta pequeño tiene un problema con el aire.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "la mitad",
+  "el doble",
+  "veinte mil",
+  "aire",
+  "Marte"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿MEDIA TIERRA?",
+  "emojis": [
+   "🌍",
+   "📏"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario: una Tierra con la mitad de diámetro y la misma densidad media. Con esas condiciones, la gravedad y la velocidad de escape se reducen a la mitad (de 9,8 a 4,9 m/s² y de 11,2 a 5,6 km/s), la superficie a la cuarta parte y el contorno a unos 20.000 km. Con la misma proporción de mar, quedarían unos 37 millones de km² de tierra firme, menos que Asia (unos 44,6). Son cuentas propias con datos de la NASA. Marte mide algo más de la mitad que la Tierra, pero es menos denso. Que la Tierra pequeña acabara como Marte es una posibilidad razonable, no una certeza: dependería también del campo magnético, los volcanes y la distancia al Sol, y tardaría muchísimo.",
+ "fuentes": [
+  "NASA, Earth Fact Sheet y Mars Fact Sheet",
+  "Jakosky, B. M. et al. (2018), \"Loss of the Martian atmosphere to space\", Icarus (misión MAVEN)"
+ ],
+ "claves": [
+  "la mitad",
+  "el doble",
+  "veinte mil",
+  "aire",
+  "Marte"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Tierra fuera la mitad de grande?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌍",
+    "📏"
+   ]
+  },
+  {
+   "texto": "Primer segundo: pesas la mitad. La báscula te pide perdón por todo.",
+   "tipo": "emoji",
+   "emojis": [
+    "⚖️",
+    "🎉"
+   ],
+   "rotulo": "¡Qué ligereza!",
+   "fondo": "casa",
+   "personajes": [
+    "mujer"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Saltas el doble de alto. Y tu gato también, así que esconde los jarrones.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐈",
+    "🏺"
+   ],
+   "rotulo": "Peligro en casa",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Dar la vuelta al mundo serían unos veinte mil kilómetros. La mitad que ahora.",
+   "tipo": "numero",
+   "valor": "20.000",
+   "unidad": "kilómetros",
+   "emojis": [
+    "🧳"
+   ],
+   "rotulo": "Vuelta al mundo exprés"
+  },
+  {
+   "texto": "Y el horizonte estaría más cerca. Los barcos desaparecerían antes de tu vista.",
+   "tipo": "emoji",
+   "emojis": [
+    "⛵",
+    "👀"
+   ],
+   "rotulo": "¿Dónde se ha metido?",
+   "fondo": "playa",
+   "personajes": [
+    "chica",
+    "marinero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Lo malo es el espacio. La superficie no baja a la mitad: baja a la cuarta parte.",
+   "tipo": "versus",
+   "emojis": [
+    "🌍",
+    "🪙"
+   ],
+   "rotulos": [
+    "Ahora",
+    "Cuatro veces menos"
+   ],
+   "rotulo": "Toca apretarse"
+  },
+  {
+   "texto": "Toda la tierra firme cabría dentro de Asia. Adiós, aparcamiento.",
+   "tipo": "sello",
+   "emojis": [
+    "🚗",
+    "🚗"
+   ],
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "sello": "¡COMPLETO!"
+  },
+  {
+   "texto": "Y hay un problema peor: una Tierra pequeña sujeta peor el aire.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🎈"
+   ],
+   "rotulo": "Se nos escapa",
+   "fondo": "tierra",
+   "animo": "miedo"
+  },
+  {
+   "texto": "Mira a Marte. Mide poco más de la mitad y perdió casi todo su aire en el espacio.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🔭"
+   ],
+   "rotulo": "Un aviso rojo",
+   "fondo": "marte",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "A nosotros quizá nos pasaría igual, aunque tardaría muchísimo tiempo.",
+   "tipo": "duda",
+   "emojis": [
+    "🌍",
+    "⏳"
+   ],
+   "fondo": "espacio",
+   "sello": "¿OTRO MARTE?"
+  },
+  {
+   "texto": "Así que nuestra talla no está nada mal. ¿Tú la cambiarías por saltar el doble?",
+   "tipo": "emoji",
+   "emojis": [
+    "💙",
+    "🤸"
+   ],
+   "rotulo": "Talla perfecta",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
