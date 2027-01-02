@@ -1,0 +1,184 @@
+{
+ "id": "246-si-un-pais-cambiara-de-carril-en-una-noche",
+ "titulo": "¿Qué pasaría si un país cambiara de carril en una noche? 🚗",
+ "descripcion": "Suecia lo hizo en 1967: se acostó conduciendo por la izquierda y se levantó por la derecha.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#suecia",
+  "#coches",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "Suecia",
+  "izquierda",
+  "derecha",
+  "señales",
+  "accidentes"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿TODOS AL OTRO LADO?",
+  "emojis": [
+   "🚗",
+   "↔️"
+  ]
+ },
+ "nota_veracidad": "Historia real: el Dagen H (Día H), el domingo 3 de septiembre de 1967 a las cinco de la mañana. El número de señales cambiadas se cita entre 350.000 y 360.000 según la fuente. El lunes siguiente hubo 125 accidentes de tráfico registrados, frente a los 130-198 de otros lunes. El efecto fue temporal: la explicación habitual es que la gente conducía con más cuidado y con límites de velocidad más bajos, y en unas semanas o meses las cifras volvieron a lo normal. Las escenas de despistes son humor.",
+ "fuentes": [
+  "Enciclopedia Wikipedia, \"Dagen H\" (con referencias a prensa sueca)",
+  "Mental Floss, \"The Day Everyone in Sweden Had to Start Driving On the Other Side of the Road\"",
+  "Hagerty, \"Dagen H: The day Sweden's drivers crossed a line\""
+ ],
+ "claves": [
+  "Suecia",
+  "izquierda",
+  "derecha",
+  "señales",
+  "accidentes"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si un país entero cambiara de carril en una noche?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🚗",
+    "🌙"
+   ]
+  },
+  {
+   "texto": "Suecia lo hizo, en mil novecientos sesenta y siete.",
+   "tipo": "fecha",
+   "anio": "1967",
+   "emojis": [
+    "🚗"
+   ],
+   "rotulo": "El Día H"
+  },
+  {
+   "texto": "Allí conducían por la izquierda. Sus vecinos, por la derecha. Cruzar la frontera era un lío.",
+   "tipo": "versus",
+   "emojis": [
+    "⬅️",
+    "➡️"
+   ],
+   "rotulos": [
+    "Suecia",
+    "Vecinos"
+   ],
+   "rotulo": "¡Cuidado!"
+  },
+  {
+   "texto": "Para que nadie lo olvidara, pusieron el aviso hasta en los cartones de leche.",
+   "tipo": "emoji",
+   "emojis": [
+    "🥛",
+    "📢"
+   ],
+   "rotulo": "Desayuno informativo",
+   "fondo": "casa",
+   "personajes": [
+    "mujer",
+    "nino"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Y en la ropa interior. De verdad.",
+   "tipo": "sello",
+   "emojis": [
+    "🩲",
+    "➡️"
+   ],
+   "sello": "¡POR LA DERECHA!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Hubo hasta una canción pegadiza. Se coló entre las más escuchadas.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎵",
+    "📻"
+   ],
+   "rotulo": "Número de éxitos",
+   "fondo": "casa",
+   "personajes": [
+    "chica",
+    "chico"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Había que cambiar unas trescientas cincuenta mil señales.",
+   "tipo": "numero",
+   "valor": "350.000",
+   "unidad": "señales",
+   "emojis": [
+    "🛑"
+   ],
+   "rotulo": "Noche larga"
+  },
+  {
+   "texto": "Domingo, cinco de la mañana. Los coches se paran, cruzan despacito… y siguen.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚗",
+    "🚌"
+   ],
+   "rotulo": "Con mucho cuidado",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Un desastre total? Pues no.",
+   "tipo": "sello",
+   "emojis": [
+    "🚗",
+    "😮"
+   ],
+   "sello": "¡SORPRESA!",
+   "fondo": "ciudad",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "El lunes siguiente hubo ciento veinticinco accidentes, menos que un lunes normal.",
+   "tipo": "numero",
+   "valor": "125",
+   "unidad": "accidentes",
+   "emojis": [
+    "📉"
+   ],
+   "rotulo": "Menos que antes"
+  },
+  {
+   "texto": "Todos iban con mil ojos. Con el tiempo se confiaron y volvió lo de siempre. ¿Tú te habrías equivocado?",
+   "tipo": "emoji",
+   "emojis": [
+    "👀",
+    "🚗"
+   ],
+   "rotulo": "Sé sincero",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

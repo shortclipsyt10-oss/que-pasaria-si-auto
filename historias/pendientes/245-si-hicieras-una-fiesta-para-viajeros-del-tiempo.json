@@ -1,0 +1,174 @@
+{
+ "id": "245-si-hicieras-una-fiesta-para-viajeros-del-tiempo",
+ "titulo": "¿Y si hicieras una fiesta para viajeros del tiempo? ⏳",
+ "descripcion": "Stephen Hawking la hizo de verdad: globos, champán y una invitación con truco.",
+ "hashtags": [
+  "#quepasariasi",
+  "#historia",
+  "#viajeseneltiempo",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "fiesta",
+  "Stephen Hawking",
+  "invitación",
+  "nadie",
+  "futuro"
+ ],
+ "paleta": "historia",
+ "miniatura": {
+  "texto": "¿VENDRÁ ALGUIEN?",
+  "emojis": [
+   "⏳",
+   "🎈"
+  ]
+ },
+ "nota_veracidad": "La fiesta es real: Stephen Hawking (1942-2018) la celebró el 28 de junio de 2009 en el Gonville and Caius College de Cambridge y repartió las invitaciones después. Él mismo la presentó, con humor, como una prueba experimental de que no se puede viajar al pasado; que no viniera nadie no lo demuestra. Las explicaciones de los invitados son una broma. Lo del cosmonauta también es real: Gennady Padalka acumuló 879 días en órbita y, por la relatividad, su reloj se retrasó unos 0,02 segundos respecto a los de la Tierra. Su récord de permanencia fue superado en 2024.",
+ "fuentes": [
+  "Atlas Obscura, \"When Stephen Hawking Threw a Cocktail Party for Time Travelers\"",
+  "Guinness World Records, \"Most time spent in space\" (Gennady Padalka)",
+  "Euronews (2023), \"The day Stephen Hawking threw a time traveller party\""
+ ],
+ "claves": [
+  "fiesta",
+  "Stephen Hawking",
+  "invitación",
+  "nadie",
+  "futuro"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Y si hicieras una fiesta solo para viajeros del tiempo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "⏳",
+    "🎈"
+   ]
+  },
+  {
+   "texto": "El físico Stephen Hawking la hizo de verdad, en dos mil nueve.",
+   "tipo": "fecha",
+   "anio": "2009",
+   "emojis": [
+    "🎉"
+   ],
+   "rotulo": "Cambridge"
+  },
+  {
+   "texto": "Puso globos, comida y champán. Todo listo para gente de cualquier siglo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🎈",
+    "🍾"
+   ],
+   "rotulo": "Qué elegancia",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Pero la invitación tenía truco: no la envió hasta que la fiesta había terminado.",
+   "tipo": "emoji",
+   "emojis": [
+    "💌",
+    "⏰"
+   ],
+   "rotulo": "Aquí está el truco",
+   "fondo": "casa",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Así, solo podría llegar alguien que viajara al pasado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕰️",
+    "🚪"
+   ],
+   "rotulo": "Plan perfecto",
+   "fondo": "pueblo_noche"
+  },
+  {
+   "texto": "Esperó un buen rato. ¿Y quién vino?",
+   "tipo": "sello",
+   "emojis": [
+    "🪑",
+    "🪑"
+   ],
+   "sello": "¡NADIE!",
+   "fondo": "palacio"
+  },
+  {
+   "texto": "Él bromeó: era la prueba de que no se puede viajar al pasado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧪",
+    "😄"
+   ],
+   "rotulo": "Experimento hecho",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "O quizá se equivocaron de año. O no les gustaba el champán.",
+   "tipo": "duda",
+   "emojis": [
+    "🦖",
+    "🥂"
+   ],
+   "sello": "¿EXCUSAS?",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Hacia el futuro, en cambio, sí se viaja. Solo que poquísimo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🚀",
+    "⏱️"
+   ],
+   "rotulo": "Muy, muy poco",
+   "fondo": "espacio",
+   "personajes": [
+    "astronauta"
+   ]
+  },
+  {
+   "texto": "Un cosmonauta pasó ochocientos setenta y nueve días en órbita y se adelantó dos centésimas de segundo.",
+   "tipo": "numero",
+   "valor": "879",
+   "unidad": "días en órbita",
+   "emojis": [
+    "🛰️"
+   ],
+   "rotulo": "Viajero real"
+  },
+  {
+   "texto": "La próxima fiesta es aquí, en los comentarios. Si vienes del futuro, ¿qué nos cuentas?",
+   "tipo": "emoji",
+   "emojis": [
+    "💬",
+    "👽"
+   ],
+   "rotulo": "Te leemos",
+   "fondo": "ciudad_noche",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

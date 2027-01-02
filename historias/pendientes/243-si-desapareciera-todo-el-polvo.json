@@ -1,0 +1,176 @@
+{
+ "id": "243-si-desapareciera-todo-el-polvo",
+ "titulo": "¿Qué pasaría si desapareciera todo el polvo del mundo? 🧹",
+ "descripcion": "Adiós a limpiar las estanterías. Pero la selva, las nubes y el cielo notarían la falta.",
+ "hashtags": [
+  "#quepasariasi",
+  "#tierra",
+  "#naturaleza",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "polvo",
+  "Sahara",
+  "selva",
+  "nubes",
+  "espacio"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿ADIÓS, POLVO?",
+  "emojis": [
+   "🧹",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario. Son reales las medidas de la NASA sobre el polvo del Sahara: de media, unos 27,7 millones de toneladas caen cada año sobre la cuenca del Amazonas, con unas 22.000 toneladas de fósforo, parecido a lo que se pierde por lluvias e inundaciones (datos de 2007 a 2013, muy variables entre años). En los cirros muestreados sobre América del Norte y Central, más del 60 % de las partículas que formaban el hielo eran polvo mineral y metálico; sin ellas el hielo se formaría de otra manera y a temperaturas más bajas, así que habría cambios, no un cielo sin nubes. El polvo espacial se estima en unas 5.200 toneladas al año que llegan al suelo (otras estimaciones difieren). El efecto total sobre la selva es una suposición razonable y sería lento.",
+ "fuentes": [
+  "NASA Goddard (2015), \"NASA Satellite Reveals How Much Saharan Dust Feeds Amazon's Plants\"; Yu, H. et al. (2015), Geophysical Research Letters",
+  "Cziczo, D. J. et al. (2013), \"Clarifying the Dominant Sources and Mechanisms of Cirrus Cloud Formation\", Science 340",
+  "CNRS (2021), \"More than 5,000 tons of extraterrestrial dust fall to Earth each year\""
+ ],
+ "claves": [
+  "polvo",
+  "Sahara",
+  "selva",
+  "nubes",
+  "espacio"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si desapareciera todo el polvo del mundo?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🧹",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Primer segundo: las estanterías brillan. Nadie vuelve a limpiar detrás del sofá.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛋️",
+    "✨"
+   ],
+   "rotulo": "¡Qué maravilla!",
+   "fondo": "casa",
+   "personajes": [
+    "mujer",
+    "hombre"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "La gente alérgica al polvo organiza una fiesta.",
+   "tipo": "sello",
+   "emojis": [
+    "🎉",
+    "👃"
+   ],
+   "sello": "¡SIN ESTORNUDOS!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente"
+   ],
+   "accion": "bailar"
+  },
+  {
+   "texto": "Pero muy lejos de tu salón, alguien echa de menos el polvo: la selva.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌴",
+    "🦜"
+   ],
+   "rotulo": "¿Y mi polvo?",
+   "fondo": "bosque",
+   "personajes": [
+    "explorador"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Cada año le caen encima casi veintiocho millones de toneladas de polvo del Sahara.",
+   "tipo": "numero",
+   "valor": "27.700.000",
+   "unidad": "toneladas al año",
+   "emojis": [
+    "🏜️"
+   ],
+   "rotulo": "Envío gratis"
+  },
+  {
+   "texto": "Cruza un océano entero volando. Y trae fósforo, que es comida para las plantas.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🌱"
+   ],
+   "rotulo": "Abono volador",
+   "fondo": "mar"
+  },
+  {
+   "texto": "Sin ese reparto, la selva se iría quedando sin abono, poco a poco.",
+   "tipo": "emoji",
+   "emojis": [
+    "🌳",
+    "📉"
+   ],
+   "rotulo": "Menú más pobre",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "Ahora mira arriba. Muchas nubes altas nacen de hielo pegado a una mota de polvo.",
+   "tipo": "emoji",
+   "emojis": [
+    "☁️",
+    "❄️"
+   ],
+   "rotulo": "Semillas de nube",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Sin motas, se formarían de otra manera. El tiempo probablemente cambiaría.",
+   "tipo": "duda",
+   "emojis": [
+    "☁️",
+    "🤔"
+   ],
+   "sello": "¿QUÉ TIEMPO HARÁ?",
+   "fondo": "campo",
+   "personajes": [
+    "granjero"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y no durarías mucho limpio: del espacio caen más de cinco mil toneladas al año.",
+   "tipo": "numero",
+   "valor": "5.200",
+   "unidad": "toneladas al año",
+   "emojis": [
+    "☄️"
+   ],
+   "rotulo": "Polvo de estreno"
+  },
+  {
+   "texto": "Así que lo de tu estantería puede traer algo de espacio. ¿Cuánto hace que no limpias?",
+   "tipo": "emoji",
+   "emojis": [
+    "🧹",
+    "🤫"
+   ],
+   "rotulo": "Será secreto",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

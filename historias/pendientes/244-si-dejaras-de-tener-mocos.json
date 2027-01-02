@@ -1,0 +1,185 @@
+{
+ "id": "244-si-dejaras-de-tener-mocos",
+ "titulo": "¿Qué pasaría si dejaras de tener mocos? 🤧",
+ "descripcion": "Adiós pañuelos. Pero los mocos trabajan para ti a todas horas, también en la barriga.",
+ "hashtags": [
+  "#quepasariasi",
+  "#cuerpohumano",
+  "#salud",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "mocos",
+  "un litro",
+  "polvo",
+  "oler",
+  "estómago"
+ ],
+ "paleta": "cuerpo",
+ "miniatura": {
+  "texto": "¿SIN MOCOS?",
+  "emojis": [
+   "🤧",
+   "🚫"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario. Las cifras son aproximadas: la divulgación médica suele citar alrededor de litro o litro y medio de moco al día en todo el cuerpo, sin contar resfriados, pero no es una medida exacta. Los cilios baten unas 10-20 veces por segundo y renuevan la capa de moco de las vías respiratorias en unos 10-20 minutos. El moco también retiene y transporta olores hasta los receptores, y forma una capa que protege la pared del estómago. Se cuenta con humor y sin entrar en enfermedades reales; no es consejo médico.",
+ "fuentes": [
+  "Scientific American, \"Colds bring lots of snot, but just how much?\"",
+  "Fahy, J. V. y Dickey, B. F. (2010), \"Airway Mucus Function and Dysfunction\", New England Journal of Medicine",
+  "Johansson, M. E. V., Sjövall, H. y Hansson, G. C. (2013), \"The gastrointestinal mucus system in health and disease\", Nature Reviews Gastroenterology & Hepatology"
+ ],
+ "claves": [
+  "mocos",
+  "un litro",
+  "polvo",
+  "oler",
+  "estómago"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si dejaras de tener mocos?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🤧",
+    "🚫"
+   ]
+  },
+  {
+   "texto": "Primer segundo: respiras genial. Los pañuelos se quedan sin trabajo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧻",
+    "👋"
+   ],
+   "rotulo": "Libertad",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Tu cuerpo fabrica alrededor de un litro de moco al día. Y casi todo te lo tragas.",
+   "tipo": "numero",
+   "valor": "1",
+   "unidad": "litro al día, más o menos",
+   "emojis": [
+    "💧"
+   ],
+   "rotulo": "Buen provecho"
+  },
+  {
+   "texto": "Sí, también tú. Sí, también la gente elegante.",
+   "tipo": "emoji",
+   "emojis": [
+    "👑",
+    "🤫"
+   ],
+   "rotulo": "Secreto real",
+   "fondo": "palacio",
+   "personajes": [
+    "rey",
+    "reina"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "¿Para qué sirve? Es una trampa pegajosa. El polvo entra y se queda pegado.",
+   "tipo": "emoji",
+   "emojis": [
+    "🕸️",
+    "💨"
+   ],
+   "rotulo": "¡Te pillé!",
+   "fondo": "ciudad"
+  },
+  {
+   "texto": "Debajo hay pelitos diminutos que lo empujan, más de diez veces por segundo.",
+   "tipo": "numero",
+   "valor": "10",
+   "unidad": "empujones por segundo",
+   "emojis": [
+    "🧹"
+   ],
+   "rotulo": "Cinta transportadora"
+  },
+  {
+   "texto": "Sin moco, el polvo y los microbios pasarían sin llamar.",
+   "tipo": "sello",
+   "emojis": [
+    "🦠",
+    "🚪"
+   ],
+   "sello": "¡PUERTA ABIERTA!",
+   "fondo": "laboratorio",
+   "personajes": [
+    "medico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Además, olerías mucho peor. Los olores necesitan esa capa húmeda para llegar a tus sensores.",
+   "tipo": "emoji",
+   "emojis": [
+    "👃",
+    "🍕"
+   ],
+   "rotulo": "¿Esto es pizza?",
+   "fondo": "casa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Y falta la barriga. Allí el moco protege al estómago de su propio ácido.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛡️",
+    "🔥"
+   ],
+   "rotulo": "Escudo viscoso",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Sin él, tu estómago intentaría hacer la digestión… de sí mismo.",
+   "tipo": "sello",
+   "emojis": [
+    "😱",
+    "🍽️"
+   ],
+   "sello": "¡MALA IDEA!",
+   "fondo": "casa",
+   "personajes": [
+    "hombre"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "Así que gracias, mocos. ¿Tú eres de pañuelo o de manga? Confiesa.",
+   "tipo": "emoji",
+   "emojis": [
+    "🤧",
+    "💚"
+   ],
+   "rotulo": "Héroes verdes",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "nino",
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

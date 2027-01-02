@@ -1,0 +1,183 @@
+{
+ "id": "241-si-la-luna-fuera-de-queso",
+ "titulo": "¿Qué pasaría si la Luna fuera de queso? 🧀",
+ "descripcion": "Tocarían unos tres mil millones de toneladas por persona. Y hay un estudio científico real que comparó la Luna con el queso.",
+ "hashtags": [
+  "#quepasariasi",
+  "#luna",
+  "#espacio",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "queso",
+  "un tercio",
+  "mareas",
+  "Science",
+  "grietas"
+ ],
+ "paleta": "espacio",
+ "miniatura": {
+  "texto": "¿LUNA DE QUESO?",
+  "emojis": [
+   "🌕",
+   "🧀"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario. Cuentas propias: el volumen de la Luna (unos 22.000 millones de km³) con la densidad aproximada de un queso curado (1,1 g/cm³) da una masa de un tercio de la real. Por eso la gravedad lunar y el efecto sobre las mareas bajarían también a cerca de un tercio, y tocarían casi 3.000 millones de toneladas por persona (8.200 millones de habitantes). Se ignora que la presión aplastaría el queso del interior. La comparación es real y está hecha con humor: Schreiber y Anderson publicaron en Science (1970) que el sonido viaja por algunas rocas lunares a velocidades parecidas a las de varios quesos (basalto 10017: 1,84 km/s; cheddar: 1,72 km/s). La causa aceptada es que esas rocas están muy agrietadas. La Luna es de roca.",
+ "fuentes": [
+  "Schreiber, E. y Anderson, O. L. (1970), \"Properties and Composition of Lunar Materials: Earth Analogies\", Science 168",
+  "Physics Today, \"Making the Moon\" (tabla de velocidades sísmicas)",
+  "NASA, Moon Fact Sheet"
+ ],
+ "claves": [
+  "queso",
+  "un tercio",
+  "mareas",
+  "Science",
+  "grietas"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si la Luna fuera de queso?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🌕",
+    "🧀"
+   ]
+  },
+  {
+   "texto": "Primer segundo: todos los ratones del mundo miran al cielo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🐁",
+    "🌕"
+   ],
+   "rotulo": "Por fin",
+   "fondo": "bosque"
+  },
+  {
+   "texto": "El queso pesa mucho menos que la roca. Esta Luna tendría solo un tercio de su masa.",
+   "tipo": "versus",
+   "emojis": [
+    "🪨",
+    "🧀"
+   ],
+   "rotulos": [
+    "Luna real",
+    "Luna de queso"
+   ],
+   "rotulo": "Luna ligera"
+  },
+  {
+   "texto": "Sus mareas también se quedarían en un tercio. Los surfistas ni lo notan. Los cangrejos, sí.",
+   "tipo": "emoji",
+   "emojis": [
+    "🦀",
+    "🌊"
+   ],
+   "rotulo": "¿Y mi marea?",
+   "fondo": "playa",
+   "personajes": [
+    "chico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Y allí arriba saltarías todavía más alto que los astronautas de verdad.",
+   "tipo": "emoji",
+   "emojis": [
+    "🧀",
+    "🧀"
+   ],
+   "rotulo": "¡Yujuuu!",
+   "fondo": "luna",
+   "personajes": [
+    "astronauta"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Ahora, a repartir. Tocan casi tres mil millones de toneladas por persona.",
+   "tipo": "numero",
+   "valor": "3.000.000.000",
+   "unidad": "toneladas por persona",
+   "emojis": [
+    "🧀"
+   ],
+   "rotulo": "Trae un táper"
+  },
+  {
+   "texto": "Busca pan. Mucho pan.",
+   "tipo": "sello",
+   "emojis": [
+    "🥖",
+    "🥖"
+   ],
+   "sello": "¡MÁS PAN!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "correr"
+  },
+  {
+   "texto": "Lo mejor es que dos científicos compararon de verdad la Luna con el queso.",
+   "tipo": "emoji",
+   "emojis": [
+    "🔬",
+    "🧀"
+   ],
+   "rotulo": "No es broma",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico",
+    "cientifico"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Fue en mil novecientos setenta, en la revista Science. Midieron cómo viaja el sonido.",
+   "tipo": "emoji",
+   "emojis": [
+    "📄",
+    "🔊"
+   ],
+   "rotulo": "Ciencia con humor",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "¿Resultado? Una roca lunar se parecía más al cheddar que a muchas rocas de la Tierra.",
+   "tipo": "versus",
+   "emojis": [
+    "🌕",
+    "🧀"
+   ],
+   "rotulos": [
+    "1,84 km/s",
+    "1,72 km/s"
+   ],
+   "rotulo": "Casi iguales"
+  },
+  {
+   "texto": "No era queso: eran grietas, que frenan el sonido. ¿Tú de qué comida harías la Luna?",
+   "tipo": "emoji",
+   "emojis": [
+    "🍕",
+    "🍩"
+   ],
+   "rotulo": "Se aceptan ideas",
+   "fondo": "tierra",
+   "animo": "feliz"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}

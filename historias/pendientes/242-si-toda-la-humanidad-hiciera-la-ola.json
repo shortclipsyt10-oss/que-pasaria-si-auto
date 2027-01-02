@@ -1,0 +1,176 @@
+{
+ "id": "242-si-toda-la-humanidad-hiciera-la-ola",
+ "titulo": "¿Qué pasaría si toda la humanidad hiciera la ola? 🙌",
+ "descripcion": "Una ola de estadio alrededor del planeta. ¿Cuánto tardaría en volver a ti?",
+ "hashtags": [
+  "#quepasariasi",
+  "#humanidad",
+  "#futbol",
+  "#ciencia",
+  "#shorts"
+ ],
+ "etiquetas": [
+  "qué pasaría si",
+  "la ola",
+  "ecuador",
+  "doscientas",
+  "treinta y nueve días",
+  "sonido"
+ ],
+ "paleta": "ciencia",
+ "miniatura": {
+  "texto": "¿LA OLA MUNDIAL?",
+  "emojis": [
+   "🙌",
+   "🌍"
+  ]
+ },
+ "nota_veracidad": "Escenario imaginario con cuentas propias. Repartir a 8.200 millones de personas por los 40.075 km del ecuador da unas 205 por metro. La velocidad de la ola (unos 12 m/s, 43 km/h), que normalmente gira en el sentido de las agujas del reloj y que basta con unas pocas docenas de personas para iniciarla salen de un estudio real hecho con videos de estadios. Dar la vuelta a 12 m/s lleva unos 38,7 días. Seguir el ritmo del Sol en el ecuador exige unos 465 m/s, más que el sonido en el aire (unos 340 m/s). Suponer que la ola no se apaga por el camino es una simplificación.",
+ "fuentes": [
+  "Farkas, I., Helbing, D. y Vicsek, T. (2002), \"Mexican waves in an excitable medium\", Nature 419",
+  "NASA, Earth Fact Sheet"
+ ],
+ "claves": [
+  "la ola",
+  "ecuador",
+  "doscientas",
+  "treinta y nueve días",
+  "sonido"
+ ],
+ "escenas": [
+  {
+   "texto": "¿Qué pasaría si toda la humanidad hiciera la ola?",
+   "tipo": "pregunta",
+   "emojis": [
+    "🙌",
+    "🌍"
+   ]
+  },
+  {
+   "texto": "Nos colocamos alrededor del ecuador. Por favor, sin empujar.",
+   "tipo": "emoji",
+   "emojis": [
+    "📣",
+    "🧍"
+   ],
+   "rotulo": "Todos en fila",
+   "fondo": "playa",
+   "personajes": [
+    "multitud"
+   ],
+   "accion": "hablar"
+  },
+  {
+   "texto": "Salen unas doscientas personas por cada metro. Habrá que hacer muchas filas.",
+   "tipo": "numero",
+   "valor": "200",
+   "unidad": "personas por metro",
+   "emojis": [
+    "🧍"
+   ],
+   "rotulo": "Qué apretados"
+  },
+  {
+   "texto": "Casi cuatro de cada cinco metros son agua. A ti te ha tocado flotador.",
+   "tipo": "emoji",
+   "emojis": [
+    "🛟",
+    "🦈"
+   ],
+   "rotulo": "Mala suerte",
+   "fondo": "mar",
+   "personajes": [
+    "marinero"
+   ],
+   "accion": "triste"
+  },
+  {
+   "texto": "¿Y quién empieza? Bastan unas pocas docenas de personas. Lo estudiaron con videos de estadios.",
+   "tipo": "emoji",
+   "emojis": [
+    "🏟️",
+    "📹"
+   ],
+   "rotulo": "Ciencia del fútbol",
+   "fondo": "laboratorio",
+   "personajes": [
+    "cientifico"
+   ],
+   "accion": "senalar"
+  },
+  {
+   "texto": "Tres, dos, uno… ¡Arriba esos brazos!",
+   "tipo": "sello",
+   "emojis": [
+    "🎉",
+    "🎉"
+   ],
+   "sello": "¡OLAAA!",
+   "fondo": "ciudad_color",
+   "personajes": [
+    "gente",
+    "multitud"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "Una ola normal avanza a doce metros por segundo. Como una bici a toda velocidad.",
+   "tipo": "numero",
+   "valor": "12",
+   "unidad": "metros por segundo",
+   "emojis": [
+    "🚴"
+   ],
+   "rotulo": "Ahí va"
+  },
+  {
+   "texto": "Te levantas, gritas, te sientas. Tu parte ha durado un segundo.",
+   "tipo": "emoji",
+   "emojis": [
+    "🙌",
+    "🪑"
+   ],
+   "rotulo": "¿Ya está?",
+   "fondo": "casa",
+   "personajes": [
+    "chica"
+   ],
+   "accion": "celebrar"
+  },
+  {
+   "texto": "¿Y cuándo vuelve la ola? En unos treinta y nueve días.",
+   "tipo": "numero",
+   "valor": "39",
+   "unidad": "días",
+   "emojis": [
+    "📅"
+   ],
+   "rotulo": "Trae bocadillo"
+  },
+  {
+   "texto": "Para dar la vuelta en un solo día, tendría que ir más rápida que el sonido.",
+   "tipo": "emoji",
+   "emojis": [
+    "💨",
+    "🔊"
+   ],
+   "rotulo": "Brazos supersónicos",
+   "fondo": "cielo"
+  },
+  {
+   "texto": "Lo más probable es que alguien se durmiera y adiós, ola. ¿Serías tú?",
+   "tipo": "duda",
+   "emojis": [
+    "😴",
+    "🙌"
+   ],
+   "sello": "¿QUIÉN FUE?",
+   "fondo": "tierra",
+   "animo": "sorpresa"
+  },
+  {
+   "texto": "Síguenos para más preguntas imposibles.",
+   "tipo": "final"
+  }
+ ]
+}
